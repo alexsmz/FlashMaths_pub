@@ -1,0 +1,305 @@
+{
+  "chapterId": "5-priorites",
+  "questions": [
+    {
+      "id": "5-priorites-1jztu91nm9vv",
+      "prompt": "Calcule $2 + 3 \\times 4$.",
+      "choices": [
+        "20",
+        "14",
+        "24",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "La multiplication est prioritaire : $3 \\times 4 = 12$ puis $2 + 12 = 14$."
+    },
+    {
+      "id": "5-priorites-3gqq6ligznmpc",
+      "prompt": "Calcule $21 + 8 \\times 5$.",
+      "choices": [
+        "34",
+        "61",
+        "173",
+        "145"
+      ],
+      "correctIndex": 1,
+      "explanation": "On effectue d'abord la multiplication : $8 \\times 5 = 40$, puis $21 + 40 = 61$."
+    },
+    {
+      "id": "5-priorites-i3li9xe9kcir",
+      "prompt": "Calcule $21 - 2 \\times 8$.",
+      "choices": [
+        "152",
+        "11",
+        "-5",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "D'abord $2 \\times 8 = 16$, puis $21 - 16 = 5$."
+    },
+    {
+      "id": "5-priorites-tt4blu1f1da2",
+      "prompt": "Calcule $(12 + 7) \\times 2 - 1$.",
+      "choices": [
+        "19",
+        "37",
+        "39",
+        "25"
+      ],
+      "correctIndex": 1,
+      "explanation": "Parenthèses d'abord : $19$, puis $19 \\times 2 = 38$, enfin $- 1$ : $37$."
+    },
+    {
+      "id": "5-priorites-1t5oeueefaf2m",
+      "prompt": "Calcule $9 \\times 3 - 2 \\div 2$.",
+      "choices": [
+        "18",
+        "26",
+        "28",
+        "25"
+      ],
+      "correctIndex": 1,
+      "explanation": "$9 \\times 3 = 27$ et $2 \\div 2 = 1$, donc $27 - 1 = 26$."
+    },
+    {
+      "id": "5-priorites-10ycw0jll9fwk",
+      "prompt": "Calcule $13 + 4 \\times 4$.",
+      "choices": [
+        "21",
+        "68",
+        "29",
+        "56"
+      ],
+      "correctIndex": 2,
+      "explanation": "On effectue d'abord la multiplication : $4 \\times 4 = 16$, puis $13 + 16 = 29$."
+    },
+    {
+      "id": "5-priorites-1q3wtcqtnumwh",
+      "prompt": "Calcule $36 - 7 \\times 2$.",
+      "choices": [
+        "-22",
+        "58",
+        "22",
+        "27"
+      ],
+      "correctIndex": 2,
+      "explanation": "D'abord $7 \\times 2 = 14$, puis $36 - 14 = 22$."
+    },
+    {
+      "id": "5-priorites-3tzdt181b56zl",
+      "prompt": "Calcule $(9 + 2) \\times 3 - 1$.",
+      "choices": [
+        "22",
+        "14",
+        "32",
+        "34"
+      ],
+      "correctIndex": 2,
+      "explanation": "Parenthèses d'abord : $11$, puis $11 \\times 3 = 33$, enfin $- 1$ : $32$."
+    },
+    {
+      "id": "5-priorites-3tbxvwyt1he6q",
+      "prompt": "Calcule $5 \\times 9 - 9 \\div 3$.",
+      "choices": [
+        "30",
+        "36",
+        "48",
+        "42"
+      ],
+      "correctIndex": 3,
+      "explanation": "$5 \\times 9 = 45$ et $9 \\div 3 = 3$, donc $45 - 3 = 42$."
+    },
+    {
+      "id": "5-priorites-1b92xxefzaqty",
+      "prompt": "Calcule $4 + 9 \\times 7$.",
+      "choices": [
+        "67",
+        "20",
+        "43",
+        "91"
+      ],
+      "correctIndex": 0,
+      "explanation": "On effectue d'abord la multiplication : $9 \\times 7 = 63$, puis $4 + 63 = 67$."
+    },
+    {
+      "id": "5-priorites-3git1t202o2pj",
+      "prompt": "Calcule $25 - 4 \\times 6$.",
+      "choices": [
+        "1",
+        "126",
+        "15",
+        "-1"
+      ],
+      "correctIndex": 0,
+      "explanation": "D'abord $4 \\times 6 = 24$, puis $25 - 24 = 1$."
+    },
+    {
+      "id": "5-priorites-hv03dweggw8b",
+      "prompt": "Calcule $(2 + 2) \\times 3 - 11$.",
+      "choices": [
+        "-3",
+        "23",
+        "1",
+        "-32"
+      ],
+      "correctIndex": 2,
+      "explanation": "Parenthèses d'abord : $4$, puis $4 \\times 3 = 12$, enfin $- 11$ : $1$."
+    },
+    {
+      "id": "5-priorites-narkk3q8oree",
+      "prompt": "Calcule $4 \\times 5 - 30 \\div 6$.",
+      "choices": [
+        "0",
+        "25",
+        "-10",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "$4 \\times 5 = 20$ et $30 \\div 6 = 5$, donc $20 - 5 = 15$."
+    },
+    {
+      "id": "5-priorites-1r7hx0240czqk",
+      "prompt": "Calcule $9 + 3 \\times 5$.",
+      "choices": [
+        "17",
+        "24",
+        "60",
+        "32"
+      ],
+      "correctIndex": 1,
+      "explanation": "On effectue d'abord la multiplication : $3 \\times 5 = 15$, puis $9 + 15 = 24$."
+    },
+    {
+      "id": "5-priorites-1hxc5lnn5eamg",
+      "prompt": "Calcule $57 - 9 \\times 3$.",
+      "choices": [
+        "144",
+        "30",
+        "45",
+        "-30"
+      ],
+      "correctIndex": 1,
+      "explanation": "D'abord $9 \\times 3 = 27$, puis $57 - 27 = 30$."
+    },
+    {
+      "id": "5-priorites-2as9gf1qasow9",
+      "prompt": "Calcule $(3 + 9) \\times 6 - 16$.",
+      "choices": [
+        "-120",
+        "88",
+        "41",
+        "56"
+      ],
+      "correctIndex": 3,
+      "explanation": "Parenthèses d'abord : $12$, puis $12 \\times 6 = 72$, enfin $- 16$ : $56$."
+    },
+    {
+      "id": "5-priorites-3ruf6oj009hbg",
+      "prompt": "Calcule $2 \\times 5 - 24 \\div 3$.",
+      "choices": [
+        "-14",
+        "2",
+        "-6",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "$2 \\times 5 = 10$ et $24 \\div 3 = 8$, donc $10 - 8 = 2$."
+    },
+    {
+      "id": "5-priorites-15g3z2ba73vil",
+      "prompt": "Calcule $22 + 8 \\times 9$.",
+      "choices": [
+        "39",
+        "270",
+        "185",
+        "94"
+      ],
+      "correctIndex": 3,
+      "explanation": "On effectue d'abord la multiplication : $8 \\times 9 = 72$, puis $22 + 72 = 94$."
+    },
+    {
+      "id": "5-priorites-20blexr8rjwmw",
+      "prompt": "Calcule $34 - 4 \\times 5$.",
+      "choices": [
+        "25",
+        "14",
+        "-14",
+        "150"
+      ],
+      "correctIndex": 1,
+      "explanation": "D'abord $4 \\times 5 = 20$, puis $34 - 20 = 14$."
+    },
+    {
+      "id": "5-priorites-18nurywwev585",
+      "prompt": "Calcule $(11 + 2) \\times 2 - 14$.",
+      "choices": [
+        "1",
+        "-156",
+        "40",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "Parenthèses d'abord : $13$, puis $13 \\times 2 = 26$, enfin $- 14$ : $12$."
+    },
+    {
+      "id": "5-priorites-27vrubh0eo8kv",
+      "prompt": "Calcule $8 \\times 7 - 6 \\div 2$.",
+      "choices": [
+        "32",
+        "50",
+        "59",
+        "53"
+      ],
+      "correctIndex": 3,
+      "explanation": "$8 \\times 7 = 56$ et $6 \\div 2 = 3$, donc $56 - 3 = 53$."
+    },
+    {
+      "id": "5-priorites-1tno1rgltxihz",
+      "prompt": "Calcule $16 + 4 \\times 4$.",
+      "choices": [
+        "68",
+        "24",
+        "80",
+        "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "On effectue d'abord la multiplication : $4 \\times 4 = 16$, puis $16 + 16 = 32$."
+    },
+    {
+      "id": "5-priorites-9lmtfjgeshb0",
+      "prompt": "Calcule $66 - 6 \\times 6$.",
+      "choices": [
+        "54",
+        "30",
+        "360",
+        "-30"
+      ],
+      "correctIndex": 1,
+      "explanation": "D'abord $6 \\times 6 = 36$, puis $66 - 36 = 30$."
+    },
+    {
+      "id": "5-priorites-1u0nvp1enpxny",
+      "prompt": "Calcule $(11 + 9) \\times 3 - 11$.",
+      "choices": [
+        "-160",
+        "27",
+        "71",
+        "49"
+      ],
+      "correctIndex": 3,
+      "explanation": "Parenthèses d'abord : $20$, puis $20 \\times 3 = 60$, enfin $- 11$ : $49$."
+    },
+    {
+      "id": "5-priorites-3qtdr3ndmww51",
+      "prompt": "Calcule $3 \\times 9 - 14 \\div 2$.",
+      "choices": [
+        "6",
+        "13",
+        "34",
+        "20"
+      ],
+      "correctIndex": 3,
+      "explanation": "$3 \\times 9 = 27$ et $14 \\div 2 = 7$, donc $27 - 7 = 20$."
+    }
+  ]
+}

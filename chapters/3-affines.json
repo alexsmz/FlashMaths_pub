@@ -1,0 +1,305 @@
+{
+  "chapterId": "3-affines",
+  "questions": [
+    {
+      "id": "3-affines-2ldgavpf0o20p",
+      "prompt": "Quelle fonction est linéaire ?",
+      "choices": [
+        "f(x) = x^{2}",
+        "f(x) = 2x + 1",
+        "f(x) = 3",
+        "f(x) = -4x"
+      ],
+      "correctIndex": 3,
+      "explanation": "Une fonction linéaire s'écrit $f(x) = ax$ : sa représentation passe par l'origine."
+    },
+    {
+      "id": "3-affines-8ok9c4jcngwm",
+      "prompt": "Soit $f(x) = 6x - 7$. Calcule $f(5)$.",
+      "choices": [
+        "4",
+        "23",
+        "-12",
+        "37"
+      ],
+      "correctIndex": 1,
+      "explanation": "$f(5) = 6 \\times 5 - 7 = 23$."
+    },
+    {
+      "id": "3-affines-wyp0go1xye3h",
+      "prompt": "Soit $f(x) = -4x - 1$. Quel est l'antécédent de $-13$ par $f$ ?",
+      "choices": [
+        "-3",
+        "51",
+        "3",
+        "-12"
+      ],
+      "correctIndex": 2,
+      "explanation": "On résout $-4x - 1 = -13$ : $-4x = -12$, donc $x = 3$."
+    },
+    {
+      "id": "3-affines-1s7qghm21lf3i",
+      "prompt": "Une droite passe par $A(-5\\,;\\,-17)$ et $B(-3\\,;\\,-9)$. Quel est son coefficient directeur ?",
+      "choices": [
+        "2",
+        "-4",
+        "8",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "$a = \\frac{y_B - y_A}{x_B - x_A} = \\frac{8}{2} = 4$."
+    },
+    {
+      "id": "3-affines-1iqe5wlwzrszf",
+      "prompt": "$f$ est linéaire et $f(3) = 12$. Quel est son coefficient ?",
+      "choices": [
+        "-4",
+        "4",
+        "9",
+        "36"
+      ],
+      "correctIndex": 1,
+      "explanation": "$f(x) = ax$ donc $a = \\frac{f(3)}{3} = \\frac{12}{3} = 4$."
+    },
+    {
+      "id": "3-affines-4iev8aw8n30c",
+      "prompt": "Soit $f(x) = -6x + 9$. Calcule $f(3)$.",
+      "choices": [
+        "-27",
+        "-72",
+        "6",
+        "-9"
+      ],
+      "correctIndex": 3,
+      "explanation": "$f(3) = -6 \\times 3 + 9 = -9$."
+    },
+    {
+      "id": "3-affines-xz3byicbfs6s",
+      "prompt": "Soit $f(x) = -2x + 1$. Quel est l'antécédent de $-5$ par $f$ ?",
+      "choices": [
+        "11",
+        "3",
+        "-6",
+        "-3"
+      ],
+      "correctIndex": 1,
+      "explanation": "On résout $-2x + 1 = -5$ : $-2x = -6$, donc $x = 3$."
+    },
+    {
+      "id": "3-affines-3qn8wt2ypoff4",
+      "prompt": "Une droite passe par $A(2\\,;\\,3)$ et $B(7\\,;\\,28)$. Quel est son coefficient directeur ?",
+      "choices": [
+        "1",
+        "25",
+        "5",
+        "-5"
+      ],
+      "correctIndex": 2,
+      "explanation": "$a = \\frac{y_B - y_A}{x_B - x_A} = \\frac{25}{5} = 5$."
+    },
+    {
+      "id": "3-affines-k5rb2ba68fa",
+      "prompt": "$f$ est linéaire et $f(-7) = -21$. Quel est son coefficient ?",
+      "choices": [
+        "147",
+        "-14",
+        "3",
+        "-3"
+      ],
+      "correctIndex": 2,
+      "explanation": "$f(x) = ax$ donc $a = \\frac{f(-7)}{-7} = \\frac{-21}{-7} = 3$."
+    },
+    {
+      "id": "3-affines-1tzglrm6yjn6q",
+      "prompt": "Soit $f(x) = -5x - 4$. Calcule $f(-1)$.",
+      "choices": [
+        "1",
+        "25",
+        "-10",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "$f(-1) = -5 \\times (-1) - 4 = 1$."
+    },
+    {
+      "id": "3-affines-116qaodvkafqp",
+      "prompt": "Soit $f(x) = 5x - 9$. Quel est l'antécédent de $36$ par $f$ ?",
+      "choices": [
+        "9",
+        "-9",
+        "45",
+        "171"
+      ],
+      "correctIndex": 0,
+      "explanation": "On résout $5x - 9 = 36$ : $5x = 45$, donc $x = 9$."
+    },
+    {
+      "id": "3-affines-qsf6hi947gwh",
+      "prompt": "Une droite passe par $A(-4\\,;\\,25)$ et $B(-3\\,;\\,21)$. Quel est son coefficient directeur ?",
+      "choices": [
+        "-4",
+        "4",
+        "1",
+        "29"
+      ],
+      "correctIndex": 0,
+      "explanation": "$a = \\frac{y_B - y_A}{x_B - x_A} = \\frac{-4}{1} = -4$."
+    },
+    {
+      "id": "3-affines-1nkiqwsugmeu6",
+      "prompt": "$f$ est linéaire et $f(-4) = 32$. Quel est son coefficient ?",
+      "choices": [
+        "-8",
+        "-128",
+        "8",
+        "36"
+      ],
+      "correctIndex": 0,
+      "explanation": "$f(x) = ax$ donc $a = \\frac{f(-4)}{-4} = \\frac{32}{-4} = -8$."
+    },
+    {
+      "id": "3-affines-3f1ijtydb1obp",
+      "prompt": "Soit $f(x) = 4x - 4$. Calcule $f(8)$.",
+      "choices": [
+        "36",
+        "16",
+        "28",
+        "8"
+      ],
+      "correctIndex": 2,
+      "explanation": "$f(8) = 4 \\times 8 - 4 = 28$."
+    },
+    {
+      "id": "3-affines-13j57ulqy520b",
+      "prompt": "Soit $f(x) = 5x + 7$. Quel est l'antécédent de $12$ par $f$ ?",
+      "choices": [
+        "5",
+        "-1",
+        "1",
+        "67"
+      ],
+      "correctIndex": 2,
+      "explanation": "On résout $5x + 7 = 12$ : $5x = 5$, donc $x = 1$."
+    },
+    {
+      "id": "3-affines-2ws16py46ac32",
+      "prompt": "Une droite passe par $A(3\\,;\\,-14)$ et $B(7\\,;\\,-26)$. Quel est son coefficient directeur ?",
+      "choices": [
+        "4",
+        "-12",
+        "3",
+        "-3"
+      ],
+      "correctIndex": 3,
+      "explanation": "$a = \\frac{y_B - y_A}{x_B - x_A} = \\frac{-12}{4} = -3$."
+    },
+    {
+      "id": "3-affines-34c8hhaaqp0hh",
+      "prompt": "$f$ est linéaire et $f(4) = -8$. Quel est son coefficient ?",
+      "choices": [
+        "-32",
+        "-2",
+        "2",
+        "-12"
+      ],
+      "correctIndex": 1,
+      "explanation": "$f(x) = ax$ donc $a = \\frac{f(4)}{4} = \\frac{-8}{4} = -2$."
+    },
+    {
+      "id": "3-affines-cacxjr90l5rq",
+      "prompt": "Soit $f(x) = -9x + 9$. Calcule $f(8)$.",
+      "choices": [
+        "-153",
+        "-81",
+        "8",
+        "-63"
+      ],
+      "correctIndex": 3,
+      "explanation": "$f(8) = -9 \\times 8 + 9 = -63$."
+    },
+    {
+      "id": "3-affines-9vwkrhpqwd6f",
+      "prompt": "Soit $f(x) = 2x + 3$. Quel est l'antécédent de $-9$ par $f$ ?",
+      "choices": [
+        "-15",
+        "-12",
+        "6",
+        "-6"
+      ],
+      "correctIndex": 3,
+      "explanation": "On résout $2x + 3 = -9$ : $2x = -12$, donc $x = -6$."
+    },
+    {
+      "id": "3-affines-3vx48ilf2bitw",
+      "prompt": "Une droite passe par $A(1\\,;\\,-7)$ et $B(4\\,;\\,-4)$. Quel est son coefficient directeur ?",
+      "choices": [
+        "1",
+        "3",
+        "-8",
+        "-1"
+      ],
+      "correctIndex": 0,
+      "explanation": "$a = \\frac{y_B - y_A}{x_B - x_A} = \\frac{3}{3} = 1$."
+    },
+    {
+      "id": "3-affines-1zaa478mls6my",
+      "prompt": "$f$ est linéaire et $f(-9) = 63$. Quel est son coefficient ?",
+      "choices": [
+        "-7",
+        "7",
+        "-567",
+        "72"
+      ],
+      "correctIndex": 0,
+      "explanation": "$f(x) = ax$ donc $a = \\frac{f(-9)}{-9} = \\frac{63}{-9} = -7$."
+    },
+    {
+      "id": "3-affines-ldov95e6x2pw",
+      "prompt": "Soit $f(x) = -2x + 11$. Calcule $f(6)$.",
+      "choices": [
+        "15",
+        "-34",
+        "-23",
+        "-1"
+      ],
+      "correctIndex": 3,
+      "explanation": "$f(6) = -2 \\times 6 + 11 = -1$."
+    },
+    {
+      "id": "3-affines-33h0o44zbqt6g",
+      "prompt": "Soit $f(x) = 3x - 2$. Quel est l'antécédent de $1$ par $f$ ?",
+      "choices": [
+        "3",
+        "2",
+        "1",
+        "-1"
+      ],
+      "correctIndex": 2,
+      "explanation": "On résout $3x - 2 = 1$ : $3x = 3$, donc $x = 1$."
+    },
+    {
+      "id": "3-affines-2qahe0q21zfav",
+      "prompt": "Une droite passe par $A(0\\,;\\,7)$ et $B(4\\,;\\,23)$. Quel est son coefficient directeur ?",
+      "choices": [
+        "-4",
+        "16",
+        "4",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "$a = \\frac{y_B - y_A}{x_B - x_A} = \\frac{16}{4} = 4$."
+    },
+    {
+      "id": "3-affines-vqnq3fqtvidw",
+      "prompt": "$f$ est linéaire et $f(3) = 9$. Quel est son coefficient ?",
+      "choices": [
+        "6",
+        "27",
+        "-3",
+        "3"
+      ],
+      "correctIndex": 3,
+      "explanation": "$f(x) = ax$ donc $a = \\frac{f(3)}{3} = \\frac{9}{3} = 3$."
+    }
+  ]
+}

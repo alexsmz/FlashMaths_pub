@@ -1,0 +1,305 @@
+{
+  "chapterId": "5-litteral",
+  "questions": [
+    {
+      "id": "5-litteral-2263m6pkei27t",
+      "prompt": "Quelle expression est égale à $3x \\times 2$ ?",
+      "choices": [
+        "6x^{2}",
+        "5x",
+        "6x",
+        "32x"
+      ],
+      "correctIndex": 2,
+      "explanation": "$3x \\times 2 = 3 \\times 2 \\times x = 6x$."
+    },
+    {
+      "id": "5-litteral-2h1xuzld5ckza",
+      "prompt": "Calcule $3x + 4$ pour $x = -1$.",
+      "choices": [
+        "6",
+        "-7",
+        "1",
+        "9"
+      ],
+      "correctIndex": 2,
+      "explanation": "On remplace $x$ par $-1$ : $3 \\times (-1) + 4 = 1$."
+    },
+    {
+      "id": "5-litteral-3w3bicihczjr1",
+      "prompt": "Réduis l'expression $-9x - 5x$.",
+      "choices": [
+        "-14",
+        "-14x",
+        "45x",
+        "-14x^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "On additionne les coefficients : $-9 + (-5) = -14$, donc $-14x$."
+    },
+    {
+      "id": "5-litteral-1ac64o1dv9dik",
+      "prompt": "Développe $5(x + 3)$.",
+      "choices": [
+        "5x + 8",
+        "x + 15",
+        "5x + 3",
+        "5x + 15"
+      ],
+      "correctIndex": 3,
+      "explanation": "On distribue $5$ : $5 \\times x + 5 \\times 3 = 5x + 15$."
+    },
+    {
+      "id": "5-litteral-2r0igrosfwbef",
+      "prompt": "Calcule $x^{2} - 2x$ pour $x = 5$.",
+      "choices": [
+        "23",
+        "0",
+        "15",
+        "-35"
+      ],
+      "correctIndex": 2,
+      "explanation": "$5^2 - 2 \\times 5 = 25 - 10 = 15$."
+    },
+    {
+      "id": "5-litteral-3gx9966mx4zwh",
+      "prompt": "Calcule $8x - 3$ pour $x = -4$.",
+      "choices": [
+        "-29",
+        "-35",
+        "1",
+        "-56"
+      ],
+      "correctIndex": 1,
+      "explanation": "On remplace $x$ par $-4$ : $8 \\times (-4) - 3 = -35$."
+    },
+    {
+      "id": "5-litteral-hkn1ifon9ztu",
+      "prompt": "Réduis l'expression $12x + 6x$.",
+      "choices": [
+        "18",
+        "18x^{2}",
+        "18x",
+        "72x"
+      ],
+      "correctIndex": 2,
+      "explanation": "On additionne les coefficients : $12 + 6 = 18$, donc $18x$."
+    },
+    {
+      "id": "5-litteral-255jktsxjtzoe",
+      "prompt": "Développe $8(x + 2)$.",
+      "choices": [
+        "8x + 2",
+        "8x + 10",
+        "x + 16",
+        "8x + 16"
+      ],
+      "correctIndex": 3,
+      "explanation": "On distribue $8$ : $8 \\times x + 8 \\times 2 = 8x + 16$."
+    },
+    {
+      "id": "5-litteral-3o2dicndo076o",
+      "prompt": "Calcule $x^{2} - 6x$ pour $x = -5$.",
+      "choices": [
+        "19",
+        "55",
+        "5",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(-5)^2 - 6 \\times (-5) = 25 + 30 = 55$."
+    },
+    {
+      "id": "5-litteral-3nwgpec2x0fuu",
+      "prompt": "Calcule $8x + 3$ pour $x = -4$.",
+      "choices": [
+        "-35",
+        "-29",
+        "7",
+        "-8"
+      ],
+      "correctIndex": 1,
+      "explanation": "On remplace $x$ par $-4$ : $8 \\times (-4) + 3 = -29$."
+    },
+    {
+      "id": "5-litteral-2thh7l8fz7z0u",
+      "prompt": "Réduis l'expression $8x - 9x$.",
+      "choices": [
+        "-72x",
+        "-x^{2}",
+        "-1",
+        "-x"
+      ],
+      "correctIndex": 3,
+      "explanation": "On additionne les coefficients : $8 + (-9) = -1$, donc $-x$."
+    },
+    {
+      "id": "5-litteral-25quv3jzypyit",
+      "prompt": "Développe $9(x - 3)$.",
+      "choices": [
+        "x - 27",
+        "9x + 6",
+        "9x - 27",
+        "9x - 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "On distribue $9$ : $9 \\times x + 9 \\times (-3) = 9x - 27$."
+    },
+    {
+      "id": "5-litteral-2965pw3qe5hpm",
+      "prompt": "Calcule $x^{2} + x$ pour $x = 6$.",
+      "choices": [
+        "18",
+        "42",
+        "37",
+        "-30"
+      ],
+      "correctIndex": 1,
+      "explanation": "$6^2 + 1 \\times 6 = 36 + 6 = 42$."
+    },
+    {
+      "id": "5-litteral-2zyebemkencuj",
+      "prompt": "Calcule $8x + 10$ pour $x = 3$.",
+      "choices": [
+        "104",
+        "14",
+        "21",
+        "34"
+      ],
+      "correctIndex": 3,
+      "explanation": "On remplace $x$ par $3$ : $8 \\times 3 + 10 = 34$."
+    },
+    {
+      "id": "5-litteral-343ega5om3hhb",
+      "prompt": "Réduis l'expression $-8x - 5x$.",
+      "choices": [
+        "-13x^{2}",
+        "-13",
+        "40x",
+        "-13x"
+      ],
+      "correctIndex": 3,
+      "explanation": "On additionne les coefficients : $-8 + (-5) = -13$, donc $-13x$."
+    },
+    {
+      "id": "5-litteral-2mee5je6y83k6",
+      "prompt": "Développe $5(x + 7)$.",
+      "choices": [
+        "5x + 7",
+        "x + 35",
+        "5x + 35",
+        "5x + 12"
+      ],
+      "correctIndex": 2,
+      "explanation": "On distribue $5$ : $5 \\times x + 5 \\times 7 = 5x + 35$."
+    },
+    {
+      "id": "5-litteral-2eijlnccwz5ul",
+      "prompt": "Calcule $5x - 4$ pour $x = 6$.",
+      "choices": [
+        "7",
+        "26",
+        "34",
+        "10"
+      ],
+      "correctIndex": 1,
+      "explanation": "On remplace $x$ par $6$ : $5 \\times 6 - 4 = 26$."
+    },
+    {
+      "id": "5-litteral-3pdf17khya9aj",
+      "prompt": "Réduis l'expression $9x - 8x$.",
+      "choices": [
+        "x^{2}",
+        "x",
+        "1",
+        "-72x"
+      ],
+      "correctIndex": 1,
+      "explanation": "On additionne les coefficients : $9 + (-8) = 1$, donc $x$."
+    },
+    {
+      "id": "5-litteral-t5sahpgxhdsd",
+      "prompt": "Développe $2(x + 4)$.",
+      "choices": [
+        "2x + 6",
+        "2x + 4",
+        "2x + 8",
+        "x + 8"
+      ],
+      "correctIndex": 2,
+      "explanation": "On distribue $2$ : $2 \\times x + 2 \\times 4 = 2x + 8$."
+    },
+    {
+      "id": "5-litteral-2t9jic9umpq4j",
+      "prompt": "Calcule $x^{2} - 2x$ pour $x = 1$.",
+      "choices": [
+        "-3",
+        "0",
+        "-2",
+        "-1"
+      ],
+      "correctIndex": 3,
+      "explanation": "$1^2 - 2 \\times 1 = 1 - 2 = -1$."
+    },
+    {
+      "id": "5-litteral-vg1zajl5qxkp",
+      "prompt": "Calcule $7x + 10$ pour $x = -4$.",
+      "choices": [
+        "13",
+        "-18",
+        "-38",
+        "42"
+      ],
+      "correctIndex": 1,
+      "explanation": "On remplace $x$ par $-4$ : $7 \\times (-4) + 10 = -18$."
+    },
+    {
+      "id": "5-litteral-t0y3umz0lxpz",
+      "prompt": "Réduis l'expression $-6x - x$.",
+      "choices": [
+        "-7",
+        "-7x^{2}",
+        "6x",
+        "-7x"
+      ],
+      "correctIndex": 3,
+      "explanation": "On additionne les coefficients : $-6 + (-1) = -7$, donc $-7x$."
+    },
+    {
+      "id": "5-litteral-2pe6srj6mv24b",
+      "prompt": "Développe $5(x - 9)$.",
+      "choices": [
+        "5x - 45",
+        "5x - 4",
+        "x - 45",
+        "5x - 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "On distribue $5$ : $5 \\times x + 5 \\times (-9) = 5x - 45$."
+    },
+    {
+      "id": "5-litteral-3bp4ys9hi91zp",
+      "prompt": "Calcule $x^{2} - 3x$ pour $x = 5$.",
+      "choices": [
+        "22",
+        "10",
+        "-40",
+        "-5"
+      ],
+      "correctIndex": 1,
+      "explanation": "$5^2 - 3 \\times 5 = 25 - 15 = 10$."
+    },
+    {
+      "id": "5-litteral-127y2raie64nv",
+      "prompt": "Calcule $9x - 9$ pour $x = 1$.",
+      "choices": [
+        "-72",
+        "0",
+        "1",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "On remplace $x$ par $1$ : $9 \\times 1 - 9 = 0$."
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "chapterId": "4-equations",
+  "questions": [
+    {
+      "id": "4-equations-3rmv13xlljts1",
+      "prompt": "Quel nombre est solution de $2x + 1 = 7$ ?",
+      "choices": [
+        "4",
+        "-3",
+        "3",
+        "\\frac{7}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$2x = 7 - 1 = 6$ donc $x = 3$. Vérification : $2 \\times 3 + 1 = 7$."
+    },
+    {
+      "id": "4-equations-o5hgsw29h0f9",
+      "prompt": "Résous $x + 12 = 17$.",
+      "choices": [
+        "29",
+        "-5",
+        "5",
+        "6"
+      ],
+      "correctIndex": 2,
+      "explanation": "On soustrait $12$ des deux côtés : $x = 17 - 12 = 5$."
+    },
+    {
+      "id": "4-equations-1xz4phxpaqks3",
+      "prompt": "Résous $5x = 55$.",
+      "choices": [
+        "50",
+        "-11",
+        "11",
+        "60"
+      ],
+      "correctIndex": 2,
+      "explanation": "On divise par $5$ : $x = \\frac{55}{5} = 11$."
+    },
+    {
+      "id": "4-equations-1uym4rmy3m4ac",
+      "prompt": "Résous $-5x - 2 = 23$.",
+      "choices": [
+        "-4",
+        "25",
+        "5",
+        "-5"
+      ],
+      "correctIndex": 3,
+      "explanation": "$-5x = 23 - (-2) = 25$, donc $x = \\frac{25}{-5} = -5$."
+    },
+    {
+      "id": "4-equations-2upvt9so8l00r",
+      "prompt": "Résous $x - 10 = -9x - 20$.",
+      "choices": [
+        "-1",
+        "-10",
+        "1",
+        "0"
+      ],
+      "correctIndex": 0,
+      "explanation": "On regroupe : $10x = -20 - (-10) = -10$, donc $x = -1$."
+    },
+    {
+      "id": "4-equations-1h8msm95bl003",
+      "prompt": "Résous $x + 2 = -4$.",
+      "choices": [
+        "-2",
+        "6",
+        "-5",
+        "-6"
+      ],
+      "correctIndex": 3,
+      "explanation": "On soustrait $2$ des deux côtés : $x = -4 - 2 = -6$."
+    },
+    {
+      "id": "4-equations-3gpgjz91rscl9",
+      "prompt": "Résous $-9x = 81$.",
+      "choices": [
+        "90",
+        "9",
+        "72",
+        "-9"
+      ],
+      "correctIndex": 3,
+      "explanation": "On divise par $(-9)$ : $x = \\frac{81}{-9} = -9$."
+    },
+    {
+      "id": "4-equations-1egkd3ifjgfl",
+      "prompt": "Résous $-9x - 10 = -46$.",
+      "choices": [
+        "-4",
+        "5",
+        "4",
+        "-36"
+      ],
+      "correctIndex": 2,
+      "explanation": "$-9x = -46 - (-10) = -36$, donc $x = \\frac{-36}{-9} = 4$."
+    },
+    {
+      "id": "4-equations-2sgvmqg0u7trh",
+      "prompt": "Résous $-2x + 11 = -5x - 4$.",
+      "choices": [
+        "-15",
+        "5",
+        "-3",
+        "-5"
+      ],
+      "correctIndex": 3,
+      "explanation": "On regroupe : $3x = -4 - 11 = -15$, donc $x = -5$."
+    },
+    {
+      "id": "4-equations-2vr3rwtiayqvg",
+      "prompt": "Résous $x - 9 = -13$.",
+      "choices": [
+        "-3",
+        "-4",
+        "4",
+        "-22"
+      ],
+      "correctIndex": 1,
+      "explanation": "On soustrait $(-9)$ des deux côtés : $x = -13 - (-9) = -4$."
+    },
+    {
+      "id": "4-equations-3t9rqf18ueelg",
+      "prompt": "Résous $-2x = -10$.",
+      "choices": [
+        "-8",
+        "-12",
+        "5",
+        "-5"
+      ],
+      "correctIndex": 2,
+      "explanation": "On divise par $(-2)$ : $x = \\frac{-10}{-2} = 5$."
+    },
+    {
+      "id": "4-equations-33wgg7s1rh8mo",
+      "prompt": "Résous $8x - 4 = -60$.",
+      "choices": [
+        "7",
+        "-6",
+        "-56",
+        "-7"
+      ],
+      "correctIndex": 3,
+      "explanation": "$8x = -60 - (-4) = -56$, donc $x = \\frac{-56}{8} = -7$."
+    },
+    {
+      "id": "4-equations-3577ovqizfak4",
+      "prompt": "Résous $x - 2 = 4x - 5$.",
+      "choices": [
+        "1",
+        "3",
+        "-3",
+        "-1"
+      ],
+      "correctIndex": 0,
+      "explanation": "On regroupe : $-3x = -5 - (-2) = -3$, donc $x = 1$."
+    },
+    {
+      "id": "4-equations-32ed15dab2j59",
+      "prompt": "Résous $x - 3 = 5$.",
+      "choices": [
+        "8",
+        "2",
+        "9",
+        "-8"
+      ],
+      "correctIndex": 0,
+      "explanation": "On soustrait $(-3)$ des deux côtés : $x = 5 - (-3) = 8$."
+    },
+    {
+      "id": "4-equations-1ue9mgy6df5ex",
+      "prompt": "Résous $-8x = 24$.",
+      "choices": [
+        "3",
+        "32",
+        "16",
+        "-3"
+      ],
+      "correctIndex": 3,
+      "explanation": "On divise par $(-8)$ : $x = \\frac{24}{-8} = -3$."
+    },
+    {
+      "id": "4-equations-1q3jbjet5jhm9",
+      "prompt": "Résous $4x + 7 = -25$.",
+      "choices": [
+        "-32",
+        "-7",
+        "8",
+        "-8"
+      ],
+      "correctIndex": 3,
+      "explanation": "$4x = -25 - 7 = -32$, donc $x = \\frac{-32}{4} = -8$."
+    },
+    {
+      "id": "4-equations-1wnx8etjgm05w",
+      "prompt": "Résous $8x + 8 = -9x + 42$.",
+      "choices": [
+        "4",
+        "-2",
+        "34",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "On regroupe : $17x = 42 - 8 = 34$, donc $x = 2$."
+    },
+    {
+      "id": "4-equations-27xcehsh7hi6u",
+      "prompt": "Résous $x + 9 = 13$.",
+      "choices": [
+        "4",
+        "-4",
+        "5",
+        "22"
+      ],
+      "correctIndex": 0,
+      "explanation": "On soustrait $9$ des deux côtés : $x = 13 - 9 = 4$."
+    },
+    {
+      "id": "4-equations-82vfbjp2082w",
+      "prompt": "Résous $6x = 18$.",
+      "choices": [
+        "12",
+        "24",
+        "3",
+        "-3"
+      ],
+      "correctIndex": 2,
+      "explanation": "On divise par $6$ : $x = \\frac{18}{6} = 3$."
+    },
+    {
+      "id": "4-equations-w71qrwi59yjg",
+      "prompt": "Résous $8x + 12 = 44$.",
+      "choices": [
+        "4",
+        "32",
+        "-4",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "$8x = 44 - 12 = 32$, donc $x = \\frac{32}{8} = 4$."
+    },
+    {
+      "id": "4-equations-xnq82wpsarkn",
+      "prompt": "Résous $4x + 3 = 3x + 4$.",
+      "choices": [
+        "1",
+        "-1",
+        "3",
+        "2"
+      ],
+      "correctIndex": 0,
+      "explanation": "On regroupe : $x = 4 - 3 = 1$, donc $x = 1$."
+    },
+    {
+      "id": "4-equations-18gvwmuee8nw9",
+      "prompt": "Résous $x + 13 = 14$.",
+      "choices": [
+        "-1",
+        "27",
+        "1",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "On soustrait $13$ des deux côtés : $x = 14 - 13 = 1$."
+    },
+    {
+      "id": "4-equations-29kpa4xyc3vt",
+      "prompt": "Résous $-9x = 45$.",
+      "choices": [
+        "5",
+        "54",
+        "36",
+        "-5"
+      ],
+      "correctIndex": 3,
+      "explanation": "On divise par $(-9)$ : $x = \\frac{45}{-9} = -5$."
+    },
+    {
+      "id": "4-equations-27nnrqdrenfwd",
+      "prompt": "Résous $4x - 6 = 26$.",
+      "choices": [
+        "-8",
+        "9",
+        "32",
+        "8"
+      ],
+      "correctIndex": 3,
+      "explanation": "$4x = 26 - (-6) = 32$, donc $x = \\frac{32}{4} = 8$."
+    },
+    {
+      "id": "4-equations-qh2vqittkafg",
+      "prompt": "Résous $x - 12 = 3x - 30$.",
+      "choices": [
+        "9",
+        "11",
+        "-18",
+        "-9"
+      ],
+      "correctIndex": 0,
+      "explanation": "On regroupe : $-2x = -30 - (-12) = -18$, donc $x = 9$."
+    }
+  ]
+}

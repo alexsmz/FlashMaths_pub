@@ -1,0 +1,305 @@
+{
+  "chapterId": "2-vecteurs",
+  "questions": [
+    {
+      "id": "vect-001",
+      "prompt": "Avec $A(1\\,;2)$ et $B(4\\,;-2)$, les coordonnées de $\\vec{AB}$ sont :",
+      "choices": [
+        "(3\\,;-4)",
+        "(-3\\,;4)",
+        "(5\\,;0)",
+        "(3\\,;4)"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\vec{AB}(x_B - x_A\\,;y_B - y_A) = (4-1\\,;-2-2) = (3\\,;-4)$."
+    },
+    {
+      "id": "vect-002",
+      "prompt": "La norme du vecteur $\\vec{u}(3\\,;-4)$ est :",
+      "choices": [
+        "7",
+        "1",
+        "5",
+        "\\sqrt{7}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\|\\vec{u}\\| = \\sqrt{3^2 + (-4)^2} = \\sqrt{25} = 5$."
+    },
+    {
+      "id": "vect-003",
+      "prompt": "Le milieu de $[AB]$ avec $A(2\\,;5)$ et $B(6\\,;-1)$ est :",
+      "choices": [
+        "(8\\,;4)",
+        "(4\\,;2)",
+        "(2\\,;-3)",
+        "(4\\,;3)"
+      ],
+      "correctIndex": 1,
+      "explanation": "$I\\left(\\frac{2+6}{2}\\,;\\frac{5+(-1)}{2}\\right) = (4\\,;2)$."
+    },
+    {
+      "id": "vect-004",
+      "prompt": "Pour quelle valeur de $k$ les vecteurs $\\vec{u}(2\\,;3)$ et $\\vec{v}(6\\,;k)$ sont-ils colinéaires ?",
+      "choices": [
+        "4",
+        "-9",
+        "1",
+        "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\det(\\vec{u},\\vec{v}) = 2k - 3 \\times 6 = 0 \\iff k = 9$."
+    },
+    {
+      "id": "vect-005",
+      "prompt": "D'après la relation de Chasles, $\\vec{AB} + \\vec{BC}$ est égal à :",
+      "choices": [
+        "\\vec{AC}",
+        "\\vec{CA}",
+        "\\vec{BA}",
+        "\\vec{0}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Relation de Chasles : $\\vec{AB} + \\vec{BC} = \\vec{AC}$."
+    },
+    {
+      "id": "vect-006",
+      "prompt": "$ABCD$ est un parallélogramme si et seulement si $\\vec{AB}$ est égal à :",
+      "choices": [
+        "\\vec{CD}",
+        "\\vec{AD}",
+        "\\vec{DC}",
+        "\\vec{BC}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$ABCD$ est un parallélogramme $\\iff \\vec{AB} = \\vec{DC}$ (attention à l'ordre des lettres)."
+    },
+    {
+      "id": "vect-007",
+      "prompt": "Calculer $\\det(\\vec{u},\\vec{v})$ pour $\\vec{u}(1\\,;2)$ et $\\vec{v}(3\\,;5)$.",
+      "choices": [
+        "1",
+        "-1",
+        "11",
+        "-11"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\det(\\vec{u},\\vec{v}) = 1 \\times 5 - 2 \\times 3 = 5 - 6 = -1$."
+    },
+    {
+      "id": "2-vecteurs-2n4f9xmb857jg",
+      "prompt": "D'après la relation de Chasles, $\\vec{AB} + \\vec{BC}$ est égal à…",
+      "choices": [
+        "\\vec{AB}",
+        "\\vec{BA}",
+        "\\vec{AC}",
+        "\\vec{CA}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chasles : $\\vec{AB} + \\vec{BC} = \\vec{AC}$ (on « enchaîne » les points)."
+    },
+    {
+      "id": "2-vecteurs-1pilegp4836qn",
+      "prompt": "Soient $A(0\\,;\\,4)$ et $B(3\\,;\\,7)$. Quelles sont les coordonnées de $\\vec{AB}$ ?",
+      "choices": [
+        "(4\\,;\\,3)",
+        "(3\\,;\\,11)",
+        "(3\\,;\\,3)",
+        "(-3\\,;\\,-3)"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\vec{AB}\\,(x_B - x_A\\,;\\,y_B - y_A) = (3\\,;\\,3)$."
+    },
+    {
+      "id": "2-vecteurs-2wwmt49xgrcnm",
+      "prompt": "Soient $\\vec{u}(0\\,;\\,0)$ et $\\vec{v}(0\\,;\\,9)$. Quelles sont les coordonnées de $\\vec{u} + \\vec{v}$ ?",
+      "choices": [
+        "(0\\,;\\,9)",
+        "(0\\,;\\,-9)",
+        "(0\\,;\\,0)",
+        "(1\\,;\\,8)"
+      ],
+      "correctIndex": 0,
+      "explanation": "On additionne coordonnée par coordonnée : $(0\\,;\\,9)$."
+    },
+    {
+      "id": "2-vecteurs-3e59op20boies",
+      "prompt": "Quelle est la norme du vecteur $\\vec{u}(-7\\,;\\,-24)$ ?",
+      "choices": [
+        "25",
+        "625",
+        "26",
+        "31"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\|\\vec{u}\\| = \\sqrt{(-7)^{2} + (-24)^{2}} = \\sqrt{625} = 25$."
+    },
+    {
+      "id": "2-vecteurs-5n0xzzs8cxcn",
+      "prompt": "Quelles sont les coordonnées du milieu de $[AB]$ avec $A(8\\,;\\,7)$ et $B(6\\,;\\,9)$ ?",
+      "choices": [
+        "(-1\\,;\\,1)",
+        "(7\\,;\\,8)",
+        "(14\\,;\\,16)",
+        "(8\\,;\\,7)"
+      ],
+      "correctIndex": 1,
+      "explanation": "$M\\left(\\frac{x_A + x_B}{2}\\,;\\,\\frac{y_A + y_B}{2}\\right) = (7\\,;\\,8)$."
+    },
+    {
+      "id": "2-vecteurs-3mufpirkuos2k",
+      "prompt": "Soient $A(1\\,;\\,8)$ et $B(-5\\,;\\,5)$. Quelles sont les coordonnées de $\\vec{AB}$ ?",
+      "choices": [
+        "(-3\\,;\\,-6)",
+        "(-4\\,;\\,13)",
+        "(-6\\,;\\,-3)",
+        "(6\\,;\\,3)"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\vec{AB}\\,(x_B - x_A\\,;\\,y_B - y_A) = (-6\\,;\\,-3)$."
+    },
+    {
+      "id": "2-vecteurs-vxtytp1ha857",
+      "prompt": "Soient $\\vec{u}(2\\,;\\,-3)$ et $\\vec{v}(-3\\,;\\,-1)$. Quelles sont les coordonnées de $\\vec{u} + \\vec{v}$ ?",
+      "choices": [
+        "(-1\\,;\\,-4)",
+        "(0\\,;\\,-5)",
+        "(5\\,;\\,-2)",
+        "(-6\\,;\\,3)"
+      ],
+      "correctIndex": 0,
+      "explanation": "On additionne coordonnée par coordonnée : $(-1\\,;\\,-4)$."
+    },
+    {
+      "id": "2-vecteurs-8th11l3jc1gw",
+      "prompt": "Quelle est la norme du vecteur $\\vec{u}(-20\\,;\\,-21)$ ?",
+      "choices": [
+        "29",
+        "41",
+        "30",
+        "841"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\|\\vec{u}\\| = \\sqrt{(-20)^{2} + (-21)^{2}} = \\sqrt{841} = 29$."
+    },
+    {
+      "id": "2-vecteurs-13ngjdx6hpgc9",
+      "prompt": "Quelles sont les coordonnées du milieu de $[AB]$ avec $A(5\\,;\\,-1)$ et $B(3\\,;\\,-7)$ ?",
+      "choices": [
+        "(8\\,;\\,-8)",
+        "(-1\\,;\\,-3)",
+        "(4\\,;\\,-4)",
+        "(-4\\,;\\,4)"
+      ],
+      "correctIndex": 2,
+      "explanation": "$M\\left(\\frac{x_A + x_B}{2}\\,;\\,\\frac{y_A + y_B}{2}\\right) = (4\\,;\\,-4)$."
+    },
+    {
+      "id": "2-vecteurs-7o8fzps6fomo",
+      "prompt": "Soient $A(4\\,;\\,-6)$ et $B(1\\,;\\,-3)$. Quelles sont les coordonnées de $\\vec{AB}$ ?",
+      "choices": [
+        "(-2\\,;\\,3)",
+        "(-3\\,;\\,3)",
+        "(3\\,;\\,-3)",
+        "(5\\,;\\,-9)"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\vec{AB}\\,(x_B - x_A\\,;\\,y_B - y_A) = (-3\\,;\\,3)$."
+    },
+    {
+      "id": "2-vecteurs-1bvlusa1a8mph",
+      "prompt": "Soient $\\vec{u}(-9\\,;\\,-6)$ et $\\vec{v}(7\\,;\\,-3)$. Quelles sont les coordonnées de $\\vec{u} + \\vec{v}$ ?",
+      "choices": [
+        "(-2\\,;\\,-9)",
+        "(-16\\,;\\,-3)",
+        "(-15\\,;\\,4)",
+        "(-63\\,;\\,18)"
+      ],
+      "correctIndex": 0,
+      "explanation": "On additionne coordonnée par coordonnée : $(-2\\,;\\,-9)$."
+    },
+    {
+      "id": "2-vecteurs-2oqdgpnokae2h",
+      "prompt": "Quelle est la norme du vecteur $\\vec{u}(12\\,;\\,-16)$ ?",
+      "choices": [
+        "4",
+        "400",
+        "28",
+        "20"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\|\\vec{u}\\| = \\sqrt{12^{2} + (-16)^{2}} = \\sqrt{400} = 20$."
+    },
+    {
+      "id": "2-vecteurs-23pm99o4629kl",
+      "prompt": "Quelles sont les coordonnées du milieu de $[AB]$ avec $A(4\\,;\\,1)$ et $B(4\\,;\\,9)$ ?",
+      "choices": [
+        "(8\\,;\\,10)",
+        "(0\\,;\\,4)",
+        "(4\\,;\\,5)",
+        "(5\\,;\\,4)"
+      ],
+      "correctIndex": 2,
+      "explanation": "$M\\left(\\frac{x_A + x_B}{2}\\,;\\,\\frac{y_A + y_B}{2}\\right) = (4\\,;\\,5)$."
+    },
+    {
+      "id": "2-vecteurs-1xmofso5clhv7",
+      "prompt": "Soient $A(0\\,;\\,3)$ et $B(1\\,;\\,-6)$. Quelles sont les coordonnées de $\\vec{AB}$ ?",
+      "choices": [
+        "(-9\\,;\\,1)",
+        "(-1\\,;\\,9)",
+        "(1\\,;\\,-3)",
+        "(1\\,;\\,-9)"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\vec{AB}\\,(x_B - x_A\\,;\\,y_B - y_A) = (1\\,;\\,-9)$."
+    },
+    {
+      "id": "2-vecteurs-1j8f9vs04wx95",
+      "prompt": "Soient $\\vec{u}(5\\,;\\,-9)$ et $\\vec{v}(-2\\,;\\,-9)$. Quelles sont les coordonnées de $\\vec{u} + \\vec{v}$ ?",
+      "choices": [
+        "(-4\\,;\\,-11)",
+        "(3\\,;\\,-18)",
+        "(7\\,;\\,0)",
+        "(-10\\,;\\,81)"
+      ],
+      "correctIndex": 1,
+      "explanation": "On additionne coordonnée par coordonnée : $(3\\,;\\,-18)$."
+    },
+    {
+      "id": "2-vecteurs-35mxszw0kuo8w",
+      "prompt": "Quelle est la norme du vecteur $\\vec{u}(6\\,;\\,-8)$ ?",
+      "choices": [
+        "10",
+        "2",
+        "14",
+        "100"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\|\\vec{u}\\| = \\sqrt{6^{2} + (-8)^{2}} = \\sqrt{100} = 10$."
+    },
+    {
+      "id": "2-vecteurs-3n5rylwdun9od",
+      "prompt": "Quelles sont les coordonnées du milieu de $[AB]$ avec $A(9\\,;\\,6)$ et $B(7\\,;\\,10)$ ?",
+      "choices": [
+        "(8\\,;\\,8)",
+        "(9\\,;\\,9)",
+        "(16\\,;\\,16)",
+        "(-1\\,;\\,2)"
+      ],
+      "correctIndex": 0,
+      "explanation": "$M\\left(\\frac{x_A + x_B}{2}\\,;\\,\\frac{y_A + y_B}{2}\\right) = (8\\,;\\,8)$."
+    },
+    {
+      "id": "2-vecteurs-2l7o8c7kqf8i7",
+      "prompt": "Soient $A(-8\\,;\\,2)$ et $B(8\\,;\\,-1)$. Quelles sont les coordonnées de $\\vec{AB}$ ?",
+      "choices": [
+        "(0\\,;\\,1)",
+        "(16\\,;\\,-3)",
+        "(-3\\,;\\,16)",
+        "(-16\\,;\\,3)"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\vec{AB}\\,(x_B - x_A\\,;\\,y_B - y_A) = (16\\,;\\,-3)$."
+    }
+  ]
+}

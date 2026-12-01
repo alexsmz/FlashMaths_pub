@@ -1,0 +1,305 @@
+{
+  "chapterId": "3-arithmetique",
+  "questions": [
+    {
+      "id": "3-arithmetique-ujqfl6ebjuvr",
+      "prompt": "Quel est le plus petit nombre premier ?",
+      "choices": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un nombre premier a exactement deux diviseurs : $1$ et lui-même. $1$ n'en a qu'un, donc le plus petit est $2$."
+    },
+    {
+      "id": "3-arithmetique-25k9c43gjqebq",
+      "prompt": "Quel est le PGCD de $132$ et $144$ ?",
+      "choices": [
+        "132",
+        "1584",
+        "24",
+        "12"
+      ],
+      "correctIndex": 3,
+      "explanation": "$132 = 12 \\times 11$ et $144 = 12 \\times 12$ avec $11$ et $12$ premiers entre eux : PGCD $= 12$."
+    },
+    {
+      "id": "3-arithmetique-2h3uty75zf4s7",
+      "prompt": "Quelle est la décomposition en facteurs premiers de $12$ ?",
+      "choices": [
+        "5^{2} \\times 3",
+        "2^{2} \\times 3^{2}",
+        "2^{2} \\times 3",
+        "2 \\times 3"
+      ],
+      "correctIndex": 2,
+      "explanation": "On divise successivement par les nombres premiers : $12 = 2^{2} \\times 3$."
+    },
+    {
+      "id": "3-arithmetique-gyrqfsqx31o8",
+      "prompt": "Lequel de ces nombres est premier ?",
+      "choices": [
+        "37",
+        "91",
+        "69",
+        "27"
+      ],
+      "correctIndex": 0,
+      "explanation": "$37$ n'a que deux diviseurs, $1$ et lui-même. Les autres se décomposent : $91 = 7 \\times 13 ; 69 = 3 \\times 23 ; 27 = 3 \\times 9$."
+    },
+    {
+      "id": "3-arithmetique-14d528kwvaw1f",
+      "prompt": "Lequel de ces nombres est divisible par $5$ ?",
+      "choices": [
+        "228",
+        "765",
+        "261",
+        "884"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un nombre est divisible par $5$ si il se termine par $0$ ou $5$ : c'est le cas de $765$."
+    },
+    {
+      "id": "3-arithmetique-1b0gr3tfd9jis",
+      "prompt": "Quel est le PGCD de $12$ et $30$ ?",
+      "choices": [
+        "10",
+        "60",
+        "12",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "$12 = 6 \\times 2$ et $30 = 6 \\times 5$ avec $2$ et $5$ premiers entre eux : PGCD $= 6$."
+    },
+    {
+      "id": "3-arithmetique-3pl7m4a47bd1l",
+      "prompt": "Quelle est la décomposition en facteurs premiers de $847$ ?",
+      "choices": [
+        "7 \\times 11^{2}",
+        "7 \\times 11^{3}",
+        "7^{2} \\times 11^{2}",
+        "2 \\times 11^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "On divise successivement par les nombres premiers : $847 = 7 \\times 11^{2}$."
+    },
+    {
+      "id": "3-arithmetique-3ft28i53kg89x",
+      "prompt": "Lequel de ces nombres est divisible par $9$ ?",
+      "choices": [
+        "523",
+        "486",
+        "446",
+        "903"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un nombre est divisible par $9$ si la somme de ses chiffres est divisible par $9$ : c'est le cas de $486$."
+    },
+    {
+      "id": "3-arithmetique-z8qxvdn0c6ta",
+      "prompt": "Quel est le PGCD de $40$ et $44$ ?",
+      "choices": [
+        "8",
+        "4",
+        "40",
+        "440"
+      ],
+      "correctIndex": 1,
+      "explanation": "$40 = 4 \\times 10$ et $44 = 4 \\times 11$ avec $10$ et $11$ premiers entre eux : PGCD $= 4$."
+    },
+    {
+      "id": "3-arithmetique-356piloevuscc",
+      "prompt": "Quelle est la décomposition en facteurs premiers de $4900$ ?",
+      "choices": [
+        "2^{2} \\times 5^{2} \\times 7^{3}",
+        "2^{2} \\times 5^{2} \\times 7^{2}",
+        "2 \\times 5^{2} \\times 7^{2}",
+        "2^{2} \\times 5^{3} \\times 7^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "On divise successivement par les nombres premiers : $4900 = 2^{2} \\times 5^{2} \\times 7^{2}$."
+    },
+    {
+      "id": "3-arithmetique-1jogm00jvz5o0",
+      "prompt": "Quel est le PGCD de $117$ et $65$ ?",
+      "choices": [
+        "65",
+        "585",
+        "26",
+        "13"
+      ],
+      "correctIndex": 3,
+      "explanation": "$117 = 13 \\times 9$ et $65 = 13 \\times 5$ avec $9$ et $5$ premiers entre eux : PGCD $= 13$."
+    },
+    {
+      "id": "3-arithmetique-11wkfahps3zt4",
+      "prompt": "Quelle est la décomposition en facteurs premiers de $1210$ ?",
+      "choices": [
+        "2 \\times 5^{2} \\times 11^{2}",
+        "2^{2} \\times 5 \\times 11^{2}",
+        "3 \\times 5 \\times 11^{2}",
+        "2 \\times 5 \\times 11^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "On divise successivement par les nombres premiers : $1210 = 2 \\times 5 \\times 11^{2}$."
+    },
+    {
+      "id": "3-arithmetique-2tur978itztl9",
+      "prompt": "Lequel de ces nombres est divisible par $4$ ?",
+      "choices": [
+        "144",
+        "629",
+        "475",
+        "102"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un nombre est divisible par $4$ si ses deux derniers chiffres forment un multiple de $4$ : c'est le cas de $144$."
+    },
+    {
+      "id": "3-arithmetique-1541r23ylnpkr",
+      "prompt": "Quel est le PGCD de $90$ et $81$ ?",
+      "choices": [
+        "81",
+        "18",
+        "9",
+        "810"
+      ],
+      "correctIndex": 2,
+      "explanation": "$90 = 9 \\times 10$ et $81 = 9 \\times 9$ avec $10$ et $9$ premiers entre eux : PGCD $= 9$."
+    },
+    {
+      "id": "3-arithmetique-5r2sm0xkdv31",
+      "prompt": "Quelle est la décomposition en facteurs premiers de $10$ ?",
+      "choices": [
+        "2 \\times 5",
+        "2 \\times 5^{2}",
+        "2^{2} \\times 5",
+        "3 \\times 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "On divise successivement par les nombres premiers : $10 = 2 \\times 5$."
+    },
+    {
+      "id": "3-arithmetique-3vuh8thak3qs2",
+      "prompt": "Quel est le PGCD de $40$ et $25$ ?",
+      "choices": [
+        "200",
+        "25",
+        "10",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "$40 = 5 \\times 8$ et $25 = 5 \\times 5$ avec $8$ et $5$ premiers entre eux : PGCD $= 5$."
+    },
+    {
+      "id": "3-arithmetique-6mmsydacv29p",
+      "prompt": "Quelle est la décomposition en facteurs premiers de $4725$ ?",
+      "choices": [
+        "2^{3} \\times 5^{2} \\times 7",
+        "3^{3} \\times 5^{2} \\times 7",
+        "3^{3} \\times 5^{2} \\times 7^{2}",
+        "3^{4} \\times 5^{2} \\times 7"
+      ],
+      "correctIndex": 1,
+      "explanation": "On divise successivement par les nombres premiers : $4725 = 3^{3} \\times 5^{2} \\times 7$."
+    },
+    {
+      "id": "3-arithmetique-tsptnw3wnli1",
+      "prompt": "Quel est le PGCD de $117$ et $26$ ?",
+      "choices": [
+        "13",
+        "26",
+        "234",
+        "18"
+      ],
+      "correctIndex": 0,
+      "explanation": "$117 = 13 \\times 9$ et $26 = 13 \\times 2$ avec $9$ et $2$ premiers entre eux : PGCD $= 13$."
+    },
+    {
+      "id": "3-arithmetique-26f8cgxs4l793",
+      "prompt": "Quelle est la décomposition en facteurs premiers de $3773$ ?",
+      "choices": [
+        "7^{3} \\times 11",
+        "7^{2} \\times 11",
+        "7^{4} \\times 11",
+        "2^{3} \\times 11"
+      ],
+      "correctIndex": 0,
+      "explanation": "On divise successivement par les nombres premiers : $3773 = 7^{3} \\times 11$."
+    },
+    {
+      "id": "3-arithmetique-sy6pvc9tyxkl",
+      "prompt": "Quel est le PGCD de $42$ et $54$ ?",
+      "choices": [
+        "42",
+        "6",
+        "12",
+        "378"
+      ],
+      "correctIndex": 1,
+      "explanation": "$42 = 6 \\times 7$ et $54 = 6 \\times 9$ avec $7$ et $9$ premiers entre eux : PGCD $= 6$."
+    },
+    {
+      "id": "3-arithmetique-2l02ypti1jjuf",
+      "prompt": "Quelle est la décomposition en facteurs premiers de $539$ ?",
+      "choices": [
+        "7 \\times 11",
+        "7^{2} \\times 11",
+        "7^{3} \\times 11",
+        "7^{2} \\times 11^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "On divise successivement par les nombres premiers : $539 = 7^{2} \\times 11$."
+    },
+    {
+      "id": "3-arithmetique-2iljoemzlge33",
+      "prompt": "Lequel de ces nombres est divisible par $3$ ?",
+      "choices": [
+        "796",
+        "413",
+        "279",
+        "241"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un nombre est divisible par $3$ si la somme de ses chiffres est divisible par $3$ : c'est le cas de $279$."
+    },
+    {
+      "id": "3-arithmetique-3dus983rufk07",
+      "prompt": "Quel est le PGCD de $30$ et $42$ ?",
+      "choices": [
+        "30",
+        "210",
+        "12",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "$30 = 6 \\times 5$ et $42 = 6 \\times 7$ avec $5$ et $7$ premiers entre eux : PGCD $= 6$."
+    },
+    {
+      "id": "3-arithmetique-14l48v1zg049b",
+      "prompt": "Quelle est la décomposition en facteurs premiers de $1323$ ?",
+      "choices": [
+        "2^{3} \\times 7^{2}",
+        "3^{2} \\times 7^{2}",
+        "3^{4} \\times 7^{2}",
+        "3^{3} \\times 7^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "On divise successivement par les nombres premiers : $1323 = 3^{3} \\times 7^{2}$."
+    },
+    {
+      "id": "3-arithmetique-tyl8p9zzy1g0",
+      "prompt": "Quel est le PGCD de $72$ et $99$ ?",
+      "choices": [
+        "792",
+        "18",
+        "72",
+        "9"
+      ],
+      "correctIndex": 3,
+      "explanation": "$72 = 9 \\times 8$ et $99 = 9 \\times 11$ avec $8$ et $11$ premiers entre eux : PGCD $= 9$."
+    }
+  ]
+}

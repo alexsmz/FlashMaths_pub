@@ -1,0 +1,305 @@
+{
+  "chapterId": "6-fractions",
+  "questions": [
+    {
+      "id": "6-fractions-28at8levhffwx",
+      "prompt": "Quelle fraction est égale à $\\frac{1}{2}$ ?",
+      "choices": [
+        "\\frac{2}{6}",
+        "\\frac{3}{5}",
+        "\\frac{2}{3}",
+        "\\frac{4}{8}"
+      ],
+      "correctIndex": 3,
+      "explanation": "On multiplie numérateur et dénominateur par $4$ : $\\frac{1 \\times 4}{2 \\times 4} = \\frac{4}{8}$."
+    },
+    {
+      "id": "6-fractions-1gt6cgci6hdgo",
+      "prompt": "Que représente $\\frac{3}{4}$ d'une heure (en minutes) ?",
+      "choices": [
+        "45",
+        "40",
+        "34",
+        "75"
+      ],
+      "correctIndex": 0,
+      "explanation": "$60 \\div 4 = 15$ puis $3 \\times 15 = 45$ minutes."
+    },
+    {
+      "id": "6-fractions-3h9v6rm3e6okz",
+      "prompt": "Calcule $\\frac{1}{3}$ de $24$.",
+      "choices": [
+        "8",
+        "24",
+        "9",
+        "16"
+      ],
+      "correctIndex": 0,
+      "explanation": "$24 \\div 3 = 8$, puis $8 \\times 1 = 8$."
+    },
+    {
+      "id": "6-fractions-12frcbb5g2uno",
+      "prompt": "Complète : $\\frac{1}{4} = \\frac{\\ldots}{24}$",
+      "choices": [
+        "5",
+        "6",
+        "7",
+        "23"
+      ],
+      "correctIndex": 1,
+      "explanation": "On a multiplié le dénominateur par $6$, on fait de même pour le numérateur : $1 \\times 6 = 6$."
+    },
+    {
+      "id": "6-fractions-pbhsg5fohvm8",
+      "prompt": "Quelle est l'écriture décimale de $\\frac{15}{20}$ ?",
+      "choices": [
+        "15,\\!20",
+        "7,\\!5",
+        "0,\\!75",
+        "0,\\!85"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{15}{20} = 15 \\div 20 = 0,\\!75$."
+    },
+    {
+      "id": "6-fractions-1mu7pqu1xcbka",
+      "prompt": "Laquelle de ces fractions est supérieure à $1$ ?",
+      "choices": [
+        "\\frac{4}{5}",
+        "\\frac{1}{3}",
+        "2",
+        "\\frac{1}{12}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une fraction est supérieure à $1$ quand son numérateur dépasse son dénominateur : $2$."
+    },
+    {
+      "id": "6-fractions-3jiew4rba45rl",
+      "prompt": "Calcule $\\frac{1}{2}$ de $12$.",
+      "choices": [
+        "12",
+        "5",
+        "7",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "$12 \\div 2 = 6$, puis $6 \\times 1 = 6$."
+    },
+    {
+      "id": "6-fractions-irkj9bjy52yr",
+      "prompt": "Quelle est l'écriture décimale de $\\frac{7}{10}$ ?",
+      "choices": [
+        "0,\\!8",
+        "7,\\!10",
+        "0,\\!7",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{7}{10} = 7 \\div 10 = 0,\\!7$."
+    },
+    {
+      "id": "6-fractions-3rombc1ioy754",
+      "prompt": "Laquelle de ces fractions est inférieure à $1$ ?",
+      "choices": [
+        "\\frac{11}{8}",
+        "\\frac{4}{3}",
+        "\\frac{3}{2}",
+        "\\frac{6}{7}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Une fraction est inférieure à $1$ quand son numérateur est plus petit que son dénominateur : $\\frac{6}{7}$."
+    },
+    {
+      "id": "6-fractions-1fm1hgoskww9w",
+      "prompt": "Calcule $\\frac{2}{8}$ de $16$.",
+      "choices": [
+        "12",
+        "32",
+        "4",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "$16 \\div 8 = 2$, puis $2 \\times 2 = 4$."
+    },
+    {
+      "id": "6-fractions-3fd0xy8bzsf6w",
+      "prompt": "Complète : $\\frac{4}{7} = \\frac{\\ldots}{56}$",
+      "choices": [
+        "12",
+        "33",
+        "32",
+        "52"
+      ],
+      "correctIndex": 2,
+      "explanation": "On a multiplié le dénominateur par $8$, on fait de même pour le numérateur : $4 \\times 8 = 32$."
+    },
+    {
+      "id": "6-fractions-1w5u82uy4nmjr",
+      "prompt": "Quelle est l'écriture décimale de $\\frac{31}{50}$ ?",
+      "choices": [
+        "0,\\!72",
+        "6,\\!2",
+        "0,\\!62",
+        "31,\\!50"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{31}{50} = 31 \\div 50 = 0,\\!62$."
+    },
+    {
+      "id": "6-fractions-3rydpnix5qabe",
+      "prompt": "Calcule $\\frac{1}{5}$ de $35$.",
+      "choices": [
+        "7",
+        "8",
+        "28",
+        "35"
+      ],
+      "correctIndex": 0,
+      "explanation": "$35 \\div 5 = 7$, puis $7 \\times 1 = 7$."
+    },
+    {
+      "id": "6-fractions-3ms5ur67cg9jm",
+      "prompt": "Complète : $\\frac{8}{9} = \\frac{\\ldots}{18}$",
+      "choices": [
+        "16",
+        "10",
+        "17",
+        "24"
+      ],
+      "correctIndex": 0,
+      "explanation": "On a multiplié le dénominateur par $2$, on fait de même pour le numérateur : $8 \\times 2 = 16$."
+    },
+    {
+      "id": "6-fractions-27sfsv4yaydm9",
+      "prompt": "Quelle est l'écriture décimale de $\\frac{2}{5}$ ?",
+      "choices": [
+        "4",
+        "0,\\!5",
+        "0,\\!4",
+        "2,\\!5"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{2}{5} = 2 \\div 5 = 0,\\!4$."
+    },
+    {
+      "id": "6-fractions-2wiyypktkt6dn",
+      "prompt": "Calcule $\\frac{1}{4}$ de $52$.",
+      "choices": [
+        "39",
+        "13",
+        "14",
+        "52"
+      ],
+      "correctIndex": 1,
+      "explanation": "$52 \\div 4 = 13$, puis $13 \\times 1 = 13$."
+    },
+    {
+      "id": "6-fractions-3koc1si6kw519",
+      "prompt": "Complète : $\\frac{1}{3} = \\frac{\\ldots}{6}$",
+      "choices": [
+        "1",
+        "3",
+        "2",
+        "5"
+      ],
+      "correctIndex": 2,
+      "explanation": "On a multiplié le dénominateur par $2$, on fait de même pour le numérateur : $1 \\times 2 = 2$."
+    },
+    {
+      "id": "6-fractions-3m3jrk1uh1lmp",
+      "prompt": "Quelle est l'écriture décimale de $\\frac{3}{2}$ ?",
+      "choices": [
+        "15",
+        "1,\\!5",
+        "1,\\!6",
+        "3,\\!2"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\frac{3}{2} = 3 \\div 2 = 1,\\!5$."
+    },
+    {
+      "id": "6-fractions-24gl1fj7vmk3y",
+      "prompt": "Calcule $\\frac{4}{7}$ de $56$.",
+      "choices": [
+        "8",
+        "24",
+        "224",
+        "32"
+      ],
+      "correctIndex": 3,
+      "explanation": "$56 \\div 7 = 8$, puis $8 \\times 4 = 32$."
+    },
+    {
+      "id": "6-fractions-2wbwofrb88yr6",
+      "prompt": "Complète : $\\frac{3}{4} = \\frac{\\ldots}{36}$",
+      "choices": [
+        "12",
+        "33",
+        "27",
+        "28"
+      ],
+      "correctIndex": 2,
+      "explanation": "On a multiplié le dénominateur par $9$, on fait de même pour le numérateur : $3 \\times 9 = 27$."
+    },
+    {
+      "id": "6-fractions-2d5gozwmv7odf",
+      "prompt": "Quelle est l'écriture décimale de $\\frac{1}{10}$ ?",
+      "choices": [
+        "1",
+        "1,\\!10",
+        "0,\\!2",
+        "0,\\!1"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\frac{1}{10} = 1 \\div 10 = 0,\\!1$."
+    },
+    {
+      "id": "6-fractions-khu5wte7m285",
+      "prompt": "Complète : $\\frac{3}{4} = \\frac{\\ldots}{28}$",
+      "choices": [
+        "22",
+        "10",
+        "25",
+        "21"
+      ],
+      "correctIndex": 3,
+      "explanation": "On a multiplié le dénominateur par $7$, on fait de même pour le numérateur : $3 \\times 7 = 21$."
+    },
+    {
+      "id": "6-fractions-1g3ngs4helkhy",
+      "prompt": "Quelle est l'écriture décimale de $\\frac{1}{4}$ ?",
+      "choices": [
+        "0,\\!35",
+        "1,\\!4",
+        "0,\\!25",
+        "2,\\!5"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{1}{4} = 1 \\div 4 = 0,\\!25$."
+    },
+    {
+      "id": "6-fractions-3izvx2sli55ev",
+      "prompt": "Calcule $\\frac{3}{4}$ de $56$.",
+      "choices": [
+        "17",
+        "42",
+        "14",
+        "168"
+      ],
+      "correctIndex": 1,
+      "explanation": "$56 \\div 4 = 14$, puis $14 \\times 3 = 42$."
+    },
+    {
+      "id": "6-fractions-1d80suhvk2m6e",
+      "prompt": "Complète : $\\frac{6}{7} = \\frac{\\ldots}{14}$",
+      "choices": [
+        "13",
+        "12",
+        "8",
+        "18"
+      ],
+      "correctIndex": 1,
+      "explanation": "On a multiplié le dénominateur par $2$, on fait de même pour le numérateur : $6 \\times 2 = 12$."
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "chapterId": "6-proportionnalite",
+  "questions": [
+    {
+      "id": "6-proportionnalite-3524l8sa0g5yd",
+      "prompt": "Prendre $50\\,\\%$ d'une quantité revient à…",
+      "choices": [
+        "\\times 50",
+        "- 50",
+        "\\div 50",
+        "\\times \\frac{1}{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$50\\,\\% = \\frac{50}{100} = \\frac{1}{2}$ : on prend la moitié."
+    },
+    {
+      "id": "6-proportionnalite-2spf2cqlxy3nf",
+      "prompt": "$7$ cahiers coûtent $70$ €. Combien coûtent $12$ cahiers (en €) ?",
+      "choices": [
+        "130",
+        "82",
+        "120",
+        "84"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un cahier coûte $70 \\div 7 = 10$ €, donc $12$ cahiers coûtent $12 \\times 10 = 120$ €."
+    },
+    {
+      "id": "6-proportionnalite-14bf01i5u4yxf",
+      "prompt": "Calcule $30\\,\\%$ de $300$.",
+      "choices": [
+        "210",
+        "60",
+        "90",
+        "900"
+      ],
+      "correctIndex": 2,
+      "explanation": "$30\\,\\%$ de $300$, c'est $\\frac{30}{100} \\times 300 = 90$."
+    },
+    {
+      "id": "6-proportionnalite-7bfpr2hmthi4",
+      "prompt": "À vitesse constante, un train parcourt $510\\,\\mathrm{km}$ en $6\\,\\mathrm{h}$. Quelle est sa vitesse en $\\mathrm{km/h}$ ?",
+      "choices": [
+        "504",
+        "85",
+        "95",
+        "3060"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vitesse $= \\frac{d}{t} = \\frac{510}{6} = 85\\,\\mathrm{km/h}$."
+    },
+    {
+      "id": "6-proportionnalite-1s4cfj7fxjxa3",
+      "prompt": "Ce tableau est proportionnel : $2 \\to 14$. Quel nombre correspond à $25$ ?",
+      "choices": [
+        "39",
+        "175",
+        "37",
+        "182"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le coefficient est $14 \\div 2 = 7$, donc $25 \\times 7 = 175$."
+    },
+    {
+      "id": "6-proportionnalite-3kictchto4lg3",
+      "prompt": "$6$ cahiers coûtent $66$ €. Combien coûtent $13$ cahiers (en €) ?",
+      "choices": [
+        "78",
+        "79",
+        "143",
+        "154"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un cahier coûte $66 \\div 6 = 11$ €, donc $13$ cahiers coûtent $13 \\times 11 = 143$ €."
+    },
+    {
+      "id": "6-proportionnalite-1mojjxuhg6yfl",
+      "prompt": "Calcule $30\\,\\%$ de $220$.",
+      "choices": [
+        "66",
+        "154",
+        "660",
+        "52"
+      ],
+      "correctIndex": 0,
+      "explanation": "$30\\,\\%$ de $220$, c'est $\\frac{30}{100} \\times 220 = 66$."
+    },
+    {
+      "id": "6-proportionnalite-ljkadf0jge5h",
+      "prompt": "À vitesse constante, un train parcourt $660\\,\\mathrm{km}$ en $6\\,\\mathrm{h}$. Quelle est sa vitesse en $\\mathrm{km/h}$ ?",
+      "choices": [
+        "654",
+        "3960",
+        "120",
+        "110"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vitesse $= \\frac{d}{t} = \\frac{660}{6} = 110\\,\\mathrm{km/h}$."
+    },
+    {
+      "id": "6-proportionnalite-2zfv7p48xv7n1",
+      "prompt": "Ce tableau est proportionnel : $10 \\to 50$. Quel nombre correspond à $25$ ?",
+      "choices": [
+        "130",
+        "125",
+        "75",
+        "65"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le coefficient est $50 \\div 10 = 5$, donc $25 \\times 5 = 125$."
+    },
+    {
+      "id": "6-proportionnalite-2p95dit6k31tu",
+      "prompt": "$2$ cahiers coûtent $6$ €. Combien coûtent $15$ cahiers (en €) ?",
+      "choices": [
+        "21",
+        "30",
+        "45",
+        "48"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un cahier coûte $6 \\div 2 = 3$ €, donc $15$ cahiers coûtent $15 \\times 3 = 45$ €."
+    },
+    {
+      "id": "6-proportionnalite-39yrcfax3w7fk",
+      "prompt": "Calcule $30\\,\\%$ de $40$.",
+      "choices": [
+        "34",
+        "12",
+        "120",
+        "28"
+      ],
+      "correctIndex": 1,
+      "explanation": "$30\\,\\%$ de $40$, c'est $\\frac{30}{100} \\times 40 = 12$."
+    },
+    {
+      "id": "6-proportionnalite-1j65r3at42en8",
+      "prompt": "À vitesse constante, un train parcourt $240\\,\\mathrm{km}$ en $2\\,\\mathrm{h}$. Quelle est sa vitesse en $\\mathrm{km/h}$ ?",
+      "choices": [
+        "238",
+        "130",
+        "120",
+        "480"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vitesse $= \\frac{d}{t} = \\frac{240}{2} = 120\\,\\mathrm{km/h}$."
+    },
+    {
+      "id": "6-proportionnalite-3vrm6r6zm8hbp",
+      "prompt": "Ce tableau est proportionnel : $10 \\to 80$. Quel nombre correspond à $23$ ?",
+      "choices": [
+        "93",
+        "103",
+        "184",
+        "192"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le coefficient est $80 \\div 10 = 8$, donc $23 \\times 8 = 184$."
+    },
+    {
+      "id": "6-proportionnalite-xc71dfa2cqjk",
+      "prompt": "$7$ cahiers coûtent $14$ €. Combien coûtent $15$ cahiers (en €) ?",
+      "choices": [
+        "29",
+        "105",
+        "32",
+        "30"
+      ],
+      "correctIndex": 3,
+      "explanation": "Un cahier coûte $14 \\div 7 = 2$ €, donc $15$ cahiers coûtent $15 \\times 2 = 30$ €."
+    },
+    {
+      "id": "6-proportionnalite-1bkimewi9hojk",
+      "prompt": "Calcule $40\\,\\%$ de $320$.",
+      "choices": [
+        "128",
+        "72",
+        "192",
+        "1280"
+      ],
+      "correctIndex": 0,
+      "explanation": "$40\\,\\%$ de $320$, c'est $\\frac{40}{100} \\times 320 = 128$."
+    },
+    {
+      "id": "6-proportionnalite-2bii70k79drhm",
+      "prompt": "À vitesse constante, un train parcourt $200\\,\\mathrm{km}$ en $2\\,\\mathrm{h}$. Quelle est sa vitesse en $\\mathrm{km/h}$ ?",
+      "choices": [
+        "198",
+        "110",
+        "100",
+        "400"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vitesse $= \\frac{d}{t} = \\frac{200}{2} = 100\\,\\mathrm{km/h}$."
+    },
+    {
+      "id": "6-proportionnalite-2oabiybdm1tqf",
+      "prompt": "Ce tableau est proportionnel : $12 \\to 108$. Quel nombre correspond à $13$ ?",
+      "choices": [
+        "126",
+        "109",
+        "117",
+        "121"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le coefficient est $108 \\div 12 = 9$, donc $13 \\times 9 = 117$."
+    },
+    {
+      "id": "6-proportionnalite-2i2ldffjczztp",
+      "prompt": "$5$ cahiers coûtent $15$ €. Combien coûtent $14$ cahiers (en €) ?",
+      "choices": [
+        "42",
+        "70",
+        "29",
+        "45"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un cahier coûte $15 \\div 5 = 3$ €, donc $14$ cahiers coûtent $14 \\times 3 = 42$ €."
+    },
+    {
+      "id": "6-proportionnalite-130owi7zus32r",
+      "prompt": "Calcule $20\\,\\%$ de $80$.",
+      "choices": [
+        "64",
+        "160",
+        "28",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "$20\\,\\%$ de $80$, c'est $\\frac{20}{100} \\times 80 = 16$."
+    },
+    {
+      "id": "6-proportionnalite-276fa81uap9aq",
+      "prompt": "À vitesse constante, un train parcourt $280\\,\\mathrm{km}$ en $4\\,\\mathrm{h}$. Quelle est sa vitesse en $\\mathrm{km/h}$ ?",
+      "choices": [
+        "1120",
+        "80",
+        "70",
+        "276"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vitesse $= \\frac{d}{t} = \\frac{280}{4} = 70\\,\\mathrm{km/h}$."
+    },
+    {
+      "id": "6-proportionnalite-28kz5ladwm7zf",
+      "prompt": "Ce tableau est proportionnel : $4 \\to 32$. Quel nombre correspond à $22$ ?",
+      "choices": [
+        "176",
+        "184",
+        "54",
+        "50"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le coefficient est $32 \\div 4 = 8$, donc $22 \\times 8 = 176$."
+    },
+    {
+      "id": "6-proportionnalite-37o8fwkw3rkzn",
+      "prompt": "$8$ cahiers coûtent $80$ €. Combien coûtent $13$ cahiers (en €) ?",
+      "choices": [
+        "130",
+        "93",
+        "140",
+        "104"
+      ],
+      "correctIndex": 0,
+      "explanation": "Un cahier coûte $80 \\div 8 = 10$ €, donc $13$ cahiers coûtent $13 \\times 10 = 130$ €."
+    },
+    {
+      "id": "6-proportionnalite-17rj6cu0pnjvc",
+      "prompt": "Calcule $25\\,\\%$ de $300$.",
+      "choices": [
+        "225",
+        "75",
+        "55",
+        "750"
+      ],
+      "correctIndex": 1,
+      "explanation": "$25\\,\\%$ de $300$, c'est $\\frac{25}{100} \\times 300 = 75$."
+    },
+    {
+      "id": "6-proportionnalite-3i1pdi2vbrt10",
+      "prompt": "À vitesse constante, un train parcourt $225\\,\\mathrm{km}$ en $5\\,\\mathrm{h}$. Quelle est sa vitesse en $\\mathrm{km/h}$ ?",
+      "choices": [
+        "220",
+        "1125",
+        "45",
+        "55"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vitesse $= \\frac{d}{t} = \\frac{225}{5} = 45\\,\\mathrm{km/h}$."
+    },
+    {
+      "id": "6-proportionnalite-1jsaty7zmolo9",
+      "prompt": "Ce tableau est proportionnel : $4 \\to 16$. Quel nombre correspond à $27$ ?",
+      "choices": [
+        "108",
+        "43",
+        "112",
+        "39"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le coefficient est $16 \\div 4 = 4$, donc $27 \\times 4 = 108$."
+    }
+  ]
+}

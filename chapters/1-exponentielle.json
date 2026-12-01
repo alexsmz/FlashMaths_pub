@@ -1,0 +1,305 @@
+{
+  "chapterId": "1-exponentielle",
+  "questions": [
+    {
+      "id": "1-exponentielle-3414t55qpgfbh",
+      "prompt": "Que vaut $e^{0}$ ?",
+      "choices": [
+        "0",
+        "e",
+        "\\frac{1}{e}",
+        "1"
+      ],
+      "correctIndex": 3,
+      "explanation": "Par définition de l'exponentielle, $e^{0} = 1$."
+    },
+    {
+      "id": "1-exponentielle-2j9rov4uyv238",
+      "prompt": "Quelle est la dérivée de $f(x) = e^{x}$ ?",
+      "choices": [
+        "e^{x}",
+        "xe^{x-1}",
+        "\\ln x",
+        "e^{x-1}"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'exponentielle est sa propre dérivée : $(e^{x})' = e^{x}$."
+    },
+    {
+      "id": "1-exponentielle-3qxac6jg6c2pn",
+      "prompt": "Simplifie $e^{6} \\times e^{6}$.",
+      "choices": [
+        "e^{36}",
+        "e^{12}",
+        "e^{0}",
+        "2e^{12}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$e^{a} \\times e^{b} = e^{a+b}$, donc $e^{6 + 6} = e^{12}$."
+    },
+    {
+      "id": "1-exponentielle-1ymnxhzgtg5yf",
+      "prompt": "Simplifie $(e^{-3})^{3}$.",
+      "choices": [
+        "3e^{-3}",
+        "e^{-9}",
+        "e^{0}",
+        "e^{-8}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(e^{a})^{n} = e^{na}$, donc $e^{3 \\times (-3)} = e^{-9}$."
+    },
+    {
+      "id": "1-exponentielle-2kdpu2iwofbkp",
+      "prompt": "Simplifie $\\frac{e^{6}}{e^{9}}$.",
+      "choices": [
+        "e^{-3}",
+        "e^{\\frac{6}{9}}",
+        "e^{15}",
+        "e^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\frac{e^{a}}{e^{b}} = e^{a-b}$, donc $e^{6 - 9} = e^{-3}$."
+    },
+    {
+      "id": "1-exponentielle-2f08npn2q8azn",
+      "prompt": "Dérive $f(x) = e^{-3x + 1}$.",
+      "choices": [
+        "e^{-3x + 1}",
+        "3e^{-3x + 1}",
+        "-3xe^{-3x + 1}",
+        "-3e^{-3x + 1}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$(e^{u})' = u'e^{u}$ avec $u' = -3$ : $f'(x) = -3e^{-3x + 1}$."
+    },
+    {
+      "id": "1-exponentielle-2w088uldmocne",
+      "prompt": "Simplifie $e^{-6} \\times e^{-9}$.",
+      "choices": [
+        "e^{-15}",
+        "e^{3}",
+        "e^{54}",
+        "2e^{-15}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$e^{a} \\times e^{b} = e^{a+b}$, donc $e^{-6 + (-9)} = e^{-15}$."
+    },
+    {
+      "id": "1-exponentielle-1yul30swnamte",
+      "prompt": "Simplifie $(e^{-4})^{2}$.",
+      "choices": [
+        "e^{-7}",
+        "e^{-8}",
+        "e^{-2}",
+        "2e^{-4}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(e^{a})^{n} = e^{na}$, donc $e^{2 \\times (-4)} = e^{-8}$."
+    },
+    {
+      "id": "1-exponentielle-16sryq6jmer2o",
+      "prompt": "Simplifie $\\frac{e^{6}}{e^{3}}$.",
+      "choices": [
+        "e^{9}",
+        "e^{\\frac{6}{3}}",
+        "e^{3}",
+        "e^{-3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{e^{a}}{e^{b}} = e^{a-b}$, donc $e^{6 - 3} = e^{3}$."
+    },
+    {
+      "id": "1-exponentielle-1lum7oapf4j5h",
+      "prompt": "Dérive $f(x) = e^{-5x - 7}$.",
+      "choices": [
+        "-5xe^{-5x - 7}",
+        "e^{-5x - 7}",
+        "-5e^{-5x - 7}",
+        "5e^{-5x - 7}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$(e^{u})' = u'e^{u}$ avec $u' = -5$ : $f'(x) = -5e^{-5x - 7}$."
+    },
+    {
+      "id": "1-exponentielle-17hqgvkbm1r5w",
+      "prompt": "Simplifie $e^{-9} \\times e^{4}$.",
+      "choices": [
+        "2e^{-5}",
+        "e^{-5}",
+        "e^{-36}",
+        "e^{-13}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$e^{a} \\times e^{b} = e^{a+b}$, donc $e^{-9 + 4} = e^{-5}$."
+    },
+    {
+      "id": "1-exponentielle-3afkm6o93lbbu",
+      "prompt": "Simplifie $\\frac{e^{3}}{e^{1}}$.",
+      "choices": [
+        "e^{\\frac{3}{1}}",
+        "e^{-2}",
+        "e^{2}",
+        "e^{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{e^{a}}{e^{b}} = e^{a-b}$, donc $e^{3 - 1} = e^{2}$."
+    },
+    {
+      "id": "1-exponentielle-lyt99b91b73p",
+      "prompt": "Dérive $f(x) = e^{-5x + 2}$.",
+      "choices": [
+        "5e^{-5x + 2}",
+        "-5xe^{-5x + 2}",
+        "e^{-5x + 2}",
+        "-5e^{-5x + 2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$(e^{u})' = u'e^{u}$ avec $u' = -5$ : $f'(x) = -5e^{-5x + 2}$."
+    },
+    {
+      "id": "1-exponentielle-1xin8hh7mgb89",
+      "prompt": "Simplifie $e^{4} \\times e^{9}$.",
+      "choices": [
+        "e^{36}",
+        "e^{13}",
+        "2e^{13}",
+        "e^{-5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$e^{a} \\times e^{b} = e^{a+b}$, donc $e^{4 + 9} = e^{13}$."
+    },
+    {
+      "id": "1-exponentielle-e3ut7h60pkq5",
+      "prompt": "Simplifie $(e^{-2})^{3}$.",
+      "choices": [
+        "3e^{-2}",
+        "e^{1}",
+        "e^{-6}",
+        "e^{-5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$(e^{a})^{n} = e^{na}$, donc $e^{3 \\times (-2)} = e^{-6}$."
+    },
+    {
+      "id": "1-exponentielle-limtq3qh5x7u",
+      "prompt": "Simplifie $\\frac{e^{9}}{e^{5}}$.",
+      "choices": [
+        "e^{14}",
+        "e^{\\frac{9}{5}}",
+        "e^{4}",
+        "e^{-4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{e^{a}}{e^{b}} = e^{a-b}$, donc $e^{9 - 5} = e^{4}$."
+    },
+    {
+      "id": "1-exponentielle-9mhz87aapffy",
+      "prompt": "Dérive $f(x) = e^{-2x + 6}$.",
+      "choices": [
+        "2e^{-2x + 6}",
+        "-2e^{-2x + 6}",
+        "e^{-2x + 6}",
+        "-2xe^{-2x + 6}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(e^{u})' = u'e^{u}$ avec $u' = -2$ : $f'(x) = -2e^{-2x + 6}$."
+    },
+    {
+      "id": "1-exponentielle-13fq5r64gof24",
+      "prompt": "Simplifie $(e^{-5})^{3}$.",
+      "choices": [
+        "e^{-15}",
+        "e^{-14}",
+        "e^{-2}",
+        "3e^{-5}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(e^{a})^{n} = e^{na}$, donc $e^{3 \\times (-5)} = e^{-15}$."
+    },
+    {
+      "id": "1-exponentielle-2c14syxj7hbwp",
+      "prompt": "Simplifie $\\frac{e^{-8}}{e^{-3}}$.",
+      "choices": [
+        "e^{-11}",
+        "e^{\\frac{-8}{-3}}",
+        "e^{5}",
+        "e^{-5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\frac{e^{a}}{e^{b}} = e^{a-b}$, donc $e^{-8 - (-3)} = e^{-5}$."
+    },
+    {
+      "id": "1-exponentielle-2jo41u06hs84w",
+      "prompt": "Dérive $f(x) = e^{3x + 8}$.",
+      "choices": [
+        "3e^{3x + 8}",
+        "3xe^{3x + 8}",
+        "e^{3x + 8}",
+        "-3e^{3x + 8}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(e^{u})' = u'e^{u}$ avec $u' = 3$ : $f'(x) = 3e^{3x + 8}$."
+    },
+    {
+      "id": "1-exponentielle-b86j80pmg8h9",
+      "prompt": "Simplifie $e^{-5} \\times e^{-1}$.",
+      "choices": [
+        "e^{-6}",
+        "2e^{-6}",
+        "e^{5}",
+        "e^{-4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$e^{a} \\times e^{b} = e^{a+b}$, donc $e^{-5 + (-1)} = e^{-6}$."
+    },
+    {
+      "id": "1-exponentielle-1ehp03rxenfks",
+      "prompt": "Simplifie $(e^{-2})^{2}$.",
+      "choices": [
+        "e^{0}",
+        "e^{-4}",
+        "e^{-3}",
+        "2e^{-2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(e^{a})^{n} = e^{na}$, donc $e^{2 \\times (-2)} = e^{-4}$."
+    },
+    {
+      "id": "1-exponentielle-1b0x132xxblkx",
+      "prompt": "Simplifie $\\frac{e^{-4}}{e^{-1}}$.",
+      "choices": [
+        "e^{-3}",
+        "e^{3}",
+        "e^{-5}",
+        "e^{\\frac{-4}{-1}}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\frac{e^{a}}{e^{b}} = e^{a-b}$, donc $e^{-4 - (-1)} = e^{-3}$."
+    },
+    {
+      "id": "1-exponentielle-dd3s24qps1a0",
+      "prompt": "Dérive $f(x) = e^{7x + 1}$.",
+      "choices": [
+        "-7e^{7x + 1}",
+        "7xe^{7x + 1}",
+        "7e^{7x + 1}",
+        "e^{7x + 1}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$(e^{u})' = u'e^{u}$ avec $u' = 7$ : $f'(x) = 7e^{7x + 1}$."
+    },
+    {
+      "id": "1-exponentielle-1ha1fuucm4dol",
+      "prompt": "Simplifie $e^{-7} \\times e^{9}$.",
+      "choices": [
+        "e^{-63}",
+        "e^{-16}",
+        "2e^{2}",
+        "e^{2}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$e^{a} \\times e^{b} = e^{a+b}$, donc $e^{-7 + 9} = e^{2}$."
+    }
+  ]
+}

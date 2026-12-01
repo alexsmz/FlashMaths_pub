@@ -1,0 +1,305 @@
+{
+  "chapterId": "5-angles",
+  "questions": [
+    {
+      "id": "5-angles-37ianpzvy1iiq",
+      "prompt": "Combien mesure chaque angle d'un triangle équilatéral ?",
+      "choices": [
+        "90^{\\circ}",
+        "60^{\\circ}",
+        "45^{\\circ}",
+        "180^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les trois angles sont égaux et leur somme vaut $180^{\\circ}$ : $180 \\div 3 = 60^{\\circ}$."
+    },
+    {
+      "id": "5-angles-366efcv5wtmxf",
+      "prompt": "Quelle est la somme des angles d'un quadrilatère ?",
+      "choices": [
+        "180^{\\circ}",
+        "270^{\\circ}",
+        "360^{\\circ}",
+        "540^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une diagonale le coupe en deux triangles : $2 \\times 180^{\\circ} = 360^{\\circ}$."
+    },
+    {
+      "id": "5-angles-1ocq8watyr05e",
+      "prompt": "Dans un triangle, deux angles mesurent $79^{\\circ}$ et $36^{\\circ}$. Combien mesure le troisième ?",
+      "choices": [
+        "75^{\\circ}",
+        "65^{\\circ}",
+        "245^{\\circ}",
+        "115^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "La somme des angles d'un triangle vaut $180^{\\circ}$ : $180 - 79 - 36 = 65$."
+    },
+    {
+      "id": "5-angles-17or26pktaj9v",
+      "prompt": "Un triangle isocèle a un angle au sommet de $36^{\\circ}$. Combien mesure chaque angle à la base ?",
+      "choices": [
+        "36^{\\circ}",
+        "82^{\\circ}",
+        "144^{\\circ}",
+        "72^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Les deux angles à la base sont égaux : $\\frac{180 - 36}{2} = 72$."
+    },
+    {
+      "id": "5-angles-207gf01qyrpcr",
+      "prompt": "Deux angles sont supplémentaires. L'un mesure $19^{\\circ}$. Combien mesure l'autre ?",
+      "choices": [
+        "71^{\\circ}",
+        "341^{\\circ}",
+        "19^{\\circ}",
+        "161^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Supplémentaires : leur somme vaut $180^{\\circ}$, donc $180 - 19 = 161$."
+    },
+    {
+      "id": "5-angles-220x8k8lc7p2q",
+      "prompt": "Deux angles sont complémentaires. L'un mesure $43^{\\circ}$. Combien mesure l'autre ?",
+      "choices": [
+        "47^{\\circ}",
+        "133^{\\circ}",
+        "43^{\\circ}",
+        "137^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Complémentaires : leur somme vaut $90^{\\circ}$, donc $90 - 43 = 47$."
+    },
+    {
+      "id": "5-angles-2exgk91hi677u",
+      "prompt": "Dans un triangle, deux angles mesurent $53^{\\circ}$ et $28^{\\circ}$. Combien mesure le troisième ?",
+      "choices": [
+        "99^{\\circ}",
+        "81^{\\circ}",
+        "279^{\\circ}",
+        "109^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "La somme des angles d'un triangle vaut $180^{\\circ}$ : $180 - 53 - 28 = 99$."
+    },
+    {
+      "id": "5-angles-15mlhedqo4dri",
+      "prompt": "Un triangle isocèle a un angle au sommet de $82^{\\circ}$. Combien mesure chaque angle à la base ?",
+      "choices": [
+        "82^{\\circ}",
+        "59^{\\circ}",
+        "98^{\\circ}",
+        "49^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Les deux angles à la base sont égaux : $\\frac{180 - 82}{2} = 49$."
+    },
+    {
+      "id": "5-angles-37df9iq7a9psh",
+      "prompt": "Deux angles sont supplémentaires. L'un mesure $164^{\\circ}$. Combien mesure l'autre ?",
+      "choices": [
+        "16^{\\circ}",
+        "196^{\\circ}",
+        "164^{\\circ}",
+        "74^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Supplémentaires : leur somme vaut $180^{\\circ}$, donc $180 - 164 = 16$."
+    },
+    {
+      "id": "5-angles-2qxjsg1lv00r4",
+      "prompt": "Deux angles sont complémentaires. L'un mesure $66^{\\circ}$. Combien mesure l'autre ?",
+      "choices": [
+        "24^{\\circ}",
+        "114^{\\circ}",
+        "156^{\\circ}",
+        "66^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Complémentaires : leur somme vaut $90^{\\circ}$, donc $90 - 66 = 24$."
+    },
+    {
+      "id": "5-angles-bl44z0p858a3",
+      "prompt": "Dans un triangle, deux angles mesurent $30^{\\circ}$ et $69^{\\circ}$. Combien mesure le troisième ?",
+      "choices": [
+        "91^{\\circ}",
+        "99^{\\circ}",
+        "81^{\\circ}",
+        "261^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "La somme des angles d'un triangle vaut $180^{\\circ}$ : $180 - 30 - 69 = 81$."
+    },
+    {
+      "id": "5-angles-38bn6oipw0pv5",
+      "prompt": "Un triangle isocèle a un angle au sommet de $114^{\\circ}$. Combien mesure chaque angle à la base ?",
+      "choices": [
+        "66^{\\circ}",
+        "33^{\\circ}",
+        "114^{\\circ}",
+        "43^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les deux angles à la base sont égaux : $\\frac{180 - 114}{2} = 33$."
+    },
+    {
+      "id": "5-angles-2l6a4l1ja5bn7",
+      "prompt": "Deux angles sont supplémentaires. L'un mesure $155^{\\circ}$. Combien mesure l'autre ?",
+      "choices": [
+        "155^{\\circ}",
+        "25^{\\circ}",
+        "65^{\\circ}",
+        "205^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Supplémentaires : leur somme vaut $180^{\\circ}$, donc $180 - 155 = 25$."
+    },
+    {
+      "id": "5-angles-1mkreonh22jls",
+      "prompt": "Deux angles sont complémentaires. L'un mesure $39^{\\circ}$. Combien mesure l'autre ?",
+      "choices": [
+        "129^{\\circ}",
+        "51^{\\circ}",
+        "39^{\\circ}",
+        "141^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Complémentaires : leur somme vaut $90^{\\circ}$, donc $90 - 39 = 51$."
+    },
+    {
+      "id": "5-angles-3bmqdr6hzgq5q",
+      "prompt": "Dans un triangle, deux angles mesurent $75^{\\circ}$ et $46^{\\circ}$. Combien mesure le troisième ?",
+      "choices": [
+        "121^{\\circ}",
+        "69^{\\circ}",
+        "239^{\\circ}",
+        "59^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "La somme des angles d'un triangle vaut $180^{\\circ}$ : $180 - 75 - 46 = 59$."
+    },
+    {
+      "id": "5-angles-2y9glhocmmgzn",
+      "prompt": "Un triangle isocèle a un angle au sommet de $22^{\\circ}$. Combien mesure chaque angle à la base ?",
+      "choices": [
+        "158^{\\circ}",
+        "79^{\\circ}",
+        "89^{\\circ}",
+        "22^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les deux angles à la base sont égaux : $\\frac{180 - 22}{2} = 79$."
+    },
+    {
+      "id": "5-angles-37hwnrt5ej7rp",
+      "prompt": "Deux angles sont supplémentaires. L'un mesure $27^{\\circ}$. Combien mesure l'autre ?",
+      "choices": [
+        "153^{\\circ}",
+        "63^{\\circ}",
+        "27^{\\circ}",
+        "333^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Supplémentaires : leur somme vaut $180^{\\circ}$, donc $180 - 27 = 153$."
+    },
+    {
+      "id": "5-angles-3evxf24grfu7k",
+      "prompt": "Deux angles sont complémentaires. L'un mesure $33^{\\circ}$. Combien mesure l'autre ?",
+      "choices": [
+        "57^{\\circ}",
+        "123^{\\circ}",
+        "147^{\\circ}",
+        "33^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Complémentaires : leur somme vaut $90^{\\circ}$, donc $90 - 33 = 57$."
+    },
+    {
+      "id": "5-angles-3ama2fdceolqx",
+      "prompt": "Dans un triangle, deux angles mesurent $42^{\\circ}$ et $64^{\\circ}$. Combien mesure le troisième ?",
+      "choices": [
+        "84^{\\circ}",
+        "106^{\\circ}",
+        "74^{\\circ}",
+        "254^{\\circ}"
+      ],
+      "correctIndex": 2,
+      "explanation": "La somme des angles d'un triangle vaut $180^{\\circ}$ : $180 - 42 - 64 = 74$."
+    },
+    {
+      "id": "5-angles-ytj57oq0nlc3",
+      "prompt": "Un triangle isocèle a un angle au sommet de $72^{\\circ}$. Combien mesure chaque angle à la base ?",
+      "choices": [
+        "108^{\\circ}",
+        "64^{\\circ}",
+        "72^{\\circ}",
+        "54^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Les deux angles à la base sont égaux : $\\frac{180 - 72}{2} = 54$."
+    },
+    {
+      "id": "5-angles-1o89k289dbk8w",
+      "prompt": "Deux angles sont supplémentaires. L'un mesure $80^{\\circ}$. Combien mesure l'autre ?",
+      "choices": [
+        "80^{\\circ}",
+        "280^{\\circ}",
+        "10^{\\circ}",
+        "100^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Supplémentaires : leur somme vaut $180^{\\circ}$, donc $180 - 80 = 100$."
+    },
+    {
+      "id": "5-angles-raslthi997id",
+      "prompt": "Dans un triangle, deux angles mesurent $60^{\\circ}$ et $22^{\\circ}$. Combien mesure le troisième ?",
+      "choices": [
+        "278^{\\circ}",
+        "108^{\\circ}",
+        "82^{\\circ}",
+        "98^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "La somme des angles d'un triangle vaut $180^{\\circ}$ : $180 - 60 - 22 = 98$."
+    },
+    {
+      "id": "5-angles-26f5h2z4yrwtz",
+      "prompt": "Deux angles sont supplémentaires. L'un mesure $145^{\\circ}$. Combien mesure l'autre ?",
+      "choices": [
+        "35^{\\circ}",
+        "215^{\\circ}",
+        "55^{\\circ}",
+        "145^{\\circ}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Supplémentaires : leur somme vaut $180^{\\circ}$, donc $180 - 145 = 35$."
+    },
+    {
+      "id": "5-angles-igv0mhxw6ygg",
+      "prompt": "Deux angles sont complémentaires. L'un mesure $37^{\\circ}$. Combien mesure l'autre ?",
+      "choices": [
+        "143^{\\circ}",
+        "53^{\\circ}",
+        "127^{\\circ}",
+        "37^{\\circ}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Complémentaires : leur somme vaut $90^{\\circ}$, donc $90 - 37 = 53$."
+    },
+    {
+      "id": "5-angles-174a0y71hievi",
+      "prompt": "Dans un triangle, deux angles mesurent $45^{\\circ}$ et $58^{\\circ}$. Combien mesure le troisième ?",
+      "choices": [
+        "257^{\\circ}",
+        "103^{\\circ}",
+        "87^{\\circ}",
+        "77^{\\circ}"
+      ],
+      "correctIndex": 3,
+      "explanation": "La somme des angles d'un triangle vaut $180^{\\circ}$ : $180 - 45 - 58 = 77$."
+    }
+  ]
+}

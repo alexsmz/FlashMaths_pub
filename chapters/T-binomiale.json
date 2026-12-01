@@ -1,0 +1,305 @@
+{
+  "chapterId": "T-binomiale",
+  "questions": [
+    {
+      "id": "T-binomiale-3pciop6czik00",
+      "prompt": "Que vaut $\\binom{5}{2}$ ?",
+      "choices": [
+        "7",
+        "10",
+        "3",
+        "20"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\binom{5}{2} = \\frac{5 \\times 4}{2 \\times 1} = 10$."
+    },
+    {
+      "id": "T-binomiale-2m8r23iddzmlq",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(100\\,;\\,0,\\!1)$. Calcule $E(X)$.",
+      "choices": [
+        "10",
+        "9",
+        "90",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "$E(X) = np = 100 \\times 0,\\!1 = 10$."
+    },
+    {
+      "id": "T-binomiale-3m63mqq4ud8h8",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(400\\,;\\,0,\\!5)$. Calcule $V(X)$.",
+      "choices": [
+        "101",
+        "105",
+        "200",
+        "100"
+      ],
+      "correctIndex": 3,
+      "explanation": "$V(X) = np(1 - p) = 400 \\times 0,\\!5 \\times 0,\\!5 = 100$."
+    },
+    {
+      "id": "T-binomiale-3ti17txvwv3gr",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(4\\,;\\,\\frac{1}{5}\\right)$. Que vaut $P(X = 0)$ ?",
+      "choices": [
+        "\\left(\\frac{4}{5}\\right)^{4}",
+        "\\left(\\frac{1}{5}\\right)^{4}",
+        "1 - \\left(\\frac{1}{5}\\right)^{4}",
+        "1 - \\left(\\frac{4}{5}\\right)^{4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$P(X = 0) = (1 - p)^{n}$ : aucun succès sur $4$ épreuves."
+    },
+    {
+      "id": "T-binomiale-nwxpbl5ndh47",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(8\\,;\\,\\frac{1}{2}\\right)$. Calcule $P(X = 7)$.",
+      "choices": [
+        "\\frac{1}{256}",
+        "\\frac{7}{256}",
+        "\\frac{1}{16}",
+        "\\frac{1}{32}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$P(X = 7) = \\binom{8}{7}\\left(\\frac{1}{2}\\right)^{8} = \\frac{8}{256}$, soit $\\frac{1}{32}$."
+    },
+    {
+      "id": "T-binomiale-2mkwql0bj51bm",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(80\\,;\\,0,\\!5)$. Calcule $E(X)$.",
+      "choices": [
+        "20",
+        "41",
+        "40",
+        "50"
+      ],
+      "correctIndex": 2,
+      "explanation": "$E(X) = np = 80 \\times 0,\\!5 = 40$."
+    },
+    {
+      "id": "T-binomiale-1sjuai1196xhy",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(3\\,;\\,\\frac{1}{3}\\right)$. Que vaut $P(X \\geq 1)$ ?",
+      "choices": [
+        "\\left(\\frac{2}{3}\\right)^{3}",
+        "1 - \\left(\\frac{2}{3}\\right)^{3}",
+        "\\left(\\frac{1}{3}\\right)^{3}",
+        "1 - \\left(\\frac{1}{3}\\right)^{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$P(X \\geq 1) = 1 - P(X = 0) = 1 - (1 - p)^{n}$."
+    },
+    {
+      "id": "T-binomiale-1595zj6gvja81",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(8\\,;\\,\\frac{1}{2}\\right)$. Calcule $P(X = 3)$.",
+      "choices": [
+        "\\frac{3}{256}",
+        "7",
+        "\\frac{1}{256}",
+        "\\frac{7}{32}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$P(X = 3) = \\binom{8}{3}\\left(\\frac{1}{2}\\right)^{8} = \\frac{56}{256}$, soit $\\frac{7}{32}$."
+    },
+    {
+      "id": "T-binomiale-3pata6of7tcnd",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(200\\,;\\,0,\\!45)$. Calcule $E(X)$.",
+      "choices": [
+        "99",
+        "110",
+        "49",
+        "90"
+      ],
+      "correctIndex": 3,
+      "explanation": "$E(X) = np = 200 \\times 0,\\!45 = 90$."
+    },
+    {
+      "id": "T-binomiale-3oyseithqr2f9",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(500\\,;\\,0,\\!1)$. Calcule $V(X)$.",
+      "choices": [
+        "45",
+        "50",
+        "90",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "$V(X) = np(1 - p) = 500 \\times 0,\\!1 \\times 0,\\!9 = 45$."
+    },
+    {
+      "id": "T-binomiale-1ddbq99fzf8pw",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(6\\,;\\,\\frac{1}{5}\\right)$. Que vaut $P(X \\geq 1)$ ?",
+      "choices": [
+        "\\left(\\frac{4}{5}\\right)^{6}",
+        "\\left(\\frac{1}{5}\\right)^{6}",
+        "1 - \\left(\\frac{1}{5}\\right)^{6}",
+        "1 - \\left(\\frac{4}{5}\\right)^{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$P(X \\geq 1) = 1 - P(X = 0) = 1 - (1 - p)^{n}$."
+    },
+    {
+      "id": "T-binomiale-95yqarfabb7e",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(6\\,;\\,\\frac{1}{2}\\right)$. Calcule $P(X = 2)$.",
+      "choices": [
+        "\\frac{15}{64}",
+        "\\frac{1}{32}",
+        "\\frac{1}{64}",
+        "\\frac{15}{4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$P(X = 2) = \\binom{6}{2}\\left(\\frac{1}{2}\\right)^{6} = \\frac{15}{64}$, soit $\\frac{15}{64}$."
+    },
+    {
+      "id": "T-binomiale-1ibwgk06p25nq",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(60\\,;\\,0,\\!2)$. Calcule $E(X)$.",
+      "choices": [
+        "9",
+        "12",
+        "16",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "$E(X) = np = 60 \\times 0,\\!2 = 12$."
+    },
+    {
+      "id": "T-binomiale-2avk41k1c72qy",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(500\\,;\\,0,\\!4)$. Calcule $V(X)$.",
+      "choices": [
+        "120",
+        "240",
+        "200",
+        "80"
+      ],
+      "correctIndex": 0,
+      "explanation": "$V(X) = np(1 - p) = 500 \\times 0,\\!4 \\times 0,\\!6 = 120$."
+    },
+    {
+      "id": "T-binomiale-2yzrm47n1zmb8",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(3\\,;\\,\\frac{1}{5}\\right)$. Que vaut $P(X \\geq 1)$ ?",
+      "choices": [
+        "1 - \\left(\\frac{4}{5}\\right)^{3}",
+        "\\left(\\frac{4}{5}\\right)^{3}",
+        "\\left(\\frac{1}{5}\\right)^{3}",
+        "1 - \\left(\\frac{1}{5}\\right)^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$P(X \\geq 1) = 1 - P(X = 0) = 1 - (1 - p)^{n}$."
+    },
+    {
+      "id": "T-binomiale-33plwp5wwmzrc",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(80\\,;\\,0,\\!2)$. Calcule $E(X)$.",
+      "choices": [
+        "20",
+        "12",
+        "64",
+        "16"
+      ],
+      "correctIndex": 3,
+      "explanation": "$E(X) = np = 80 \\times 0,\\!2 = 16$."
+    },
+    {
+      "id": "T-binomiale-3ip3azxnm6d8i",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(200\\,;\\,0,\\!5)$. Calcule $V(X)$.",
+      "choices": [
+        "100",
+        "55",
+        "50",
+        "51"
+      ],
+      "correctIndex": 2,
+      "explanation": "$V(X) = np(1 - p) = 200 \\times 0,\\!5 \\times 0,\\!5 = 50$."
+    },
+    {
+      "id": "T-binomiale-xlwdc7p26yx6",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(4\\,;\\,\\frac{1}{3}\\right)$. Que vaut $P(X \\geq 1)$ ?",
+      "choices": [
+        "1 - \\left(\\frac{1}{3}\\right)^{4}",
+        "\\left(\\frac{2}{3}\\right)^{4}",
+        "1 - \\left(\\frac{2}{3}\\right)^{4}",
+        "\\left(\\frac{1}{3}\\right)^{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$P(X \\geq 1) = 1 - P(X = 0) = 1 - (1 - p)^{n}$."
+    },
+    {
+      "id": "T-binomiale-g9ycrnj0dfa3",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(8\\,;\\,\\frac{1}{2}\\right)$. Calcule $P(X = 2)$.",
+      "choices": [
+        "\\frac{7}{64}",
+        "\\frac{1}{256}",
+        "\\frac{1}{128}",
+        "7"
+      ],
+      "correctIndex": 0,
+      "explanation": "$P(X = 2) = \\binom{8}{2}\\left(\\frac{1}{2}\\right)^{8} = \\frac{28}{256}$, soit $\\frac{7}{64}$."
+    },
+    {
+      "id": "T-binomiale-2cx15rl7ealwq",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(60\\,;\\,0,\\!25)$. Calcule $E(X)$.",
+      "choices": [
+        "11",
+        "45",
+        "20",
+        "15"
+      ],
+      "correctIndex": 3,
+      "explanation": "$E(X) = np = 60 \\times 0,\\!25 = 15$."
+    },
+    {
+      "id": "T-binomiale-3kz9krj0esnbs",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(300\\,;\\,0,\\!5)$. Calcule $V(X)$.",
+      "choices": [
+        "76",
+        "150",
+        "80",
+        "75"
+      ],
+      "correctIndex": 3,
+      "explanation": "$V(X) = np(1 - p) = 300 \\times 0,\\!5 \\times 0,\\!5 = 75$."
+    },
+    {
+      "id": "T-binomiale-1f0ti854ufm7x",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(6\\,;\\,\\frac{1}{2}\\right)$. Calcule $P(X = 1)$.",
+      "choices": [
+        "3",
+        "\\frac{3}{32}",
+        "\\frac{1}{64}",
+        "\\frac{1}{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$P(X = 1) = \\binom{6}{1}\\left(\\frac{1}{2}\\right)^{6} = \\frac{6}{64}$, soit $\\frac{3}{32}$."
+    },
+    {
+      "id": "T-binomiale-u16yca5x4v25",
+      "prompt": "$X$ suit la loi binomiale $\\mathcal{B}(160\\,;\\,0,\\!7)$. Calcule $E(X)$.",
+      "choices": [
+        "112",
+        "126",
+        "33",
+        "48"
+      ],
+      "correctIndex": 0,
+      "explanation": "$E(X) = np = 160 \\times 0,\\!7 = 112$."
+    },
+    {
+      "id": "T-binomiale-28z40zv36ncwa",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(5\\,;\\,\\frac{1}{3}\\right)$. Que vaut $P(X \\geq 1)$ ?",
+      "choices": [
+        "\\left(\\frac{2}{3}\\right)^{5}",
+        "1 - \\left(\\frac{1}{3}\\right)^{5}",
+        "\\left(\\frac{1}{3}\\right)^{5}",
+        "1 - \\left(\\frac{2}{3}\\right)^{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$P(X \\geq 1) = 1 - P(X = 0) = 1 - (1 - p)^{n}$."
+    },
+    {
+      "id": "T-binomiale-3lxc6z205a67",
+      "prompt": "$X$ suit la loi $\\mathcal{B}\\left(8\\,;\\,\\frac{1}{2}\\right)$. Calcule $P(X = 6)$.",
+      "choices": [
+        "\\frac{1}{256}",
+        "\\frac{3}{128}",
+        "\\frac{7}{64}",
+        "\\frac{7}{16}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$P(X = 6) = \\binom{8}{6}\\left(\\frac{1}{2}\\right)^{8} = \\frac{28}{256}$, soit $\\frac{7}{64}$."
+    }
+  ]
+}

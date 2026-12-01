@@ -1,0 +1,305 @@
+{
+  "chapterId": "2-equations",
+  "questions": [
+    {
+      "id": "2-equations-3l1y83s01km7u",
+      "prompt": "Quand on multiplie les deux membres d'une inéquation par un nombre négatif…",
+      "choices": [
+        "\\text{on change les signes}",
+        "\\text{on ajoute } 1",
+        "\\text{le sens ne change pas}",
+        "\\text{on change le sens}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Par exemple $2 < 3$ mais $-2 > -3$ : multiplier par un négatif inverse l'ordre."
+    },
+    {
+      "id": "2-equations-2etichc9tjyk2",
+      "prompt": "Résous $-5x - 11 \\leq 34$.",
+      "choices": [
+        "x \\leq -9",
+        "x \\geq -9",
+        "x \\leq 45",
+        "x \\geq 45"
+      ],
+      "correctIndex": 1,
+      "explanation": "$-5x \\leq 45$, on divise par $-5 < 0$ donc le sens change : $x \\geq -9$."
+    },
+    {
+      "id": "2-equations-1fhf9jkil5mmh",
+      "prompt": "Résous $(x - 8)(x - 4) = 0$.",
+      "choices": [
+        "\\{-8\\,;\\,-4\\}",
+        "\\{-4\\,;\\,8\\}",
+        "\\{4\\,;\\,8\\}",
+        "\\{-8\\,;\\,4\\}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un produit est nul si l'un des facteurs est nul : $x = 8$ ou $x = 4$."
+    },
+    {
+      "id": "2-equations-38w5epdnn6ahf",
+      "prompt": "Résous dans $\\mathbb{R}$ : $x^{2} = -100$.",
+      "choices": [
+        "\\{-10\\,;\\,10\\}",
+        "\\{10\\}",
+        "\\emptyset",
+        "\\{-10\\}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un carré est toujours positif : aucune solution."
+    },
+    {
+      "id": "2-equations-366eo0um5m1bd",
+      "prompt": "Résous $4x - 9 = 0$.",
+      "choices": [
+        "\\frac{4}{9}",
+        "-\\frac{9}{4}",
+        "-\\frac{4}{9}",
+        "\\frac{9}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$4x = 9$ donc $x = \\frac{9}{4}$."
+    },
+    {
+      "id": "2-equations-t5j9jbzp3e12",
+      "prompt": "Résous $3x - 10 < -28$.",
+      "choices": [
+        "x < -18",
+        "x < -6",
+        "x > -18",
+        "x > -6"
+      ],
+      "correctIndex": 1,
+      "explanation": "$3x < -18$, on divise par $3 > 0$ : $x < -6$."
+    },
+    {
+      "id": "2-equations-ncjwl3zx5ept",
+      "prompt": "Résous $(x + 4)(x + 6) = 0$.",
+      "choices": [
+        "\\{-6\\,;\\,4\\}",
+        "\\{4\\,;\\,6\\}",
+        "\\{-4\\,;\\,6\\}",
+        "\\{-6\\,;\\,-4\\}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Un produit est nul si l'un des facteurs est nul : $x = -4$ ou $x = -6$."
+    },
+    {
+      "id": "2-equations-2svcmlswu3ztd",
+      "prompt": "Résous dans $\\mathbb{R}$ : $x^{2} = 25$.",
+      "choices": [
+        "\\emptyset",
+        "\\{-5\\,;\\,5\\}",
+        "\\{-25\\,;\\,25\\}",
+        "\\{5\\}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$x^{2} = 25$ donne $x = 5$ ou $x = -5$."
+    },
+    {
+      "id": "2-equations-22vwvw9t4r998",
+      "prompt": "Résous $-8x - 2 = 0$.",
+      "choices": [
+        "-\\frac{1}{4}",
+        "\\frac{1}{4}",
+        "-4",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "$-8x = 2$ donc $x = -\\frac{1}{4}$."
+    },
+    {
+      "id": "2-equations-18ydpvccj468a",
+      "prompt": "Résous $-6x + 14 \\leq 8$.",
+      "choices": [
+        "x \\geq 1",
+        "x \\geq -6",
+        "x \\leq -6",
+        "x \\leq 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "$-6x \\leq -6$, on divise par $-6 < 0$ donc le sens change : $x \\geq 1$."
+    },
+    {
+      "id": "2-equations-2kf5xmflhfyet",
+      "prompt": "Résous $(x + 9)(x + 1) = 0$.",
+      "choices": [
+        "\\{1\\,;\\,9\\}",
+        "\\{-9\\,;\\,-1\\}",
+        "\\{-9\\,;\\,1\\}",
+        "\\{-1\\,;\\,9\\}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un produit est nul si l'un des facteurs est nul : $x = -9$ ou $x = -1$."
+    },
+    {
+      "id": "2-equations-1qduyivmu1yae",
+      "prompt": "Résous dans $\\mathbb{R}$ : $x^{2} = 4$.",
+      "choices": [
+        "\\{-2\\,;\\,2\\}",
+        "\\{-4\\,;\\,4\\}",
+        "\\{2\\}",
+        "\\emptyset"
+      ],
+      "correctIndex": 0,
+      "explanation": "$x^{2} = 4$ donne $x = 2$ ou $x = -2$."
+    },
+    {
+      "id": "2-equations-28p1scxa5p4u7",
+      "prompt": "Résous $-8x - 5 = 0$.",
+      "choices": [
+        "\\frac{5}{8}",
+        "-\\frac{8}{5}",
+        "-\\frac{5}{8}",
+        "\\frac{8}{5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$-8x = 5$ donc $x = -\\frac{5}{8}$."
+    },
+    {
+      "id": "2-equations-2d4t8whf3gty",
+      "prompt": "Résous $-3x + 8 < -19$.",
+      "choices": [
+        "x > 9",
+        "x > -27",
+        "x < -27",
+        "x < 9"
+      ],
+      "correctIndex": 0,
+      "explanation": "$-3x < -27$, on divise par $-3 < 0$ donc le sens change : $x > 9$."
+    },
+    {
+      "id": "2-equations-1llzjhi5h6vpn",
+      "prompt": "Résous $(x - 3)(x - 1) = 0$.",
+      "choices": [
+        "\\{-3\\,;\\,1\\}",
+        "\\{1\\,;\\,3\\}",
+        "\\{-1\\,;\\,3\\}",
+        "\\{-3\\,;\\,-1\\}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un produit est nul si l'un des facteurs est nul : $x = 3$ ou $x = 1$."
+    },
+    {
+      "id": "2-equations-2kqx8cexjnz2j",
+      "prompt": "Résous dans $\\mathbb{R}$ : $x^{2} = 144$.",
+      "choices": [
+        "\\emptyset",
+        "\\{-12\\,;\\,12\\}",
+        "\\{12\\}",
+        "\\{-144\\,;\\,144\\}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$x^{2} = 144$ donne $x = 12$ ou $x = -12$."
+    },
+    {
+      "id": "2-equations-34c64u5mh9t8j",
+      "prompt": "Résous $6x - 9 = 0$.",
+      "choices": [
+        "\\frac{2}{3}",
+        "\\frac{3}{2}",
+        "-\\frac{3}{2}",
+        "-\\frac{2}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$6x = 9$ donc $x = \\frac{3}{2}$."
+    },
+    {
+      "id": "2-equations-38lbgjywuulqf",
+      "prompt": "Résous $-7x + 5 \\leq -30$.",
+      "choices": [
+        "x \\leq 5",
+        "x \\geq 5",
+        "x \\geq -35",
+        "x \\leq -35"
+      ],
+      "correctIndex": 1,
+      "explanation": "$-7x \\leq -35$, on divise par $-7 < 0$ donc le sens change : $x \\geq 5$."
+    },
+    {
+      "id": "2-equations-3ha1r05f12bgr",
+      "prompt": "Résous $(x - 7)(x - 1) = 0$.",
+      "choices": [
+        "\\{-7\\,;\\,-1\\}",
+        "\\{1\\,;\\,7\\}",
+        "\\{-7\\,;\\,1\\}",
+        "\\{-1\\,;\\,7\\}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un produit est nul si l'un des facteurs est nul : $x = 7$ ou $x = 1$."
+    },
+    {
+      "id": "2-equations-3kvyvughedc0y",
+      "prompt": "Résous $-4x + 1 = 0$.",
+      "choices": [
+        "-4",
+        "\\frac{1}{4}",
+        "4",
+        "-\\frac{1}{4}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$-4x = -1$ donc $x = \\frac{1}{4}$."
+    },
+    {
+      "id": "2-equations-1g51hbb7ngt0e",
+      "prompt": "Résous $3x + 7 < -17$.",
+      "choices": [
+        "x > -8",
+        "x > -24",
+        "x < -24",
+        "x < -8"
+      ],
+      "correctIndex": 3,
+      "explanation": "$3x < -24$, on divise par $3 > 0$ : $x < -8$."
+    },
+    {
+      "id": "2-equations-qy9bcyopznsr",
+      "prompt": "Résous $(x - 8)(x - 9) = 0$.",
+      "choices": [
+        "\\{-8\\,;\\,9\\}",
+        "\\{-9\\,;\\,8\\}",
+        "\\{-9\\,;\\,-8\\}",
+        "\\{8\\,;\\,9\\}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Un produit est nul si l'un des facteurs est nul : $x = 8$ ou $x = 9$."
+    },
+    {
+      "id": "2-equations-2wltjyqf84ofl",
+      "prompt": "Résous dans $\\mathbb{R}$ : $x^{2} = -49$.",
+      "choices": [
+        "\\{-7\\,;\\,7\\}",
+        "\\emptyset",
+        "\\{-7\\}",
+        "\\{7\\}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un carré est toujours positif : aucune solution."
+    },
+    {
+      "id": "2-equations-fh3nbfjx41au",
+      "prompt": "Résous $6x + 5 = 0$.",
+      "choices": [
+        "\\frac{5}{6}",
+        "-\\frac{6}{5}",
+        "-\\frac{5}{6}",
+        "\\frac{6}{5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$6x = -5$ donc $x = -\\frac{5}{6}$."
+    },
+    {
+      "id": "2-equations-3s9k1jgh84d1s",
+      "prompt": "Résous $5x + 8 \\leq 38$.",
+      "choices": [
+        "x \\geq 6",
+        "x \\leq 30",
+        "x \\geq 30",
+        "x \\leq 6"
+      ],
+      "correctIndex": 3,
+      "explanation": "$5x \\leq 30$, on divise par $5 > 0$ : $x \\leq 6$."
+    }
+  ]
+}

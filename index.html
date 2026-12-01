@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%23007aff%22/%3E%3Ctext x=%2250%22 y=%2272%22 font-size=%2264%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Georgia%22%3E%E2%88%AB%3C/text%3E%3C/svg%3E">
+<title>FlashMaths · Éditeur de QCM</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<style>
+:root{
+  --bg:#f2f2f7; --card:#fff; --card2:#f9f9fb; --text:#1c1c1e; --sec:#6e6e73; --ter:#aeaeb2; --sep:rgba(60,60,67,.14);
+  --blue:#007aff; --green:#34c759; --red:#ff3b30; --orange:#ff9500; --fill:rgba(120,120,128,.12); --glass:rgba(255,255,255,.72);
+  --shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.06); --r:14px; --tint:var(--blue);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#000; --card:#1c1c1e; --card2:#2c2c2e; --text:#f5f5f7; --sec:#98989f; --ter:#636366; --sep:rgba(84,84,88,.5);
+  --blue:#0a84ff; --green:#30d158; --red:#ff453a; --orange:#ff9f0a; --fill:rgba(120,120,128,.24); --glass:rgba(28,28,30,.72);
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+}}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font:15px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:10px 18px;background:var(--glass);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:.5px solid var(--sep)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;white-space:nowrap}
+.logo i{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,#34c759,#007aff);color:#fff;font-style:normal;font-weight:700}
+.logo small{font-weight:500;color:var(--sec)}
+.spacer{flex:1}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:99px;background:var(--fill);color:var(--sec);font-size:12.5px;white-space:nowrap;max-width:340px;overflow:hidden;text-overflow:ellipsis}
+.pill.ok::before,.pill.warn::before,.pill.err::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+.pill.warn::before{background:var(--orange)} .pill.err::before{background:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:99px;padding:7px 14px;background:var(--fill);cursor:pointer;font-weight:500;white-space:nowrap;transition:transform .12s,background .2s,opacity .2s}
+.btn:hover{background:rgba(120,120,128,.2)} .btn:active{transform:scale(.97)}
+.btn.primary{background:var(--blue);color:#fff} .btn.primary:hover{filter:brightness(1.08)}
+.btn.danger{color:var(--red)} .btn.small{padding:4px 10px;font-size:13px} .btn.icon{padding:6px 9px}
+.btn[disabled]{opacity:.45;cursor:default}
+.badge{min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#fff;color:var(--blue);font-size:11.5px;font-weight:700;display:inline-grid;place-items:center}
+.menu{position:relative}
+.menu>div{display:none;position:absolute;right:0;top:calc(100% + 6px);min-width:240px;padding:6px;border-radius:12px;background:var(--card);box-shadow:var(--shadow),0 0 0 .5px var(--sep);z-index:30}
+.menu.open>div{display:block}
+.menu>div button{display:flex;width:100%;gap:8px;padding:8px 10px;border:0;background:none;border-radius:8px;text-align:left;cursor:pointer}
+.menu>div button:hover{background:var(--fill)}
+.layout{display:grid;grid-template-columns:300px 1fr;min-height:calc(100vh - 53px)}
+aside{border-right:.5px solid var(--sep);padding:14px 12px 40px;overflow:auto;max-height:calc(100vh - 53px);position:sticky;top:53px}
+.search{width:100%;padding:8px 12px;border-radius:10px;border:0;background:var(--fill);outline:none;margin-bottom:12px}
+.lvl{margin:14px 4px 6px;display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.02em;color:var(--sec)}
+.lvl b{display:inline-grid;place-items:center;min-width:26px;height:20px;padding:0 5px;border-radius:6px;color:#fff;font-size:11px;text-transform:none}
+.group{background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 0 0 .5px var(--sep)}
+.chap{display:flex;align-items:center;gap:10px;padding:9px 10px;cursor:pointer;border-bottom:.5px solid var(--sep);position:relative}
+.chap:last-child{border-bottom:0}
+.chap:hover{background:var(--card2)} .chap.sel{background:color-mix(in srgb,var(--tint) 14%,transparent)}
+.chap .dot{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:13px;flex:none}
+.chap .t{flex:1;min-width:0} .chap .t div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chap .t small{color:var(--sec);font-size:12px}
+.chap .n{color:var(--ter);font-size:12px;font-variant-numeric:tabular-nums}
+.chap .mv{display:none;gap:2px} .chap:hover .mv{display:flex}
+.mv button{border:0;background:var(--fill);border-radius:6px;width:22px;height:22px;cursor:pointer;font-size:11px;line-height:1}
+.chap.err .n::after{content:" ⚠︎";color:var(--orange)}
+.chap.dirty .t div::after{content:" •";color:var(--blue)}
+main{padding:22px 26px 80px;min-width:0}
+.empty{display:grid;place-items:center;text-align:center;color:var(--sec);min-height:60vh}
+.empty h2{color:var(--text);margin:.4em 0 .2em}
+.card{background:var(--card);border-radius:var(--r);box-shadow:0 0 0 .5px var(--sep);padding:16px}
+.section{font-size:13px;font-weight:600;color:var(--sec);text-transform:uppercase;letter-spacing:.02em;margin:22px 4px 8px;display:flex;align-items:center;gap:8px}
+.chapter-head{display:flex;gap:16px;align-items:center}
+.chapter-head .ico{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;color:#fff;font-size:24px;flex:none;background:var(--tint)}
+.chapter-head h1{margin:0;font-size:26px;letter-spacing:-.02em}
+.chapter-head p{margin:2px 0 0;color:var(--sec)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:var(--sec);font-weight:500}
+.inp,textarea,select.inp{width:100%;padding:9px 11px;border-radius:10px;border:.5px solid var(--sep);background:var(--card2);color:var(--text);outline:none;transition:box-shadow .15s}
+.inp:focus,textarea:focus{box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 35%,transparent);border-color:var(--blue)}
+textarea{resize:vertical;min-height:64px;font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:13.5px}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:13.5px}
+.qlist .q{display:flex;gap:12px;align-items:flex-start;padding:11px 12px;border-bottom:.5px solid var(--sep);cursor:pointer}
+.qlist .q:last-child{border-bottom:0} .qlist .q:hover{background:var(--card2)}
+.qlist .q.sel{background:color-mix(in srgb,var(--tint) 12%,transparent)}
+.qlist .num{width:26px;height:26px;border-radius:50%;background:var(--fill);display:grid;place-items:center;font-size:12px;font-weight:600;flex:none;color:var(--sec)}
+.qlist .q.bad .num{background:color-mix(in srgb,var(--orange) 25%,transparent);color:var(--orange)}
+.qlist .body{flex:1;min-width:0}
+.qlist .body .p{overflow:hidden;max-height:3.2em}
+.qlist .body small{color:var(--sec)}
+.qlist .acts{display:flex;gap:4px;opacity:0;transition:opacity .15s} .qlist .q:hover .acts{opacity:1}
+.editor{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.9fr);gap:18px;align-items:start}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;position:sticky;top:60px;z-index:5;padding:8px;border-radius:12px;background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 0 0 .5px var(--sep)}
+.tools button{border:0;background:var(--card);border-radius:8px;padding:5px 9px;cursor:pointer;min-width:34px;box-shadow:0 0 0 .5px var(--sep);font-size:14px}
+.tools button:hover{background:var(--fill)}
+.tools .hint{font-size:12px;color:var(--sec);align-self:center;margin-left:auto}
+.choice{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.choice .letter{width:30px;height:30px;border-radius:50%;border:0;background:var(--fill);font-weight:700;cursor:pointer;flex:none;color:var(--sec)}
+.choice.right .letter{background:var(--green);color:#fff}
+.issues{margin-top:12px;font-size:13px}
+.issues div{padding:6px 10px;border-radius:8px;margin-top:4px}
+.issues .e{background:color-mix(in srgb,var(--red) 12%,transparent);color:var(--red)}
+.issues .w{background:color-mix(in srgb,var(--orange) 14%,transparent);color:var(--orange)}
+.issues .ok{background:color-mix(in srgb,var(--green) 13%,transparent);color:var(--green)}
+/* Aperçu façon FlashMaths iOS */
+.phone{position:sticky;top:60px;border-radius:38px;padding:14px;background:var(--bg);box-shadow:0 0 0 10px #1c1c1e,0 20px 50px rgba(0,0,0,.25);max-width:380px;margin:12px auto}
+@media (prefers-color-scheme:dark){.phone{box-shadow:0 0 0 10px #3a3a3c,0 20px 50px rgba(0,0,0,.6)}}
+.phone .top{display:flex;justify-content:space-between;align-items:center;margin:4px 2px 10px}
+.phone .x{width:32px;height:32px;border-radius:50%;background:var(--glass);box-shadow:0 0 0 .5px var(--sep);display:grid;place-items:center;color:var(--sec)}
+.phone .prog{padding:6px 12px;border-radius:99px;background:var(--glass);box-shadow:0 0 0 .5px var(--sep);font-size:13px;font-weight:600}
+.phone .tag{font-size:12.5px;font-weight:600;color:var(--tint);margin:0 4px 6px}
+.phone .prompt{background:var(--card);border-radius:22px;padding:18px 16px;min-height:110px;display:flex;flex-direction:column;justify-content:center;font-size:17px;font-weight:500;line-height:1.45}
+.phone .answers{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.phone .ans{background:var(--card);border-radius:18px;min-height:86px;padding:12px 8px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;position:relative;border:2px solid transparent;overflow:hidden}
+.phone .ans .l{position:absolute;top:7px;left:10px;font-size:11px;font-weight:700;color:var(--ter)}
+.phone .ans .m{font-size:18px;max-width:100%;overflow-x:auto;overflow-y:hidden}
+.phone.revealed .ans.right{border-color:var(--green);background:color-mix(in srgb,var(--green) 14%,var(--card))}
+.phone.revealed .ans.right .l{color:var(--green)}
+.phone .expl{display:none;margin-top:12px;background:var(--card);border-radius:18px;padding:13px 14px;font-size:14.5px}
+.phone.revealed .expl{display:block}
+.phone .expl b{display:flex;align-items:center;gap:6px;color:var(--green);margin-bottom:4px}
+.katex{font-size:1.06em} .katex-display{margin:.4em 0}
+.raw{font-family:ui-monospace,Menlo,monospace;font-size:.85em;background:var(--fill);padding:1px 4px;border-radius:4px}
+.texerr{color:var(--red)}
+dialog{border:0;border-radius:18px;padding:0;background:var(--card);color:var(--text);box-shadow:0 30px 80px rgba(0,0,0,.35);width:min(560px,94vw)}
+dialog::backdrop{background:rgba(0,0,0,.35);backdrop-filter:blur(3px)}
+dialog .hd{padding:16px 18px 6px;font-weight:700;font-size:18px}
+dialog .bd{padding:8px 18px 4px;max-height:70vh;overflow:auto}
+dialog .ft{display:flex;justify-content:flex-end;gap:8px;padding:14px 18px 18px}
+.steps{margin:6px 0 12px;padding-left:20px;color:var(--sec);font-size:13.5px} .steps li{margin:3px 0}
+.symbols{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:6px;margin-top:6px}
+.symbols button{border:0;border-radius:10px;background:var(--card2);padding:8px 4px;cursor:pointer;box-shadow:0 0 0 .5px var(--sep);font-size:18px;line-height:1.1}
+.symbols button small{display:block;font-size:9.5px;color:var(--sec);margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.symbols button.sel{box-shadow:0 0 0 2px var(--blue)}
+.lvrow{display:grid;grid-template-columns:64px 1fr 70px 90px 96px auto;gap:6px;align-items:center;margin-bottom:6px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--glass);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:var(--shadow),0 0 0 .5px var(--sep);padding:10px 16px;border-radius:99px;transition:.25s;z-index:50;font-weight:500;pointer-events:none;max-width:90vw}
+.toast.show{opacity:1;transform:translateX(-50%)}
+.muted{color:var(--sec)} .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+@media (max-width:980px){.editor{grid-template-columns:1fr}.phone{position:static}}
+@media (max-width:760px){.layout{grid-template-columns:1fr}aside{position:static;max-height:46vh;border-right:0;border-bottom:.5px solid var(--sep)}.grid2{grid-template-columns:1fr}header{flex-wrap:wrap}.logo small{display:none}main{padding:16px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><i>∫</i>FlashMaths <small>Éditeur de QCM</small></div>
+  <span id="source" class="pill">Chargement…</span>
+  <div class="spacer"></div>
+  <div class="menu" id="loadMenu">
+    <button class="btn" data-menu>Charger ▾</button>
+    <div>
+      <button id="reloadGitHub">↻ Recharger depuis GitHub</button>
+      <button id="importFiles">📂 Importer des fichiers JSON…</button>
+      <button id="importFolder">🗂 Importer un dossier du dépôt…</button>
+    </div>
+  </div>
+  <div class="menu" id="exportMenu">
+    <button class="btn" data-menu>Exporter ▾</button>
+    <div>
+      <button id="dlChanged">⬇︎ Télécharger JSON (manifest + chapitre)</button>
+      <button id="dlAll">⬇︎ Télécharger tous les fichiers modifiés</button>
+      <button id="copyChapter">⧉ Copier le JSON du chapitre</button>
+      <button id="copyManifest">⧉ Copier manifest.json</button>
+    </div>
+  </div>
+  <button class="btn icon" id="settingsBtn" title="Jeton GitHub">⚙︎</button>
+  <button class="btn primary" id="publishBtn">Publier sur GitHub <span class="badge" id="dirtyCount">0</span></button>
+  <input type="file" id="fileInput" accept=".json,application/json" multiple hidden>
+  <input type="file" id="folderInput" webkitdirectory multiple hidden>
+</header>
+
+<div class="layout">
+  <aside>
+    <input class="search" id="search" placeholder="Rechercher un chapitre ou une question" type="search">
+    <div class="row" style="margin-bottom:4px">
+      <button class="btn small primary" id="newChapterBtn">＋ Chapitre</button>
+      <button class="btn small" id="levelsBtn">Niveaux…</button>
+    </div>
+    <div id="tree"></div>
+  </aside>
+  <main id="main"><div class="empty"><div><div style="font-size:44px">∑</div><h2>Chargement du programme…</h2><p>manifest.json et chapitres depuis GitHub</p></div></div></main>
+</div>
+
+<dialog id="settingsDlg">
+  <div class="hd">Publication sur GitHub</div>
+  <div class="bd">
+    <p class="muted" style="margin-top:0">Pour publier en 1 clic, colle un jeton GitHub « fine-grained ». Il est stocké <b>uniquement dans ce navigateur</b> (localStorage), jamais dans le dépôt.</p>
+    <ol class="steps">
+      <li>Ouvre <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → Settings → Developer settings → Fine-grained tokens → Generate new token</a>.</li>
+      <li>Repository access : <b>Only select repositories → alexsmz/FlashMaths_pub</b> ; Permissions → <b>Contents : Read and write</b>.</li>
+      <li>Génère, copie le jeton <span class="raw">github_pat_…</span> et colle-le ci-dessous.</li>
+    </ol>
+    <label class="f">Jeton GitHub<input class="inp mono" id="tokenInput" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+    <div class="grid2" style="margin-top:10px">
+      <label class="f">Dépôt<input class="inp mono" id="repoInput" placeholder="alexsmz/FlashMaths_pub"></label>
+      <label class="f">Branche<input class="inp mono" id="branchInput" placeholder="main"></label>
+    </div>
+    <p id="tokenStatus" class="muted" style="font-size:13px"></p>
+  </div>
+  <div class="ft"><button class="btn danger" id="forgetToken">Oublier le jeton</button><div class="spacer"></div><button class="btn" id="testToken">Tester</button><button class="btn primary" id="saveToken">Enregistrer</button></div>
+</dialog>
+
+<dialog id="chapterDlg">
+  <div class="hd" id="chapterDlgTitle">Nouveau chapitre</div>
+  <div class="bd">
+    <div class="grid2">
+      <label class="f">Niveau<select class="inp" id="cLevel"></select></label>
+      <label class="f">Identifiant (fichier chapters/&lt;id&gt;.json)<input class="inp mono" id="cId" placeholder="T-complexes"></label>
+    </div>
+    <label class="f" style="margin-top:10px">Titre<input class="inp" id="cTitle" placeholder="Nombres complexes"></label>
+    <label class="f" style="margin-top:10px">Sous-titre<input class="inp" id="cSubtitle" placeholder="Forme algébrique, module"></label>
+    <label class="f" style="margin-top:10px">Icône (SF Symbol)<input class="inp mono" id="cSymbol" placeholder="function"></label>
+    <div class="symbols" id="cSymbols"></div>
+    <p id="cErr" style="font-size:13px;color:var(--red)"></p>
+  </div>
+  <div class="ft"><button class="btn" value="cancel" onclick="this.closest('dialog').close()">Annuler</button><button class="btn primary" id="cSave">Créer</button></div>
+</dialog>
+
+<dialog id="levelsDlg" style="width:min(760px,96vw)">
+  <div class="hd">Niveaux</div>
+  <div class="bd">
+    <p class="muted" style="margin-top:0;font-size:13.5px">L'ordre ici est celui de l'app. Un niveau sans chapitre n'est pas affiché sur l'iPhone.</p>
+    <div class="lvrow muted" style="font-size:12px"><span>id</span><span>Nom</span><span>Abrév.</span><span>Cycle</span><span>Couleur</span><span></span></div>
+    <div id="levelRows"></div>
+    <button class="btn small" id="addLevel">＋ Niveau</button>
+  </div>
+  <div class="ft"><button class="btn primary" onclick="this.closest('dialog').close()">Terminé</button></div>
+</dialog>
+
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+// ───────────────────────── Configuration ─────────────────────────
+const DEFAULT_REPO = "alexsmz/FlashMaths_pub", DEFAULT_BRANCH = "main";
+const COLORS = {red:"#FF3B30",orange:"#FF9500",yellow:"#FFCC00",green:"#34C759",mint:"#00C7BE",teal:"#30B0C7",cyan:"#32ADE6",blue:"#007AFF",indigo:"#5856D6",purple:"#AF52DE",pink:"#FF2D55",brown:"#A2845E",gray:"#8E8E93"};
+const SYMBOLS = [["function","ƒ"],["x.squareroot","√x"],["sum","Σ"],["percent","%"],["number","#"],["number.square","⊞"],["divide","÷"],["plusminus","±"],["equal.square","⊜"],["lessthan.square","<"],["parentheses","( )"],["textformat.superscript","x²"],["triangle","△"],["triangle.righthalf.filled","◭"],["angle","∠"],["square.dashed","⬚"],["circle.grid.cross","⊕"],["arrow.up.right","↗"],["arrow.right.to.line","⇥"],["arrow.up.and.down.and.arrow.left.and.right","✣"],["point.topleft.down.to.point.bottomright.curvepath","⤵"],["chart.line.uptrend.xyaxis","📈"],["chart.line.uptrend.xyaxis.circle","◔"],["chart.bar.xaxis","📊"],["chart.pie","◕"],["waveform.path.ecg","∿"],["dice","⚄"],["list.number","1."],["infinity","∞"],["pi","π"],["square.grid.3x3","▦"],["cube","⬡"],["ruler","📏"],["scalemass","⚖"],["clock","◷"],["globe","◍"],["square.stack.3d.up","≣"],["sparkles","✦"]];
+const SYMBOL_GLYPH = Object.fromEntries(SYMBOLS);
+const TOOLS = [["\\frac{}{}","a/b","\\frac{|}{}"],["\\sqrt{}","√","\\sqrt{|}"],["^{}","xⁿ","^{|}"],["_{}","xₙ","_{|}"],["\\int_{}^{}","∫","\\int_{|}^{} \\,dx"],["\\lim_{x \\to }","lim","\\lim_{x \\to |}"],["\\vec{}","→u","\\vec{|}"],["\\mathbb{R}","ℝ","\\mathbb{R}|"],["\\pi","π","\\pi|"],["\\le","≤","\\le |"],["\\ge","≥","\\ge |"],["\\neq","≠","\\neq |"],["\\times","×","\\times |"],["\\in","∈","\\in |"],["$…$","$x$","$|$"]];
+const SAFE_ID = /^[A-Za-z0-9_\-]+$/;
+
+// ───────────────────────── État ─────────────────────────
+const S = {
+  manifest: null,          // { schemaVersion, contentVersion, updatedAt, levels:[], chapters:[] }
+  files: {},               // chemin → { chapterId, questions:[] }
+  original: {},            // chemin → texte chargé (pour détecter les modifications)
+  source: "", chapterId: null, qIndex: null, revealed: true, filter: ""
+};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const settings = () => ({ token: localStorage.getItem("fm.token") || "", repo: localStorage.getItem("fm.repo") || DEFAULT_REPO, branch: localStorage.getItem("fm.branch") || DEFAULT_BRANCH });
+const serialize = o => JSON.stringify(o, null, 2) + "\n";
+/** Ordre des clés identique aux fichiers du dépôt → des diffs Git minimes. */
+const pick = (o, keys) => { const r = {}; for (const k of keys) if (o[k] !== undefined) r[k] = o[k]; for (const k of Object.keys(o)) if (!(k in r) && o[k] !== undefined) r[k] = o[k]; return r; };
+const canonManifest = m => pick({ ...m, levels: m.levels.map(l => pick(l, ["id", "name", "shortName", "cycle", "color"])), chapters: m.chapters.map(c => pick(c, ["id", "level", "title", "subtitle", "symbol", "file"])) }, ["schemaVersion", "contentVersion", "updatedAt", "levels", "chapters"]);
+const canonChapter = (id, qs) => ({ chapterId: id, questions: qs.map(q => pick(q, ["id", "prompt", "choices", "correctIndex", "explanation"])) });
+const sortDeep = v => Array.isArray(v) ? v.map(sortDeep) : v && typeof v === "object" ? Object.fromEntries(Object.keys(v).sort().map(k => [k, sortDeep(v[k])])) : v;
+const toast = (msg, ms = 2600) => { const t = $("#toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), ms); };
+const levelColor = l => COLORS[(l?.color || "").toLowerCase()] || (/^#[0-9a-f]{6}$/i.test(l?.color || "") ? l.color : COLORS.blue);
+const levelOf = id => (S.manifest?.levels || []).find(l => l.id === id);
+const entryOf = id => (S.manifest?.chapters || []).find(c => c.id === id);
+const fileOf = id => { const e = entryOf(id); return e ? S.files[e.file] : null; };
+
+// ───────────────────────── LaTeX (KaTeX, repli propre) ─────────────────────────
+function tex(src, display) {
+  if (window.katex) {
+    try { return katex.renderToString(src, { displayMode: !!display, throwOnError: true, strict: "ignore", output: "html" }); }
+    catch (e) { return `<span class="texerr" title="${esc(e.message)}">⚠︎ ${esc(src)}</span>`; }
+  }
+  return `<code class="raw">${esc(src)}</code>`;
+}
+function texError(src) { if (!window.katex) return null; try { katex.renderToString(src, { throwOnError: true, strict: "ignore" }); return null; } catch (e) { return e.message.replace(/^KaTeX parse error: /, ""); } }
+/** Texte mixte comme dans l'app : $$…$$ = formule centrée, $…$ = en ligne. */
+function mixed(s) {
+  return String(s ?? "").split("$$").map((part, i) => i % 2 ? tex(part, true)
+    : part.split("$").map((p, j) => j % 2 ? tex(p, false) : esc(p).replace(/\n/g, "<br>")).join("")).join("");
+}
+function mathSegments(s) {
+  const out = []; String(s ?? "").split("$$").forEach((part, i) => { if (i % 2) out.push(part); else part.split("$").forEach((p, j) => { if (j % 2) out.push(p); }); });
+  return out;
+}
+
+// ───────────────────────── Validation (mêmes règles que validate.py + l'app) ─────────────────────────
+function bracesOK(s) { let d = 0, prev = ""; for (const c of String(s)) { if (c === "{" && prev !== "\\") d++; else if (c === "}" && prev !== "\\") { d--; if (d < 0) return false; } prev = c; } return d === 0; }
+function questionIssues(q, allIds) {
+  const e = [], w = [];
+  if (!q.id || !String(q.id).trim()) e.push("Identifiant manquant");
+  else if (allIds && allIds.get(q.id) > 1) e.push(`Identifiant « ${q.id} » utilisé plusieurs fois`);
+  if (!q.prompt || !q.prompt.trim()) e.push("Énoncé vide");
+  else { if ((q.prompt.match(/\$/g) || []).length % 2) e.push("Énoncé : nombre de $ impair (formule non fermée)"); if (!bracesOK(q.prompt)) e.push("Énoncé : accolades { } déséquilibrées"); }
+  const ch = (q.choices || []).map(c => String(c ?? "").trim());
+  if (ch.length !== 4) e.push("Il faut exactement 4 réponses");
+  if (ch.some(c => !c)) e.push("Une réponse est vide");
+  if (new Set(ch).size !== ch.length) e.push("Deux réponses sont identiques");
+  ch.forEach((c, i) => { const L = "ABCD"[i]; if (c.includes("$")) e.push(`Réponse ${L} : pas de $ (les réponses sont déjà en LaTeX)`); if (!bracesOK(c)) e.push(`Réponse ${L} : accolades déséquilibrées`); });
+  if (!Number.isInteger(q.correctIndex) || q.correctIndex < 0 || q.correctIndex > 3) e.push("Choisis la bonne réponse (A, B, C ou D)");
+  if (!q.explanation || !q.explanation.trim()) e.push("Explication vide");
+  else { if ((q.explanation.match(/\$/g) || []).length % 2) e.push("Explication : nombre de $ impair"); if (!bracesOK(q.explanation)) e.push("Explication : accolades déséquilibrées"); }
+  if (!e.length && window.katex) {
+    for (const m of [...ch, ...mathSegments(q.prompt), ...mathSegments(q.explanation)]) { const err = texError(m); if (err) w.push(`LaTeX « ${m} » : ${err}`); }
+  }
+  return { e, w };
+}
+function allQuestionIds() { const m = new Map(); for (const c of S.manifest?.chapters || []) for (const q of S.files[c.file]?.questions || []) m.set(q.id, (m.get(q.id) || 0) + 1); return m; }
+function chapterIssues(entry, ids) {
+  const e = []; const f = S.files[entry.file];
+  if (!SAFE_ID.test(entry.id || "")) e.push("Identifiant de chapitre invalide");
+  if (!levelOf(entry.level)) e.push("Niveau inconnu");
+  if (!entry.title?.trim()) e.push("Titre manquant");
+  if (!f || !f.questions?.length) e.push("Aucune question");
+  const bad = (f?.questions || []).filter(q => questionIssues(q, ids).e.length).length;
+  if (bad) e.push(`${bad} question(s) à corriger`);
+  return e;
+}
+function globalIssues() {
+  const out = []; const ids = allQuestionIds(); const seen = new Set();
+  if (!S.manifest) return ["Aucun contenu chargé"];
+  S.manifest.levels.forEach(l => { if (!SAFE_ID.test(l.id) || !l.name?.trim()) out.push(`Niveau « ${l.id} » incomplet`); });
+  for (const c of S.manifest.chapters) { if (seen.has(c.id)) out.push(`Chapitre « ${c.id} » en double`); seen.add(c.id); for (const x of chapterIssues(c, ids)) out.push(`${c.title || c.id} : ${x}`); }
+  return out;
+}
+
+// ───────────────────────── Chargement ─────────────────────────
+async function getText(url, opts) { const r = await fetch(url, opts); if (!r.ok) throw new Error(`${r.status} ${url}`); return r.text(); }
+async function loadVia(label, read) {
+  const mtext = await read("manifest.json");
+  const manifest = JSON.parse(mtext);
+  const files = {}, original = { "manifest.json": mtext };
+  await Promise.all((manifest.chapters || []).map(async c => { const t = await read(c.file); files[c.file] = JSON.parse(t); original[c.file] = t; }));
+  install(manifest, files, original, label);
+}
+function install(manifest, files, original, label) {
+  // Schéma 1 → 2 : les métadonnées des chapitres remontent dans le manifest.
+  manifest.schemaVersion = 2;
+  manifest.levels = manifest.levels || [];
+  for (const c of manifest.chapters) { const f = files[c.file]; if (f) for (const k of ["title", "subtitle", "symbol", "level"]) if (c[k] === undefined && f[k] !== undefined) c[k] = f[k]; }
+  S.manifest = manifest; S.files = files; S.original = original; S.source = label;
+  if (!entryOf(S.chapterId)) S.chapterId = manifest.chapters[0]?.id || null;
+  S.qIndex = null;
+  render();
+}
+async function loadFromGitHub() {
+  const { token, repo, branch } = settings();
+  const pill = $("#source"); pill.className = "pill"; pill.textContent = "Chargement…";
+  const attempts = [];
+  if (token) attempts.push(["API GitHub (à jour)", p => getText(`https://api.github.com/repos/${repo}/contents/${p}?ref=${branch}`, { headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github.raw+json" }, cache: "no-store" })]);
+  if (location.protocol.startsWith("http")) attempts.push([location.hostname.endsWith("github.io") ? "GitHub Pages" : "Serveur local", p => getText(new URL(p, location.href) + `?t=${Date.now()}`, { cache: "no-store" })]);
+  attempts.push(["raw.githubusercontent.com", p => getText(`https://raw.githubusercontent.com/${repo}/${branch}/${p}?t=${Date.now()}`, { cache: "no-store" })]);
+  for (const [label, read] of attempts) {
+    try { await loadVia(label, read); pill.className = "pill ok"; pill.textContent = `${repo} · ${label}`; return; }
+    catch (e) { console.warn(label, e); }
+  }
+  pill.className = "pill err"; pill.textContent = "Impossible de charger : importe les fichiers";
+  $("#main").innerHTML = `<div class="empty"><div><div style="font-size:44px">☁︎</div><h2>Contenu introuvable</h2><p>Vérifie ta connexion, ou importe le dossier du dépôt (Charger ▾).</p></div></div>`;
+}
+async function importFileList(list) {
+  const byName = {};
+  for (const f of list) { const rel = (f.webkitRelativePath || f.name).split("/"); const path = rel.length > 1 && f.webkitRelativePath ? rel.slice(1).join("/") : f.name; byName[path] = await f.text(); byName[f.name] ??= byName[path]; }
+  try {
+    if (byName["manifest.json"]) {
+      const manifest = JSON.parse(byName["manifest.json"]); const files = {}, original = {};
+      for (const c of manifest.chapters) { const t = byName[c.file] ?? byName[c.file.split("/").pop()]; if (t) { files[c.file] = JSON.parse(t); original[c.file] = t; } else if (S.files[c.file]) { files[c.file] = S.files[c.file]; original[c.file] = S.original[c.file]; } else files[c.file] = { chapterId: c.id, questions: [] }; }
+      original["manifest.json"] = S.original["manifest.json"] ?? byName["manifest.json"];
+      install(manifest, files, original, "fichiers importés"); toast("Fichiers importés");
+    } else if (S.manifest) {
+      let n = 0;
+      for (const [name, t] of Object.entries(byName)) { const d = JSON.parse(t); const e = entryOf(d.chapterId); if (e) { S.files[e.file] = d; n++; } }
+      render(); toast(n ? `${n} chapitre(s) importé(s)` : "Aucun chapitre reconnu");
+    } else toast("Importe au moins manifest.json");
+    $("#source").className = "pill warn"; $("#source").textContent = "Fichiers importés (non publiés)";
+  } catch (e) { toast("JSON invalide : " + e.message, 4000); }
+}
+
+// ───────────────────────── Modifications ─────────────────────────
+function changes() {
+  if (!S.manifest) return [];
+  const out = []; const cur = { "manifest.json": serialize(canonManifest(S.manifest)) };
+  for (const c of S.manifest.chapters) if (S.files[c.file]) cur[c.file] = serialize(canonChapter(c.id, S.files[c.file].questions));
+  for (const [p, t] of Object.entries(cur)) if (normalize(S.original[p]) !== normalize(t)) out.push({ path: p, content: t });
+  for (const p of Object.keys(S.original)) if (!(p in cur) && p.startsWith("chapters/")) out.push({ path: p, content: null });
+  return out;
+}
+function normalize(t) { try { return t == null ? null : JSON.stringify(sortDeep(JSON.parse(t))); } catch { return t; } }
+function dirtyPaths() { return new Set(changes().map(c => c.path)); }
+window.addEventListener("beforeunload", e => { if (changes().length) { e.preventDefault(); e.returnValue = ""; } });
+
+// ───────────────────────── Rendu ─────────────────────────
+function render() { renderTree(); renderMain(); const n = changes().length; $("#dirtyCount").textContent = n; $("#publishBtn").disabled = !S.manifest; }
+function renderTree() {
+  if (!S.manifest) return;
+  const dirty = dirtyPaths(), ids = allQuestionIds(), q = S.filter.toLowerCase();
+  let html = "";
+  for (const l of S.manifest.levels) {
+    const chs = S.manifest.chapters.filter(c => c.level === l.id).filter(c => !q || (c.title + " " + c.subtitle + " " + c.id).toLowerCase().includes(q) || (S.files[c.file]?.questions || []).some(x => (x.prompt || "").toLowerCase().includes(q)));
+    if (!chs.length && q) continue;
+    html += `<div class="lvl"><b style="background:${levelColor(l)}">${esc(l.shortName || l.id)}</b>${esc(l.name)}<span class="spacer"></span><span>${chs.length}</span></div><div class="group">`;
+    html += chs.map(c => { const n = S.files[c.file]?.questions?.length || 0; const err = chapterIssues(c, ids).length;
+      return `<div class="chap ${c.id === S.chapterId ? "sel" : ""} ${err ? "err" : ""} ${dirty.has(c.file) ? "dirty" : ""}" data-chap="${esc(c.id)}" style="--tint:${levelColor(l)}">
+        <span class="dot" style="background:${levelColor(l)}">${esc(SYMBOL_GLYPH[c.symbol] || "•")}</span>
+        <span class="t"><div>${esc(c.title)}</div><small>${esc(c.subtitle || c.id)}</small></span>
+        <span class="mv"><button data-up="${esc(c.id)}" title="Monter">▲</button><button data-down="${esc(c.id)}" title="Descendre">▼</button></span>
+        <span class="n">${n}</span></div>`; }).join("") || `<div class="chap muted" style="cursor:default"><small>Aucun chapitre</small></div>`;
+    html += `</div>`;
+  }
+  const orphans = S.manifest.chapters.filter(c => !levelOf(c.level));
+  if (orphans.length) html += `<div class="lvl" style="color:var(--red)">Sans niveau valide</div><div class="group">${orphans.map(c => `<div class="chap err" data-chap="${esc(c.id)}"><span class="t"><div>${esc(c.title || c.id)}</div></span></div>`).join("")}</div>`;
+  $("#tree").innerHTML = html;
+}
+function renderMain() {
+  const m = $("#main");
+  if (!S.manifest) return;
+  const entry = entryOf(S.chapterId);
+  if (!entry) { m.innerHTML = `<div class="empty"><div><div style="font-size:44px">∑</div><h2>Aucun chapitre</h2><p>Crée ton premier chapitre avec « ＋ Chapitre ».</p></div></div>`; return; }
+  const f = S.files[entry.file] ||= { chapterId: entry.id, questions: [] };
+  const lv = levelOf(entry.level); const tint = levelColor(lv); m.style.setProperty("--tint", tint);
+  const ids = allQuestionIds(); const cIssues = chapterIssues(entry, ids);
+  m.innerHTML = `
+  <div class="chapter-head">
+    <div class="ico">${esc(SYMBOL_GLYPH[entry.symbol] || "•")}</div>
+    <div style="flex:1;min-width:0"><div class="muted" style="font-size:12.5px;font-weight:600;color:${tint}">${esc(lv?.name || "Niveau inconnu")} · ${esc(entry.id)}</div><h1>${esc(entry.title || "Sans titre")}</h1><p>${esc(entry.subtitle || "")}</p></div>
+    <button class="btn small" id="editChapter">Modifier</button><button class="btn small danger" id="deleteChapter">Supprimer</button>
+  </div>
+  ${cIssues.length ? `<div class="issues">${cIssues.map(x => `<div class="w">${esc(x)}</div>`).join("")}</div>` : ""}
+  <div class="section">Questions <span class="muted" style="text-transform:none;font-weight:500">${f.questions.length} · un QCM en tire 20 au hasard</span><span class="spacer"></span><button class="btn small primary" id="addQ">＋ Nouvelle question</button></div>
+  <div class="card qlist" style="padding:0">${f.questions.map((q, i) => { const bad = questionIssues(q, ids).e.length;
+    return `<div class="q ${i === S.qIndex ? "sel" : ""} ${bad ? "bad" : ""}" data-q="${i}"><span class="num">${i + 1}</span><div class="body"><div class="p">${mixed(q.prompt) || '<span class="muted">Énoncé vide</span>'}</div><small>Bonne réponse : ${"ABCD"[q.correctIndex] ?? "?"} · ${q.choices?.[q.correctIndex] != null ? tex(q.choices[q.correctIndex]) : ""}</small></div>
+      <div class="acts"><button class="btn small icon" data-qup="${i}" title="Monter">▲</button><button class="btn small icon" data-qdown="${i}" title="Descendre">▼</button><button class="btn small icon" data-qdup="${i}" title="Dupliquer">⧉</button><button class="btn small icon danger" data-qdel="${i}" title="Supprimer">✕</button></div></div>`; }).join("") || `<div class="q muted" style="cursor:default">Aucune question. Ajoute la première !</div>`}</div>
+  <div id="editorHost"></div>`;
+  if (S.qIndex != null && f.questions[S.qIndex]) renderEditor(entry, f.questions[S.qIndex]);
+}
+let lastField = null;
+function renderEditor(entry, q) {
+  const host = $("#editorHost"); const lv = levelOf(entry.level);
+  host.innerHTML = `
+  <div class="section">Question ${S.qIndex + 1}<span class="spacer"></span><span class="muted mono" style="text-transform:none;font-weight:400">${esc(q.id)}</span></div>
+  <div class="editor">
+    <div>
+      <div class="tools" id="tools">${TOOLS.map(([label, glyph], i) => `<button data-tool="${i}" title="${esc(label)}">${glyph.includes("$") ? esc(glyph) : esc(glyph)}</button>`).join("")}<span class="hint">S'insère dans le champ actif</span></div>
+      <div class="card">
+        <label class="f">Énoncé (texte + formules entre $…$, ou $$…$$ centrée)<textarea id="fPrompt" rows="3">${esc(q.prompt)}</textarea></label>
+        <div class="section" style="margin:14px 0 6px">Réponses (LaTeX direct, sans $) · touche la lettre de la bonne réponse</div>
+        ${[0, 1, 2, 3].map(i => `<div class="choice ${q.correctIndex === i ? "right" : ""}"><button class="letter" data-right="${i}" title="Bonne réponse">${"ABCD"[i]}</button><input class="inp mono" data-choice="${i}" value="${esc(q.choices[i] ?? "")}" placeholder="ex. \\frac{1}{2}"></div>`).join("")}
+        <label class="f" style="margin-top:6px">Explication (affichée après la réponse)<textarea id="fExpl" rows="3">${esc(q.explanation)}</textarea></label>
+        <div class="issues" id="issues"></div>
+        <div class="row" style="margin-top:12px"><button class="btn small" id="prevQ">← Précédente</button><button class="btn small" id="nextQ">Suivante →</button><span class="spacer"></span><label class="row muted" style="font-size:13px"><input type="checkbox" id="reveal" ${S.revealed ? "checked" : ""}> Aperçu corrigé</label></div>
+      </div>
+    </div>
+    <div class="phone ${S.revealed ? "revealed" : ""}" id="phone">
+      <div class="top"><span class="x">✕</span><span class="prog">Question ${S.qIndex + 1}/${Math.min(20, S.files[entry.file].questions.length)}</span><span class="prog" style="color:var(--green)">✓ 0</span></div>
+      <div class="tag">${esc(SYMBOL_GLYPH[entry.symbol] || "•")} ${esc(lv?.name || "")} · ${esc(entry.title)}</div>
+      <div class="prompt" id="pvPrompt"></div>
+      <div class="answers" id="pvAnswers"></div>
+      <div class="expl" id="pvExpl"></div>
+    </div>
+  </div>`;
+  updatePreview(q);
+}
+function updatePreview(q) {
+  $("#pvPrompt").innerHTML = `<div>${mixed(q.prompt) || '<span class="muted">L\'énoncé apparaîtra ici</span>'}</div>`;
+  $("#pvAnswers").innerHTML = [0, 1, 2, 3].map(i => `<div class="ans ${q.correctIndex === i ? "right" : ""}"><span class="l">${"ABCD"[i]}</span><span class="m">${q.choices[i]?.trim() ? tex(q.choices[i]) : '<span class="muted">—</span>'}</span></div>`).join("");
+  $("#pvExpl").innerHTML = `<b>✓ Bonne réponse</b>${mixed(q.explanation)}`;
+  const { e, w } = questionIssues(q, allQuestionIds());
+  $("#issues").innerHTML = e.map(x => `<div class="e">✕ ${esc(x)}</div>`).join("") + w.map(x => `<div class="w">⚠︎ ${esc(x)}</div>`).join("") + (!e.length && !w.length ? `<div class="ok">✓ Question valide</div>` : "");
+}
+function refreshListRow() {
+  const entry = entryOf(S.chapterId), f = S.files[entry.file], q = f.questions[S.qIndex];
+  const row = document.querySelector(`.qlist .q[data-q="${S.qIndex}"]`);
+  if (row) { row.querySelector(".p").innerHTML = mixed(q.prompt) || '<span class="muted">Énoncé vide</span>'; row.classList.toggle("bad", questionIssues(q, allQuestionIds()).e.length > 0); }
+  renderTree(); $("#dirtyCount").textContent = changes().length;
+}
+
+// ───────────────────────── Interactions ─────────────────────────
+function newQuestionId(entry) { const ids = allQuestionIds(); let id; do { id = `${entry.id}-${Math.random().toString(36).slice(2, 8)}`; } while (ids.has(id)); return id; }
+function insertTool(i) {
+  const el = lastField && document.body.contains(lastField) ? lastField : $("#fPrompt"); if (!el) return;
+  let snippet = TOOLS[i][2];
+  const isChoice = el.hasAttribute("data-choice");
+  if (snippet.startsWith("$") && isChoice) { toast("Pas de $ dans les réponses : elles sont déjà en LaTeX"); return; }
+  const start = el.selectionStart ?? el.value.length, end = el.selectionEnd ?? el.value.length, sel = el.value.slice(start, end);
+  let text = snippet.replace("|", sel), caret = snippet.indexOf("|") + sel.length;
+  // Dans l'énoncé / l'explication, une commande hors $…$ est automatiquement entourée de $.
+  if (!isChoice && !snippet.startsWith("$")) { const before = el.value.slice(0, start); if (((before.match(/\$/g) || []).length % 2) === 0) { text = "$" + text + "$"; caret += 1; } }
+  el.setRangeText(text, start, end, "end"); el.focus(); el.setSelectionRange(start + caret, start + caret);
+  el.dispatchEvent(new Event("input", { bubbles: true }));
+}
+document.addEventListener("focusin", e => { if (e.target.matches("#fPrompt,#fExpl,[data-choice]")) lastField = e.target; });
+document.addEventListener("input", e => {
+  if (e.target.id === "search") { S.filter = e.target.value; renderTree(); return; }
+  const entry = entryOf(S.chapterId); if (!entry || S.qIndex == null) return;
+  const q = S.files[entry.file].questions[S.qIndex];
+  if (e.target.id === "fPrompt") q.prompt = e.target.value;
+  else if (e.target.id === "fExpl") q.explanation = e.target.value;
+  else if (e.target.dataset.choice != null) q.choices[+e.target.dataset.choice] = e.target.value;
+  else return;
+  updatePreview(q); refreshListRow();
+});
+document.addEventListener("click", async e => {
+  const t = e.target.closest("button,[data-chap],[data-q],.menu") || e.target;
+  // menus
+  const menu = e.target.closest(".menu");
+  document.querySelectorAll(".menu.open").forEach(m => { if (m !== menu) m.classList.remove("open"); });
+  if (e.target.closest("[data-menu]")) { menu.classList.toggle("open"); return; }
+  if (menu && e.target.closest(".menu>div button")) menu.classList.remove("open");
+  const d = t.dataset || {};
+  const entry = entryOf(S.chapterId); const f = entry && S.files[entry.file];
+  if (d.up || d.down) { e.stopPropagation(); moveChapter(d.up || d.down, d.up ? -1 : 1); return; }
+  if (d.chap) { S.chapterId = d.chap; S.qIndex = null; render(); window.scrollTo({ top: 0 }); return; }
+  if (d.qup || d.qdown) { const i = +(d.qup ?? d.qdown), j = i + (d.qup ? -1 : 1); if (j >= 0 && j < f.questions.length) { [f.questions[i], f.questions[j]] = [f.questions[j], f.questions[i]]; if (S.qIndex === i) S.qIndex = j; else if (S.qIndex === j) S.qIndex = i; render(); } return; }
+  if (d.qdup) { const i = +d.qdup; const c = structuredClone(f.questions[i]); c.id = newQuestionId(entry); f.questions.splice(i + 1, 0, c); S.qIndex = i + 1; render(); scrollToEditor(); return; }
+  if (d.qdel) { const i = +d.qdel; if (confirm("Supprimer cette question ?")) { f.questions.splice(i, 1); S.qIndex = null; render(); } return; }
+  if (d.q != null && !e.target.closest(".acts")) { S.qIndex = +d.q; render(); scrollToEditor(); return; }
+  if (d.tool != null) { insertTool(+d.tool); return; }
+  if (d.right != null) { f.questions[S.qIndex].correctIndex = +d.right; document.querySelectorAll(".choice").forEach((c, i) => c.classList.toggle("right", i === +d.right)); updatePreview(f.questions[S.qIndex]); refreshListRow(); return; }
+  switch (t.id) {
+    case "addQ": f.questions.push({ id: newQuestionId(entry), prompt: "", choices: ["", "", "", ""], correctIndex: 0, explanation: "" }); S.qIndex = f.questions.length - 1; render(); scrollToEditor(); setTimeout(() => $("#fPrompt")?.focus(), 50); break;
+    case "prevQ": if (S.qIndex > 0) { S.qIndex--; render(); scrollToEditor(); } break;
+    case "nextQ": if (S.qIndex < f.questions.length - 1) { S.qIndex++; render(); scrollToEditor(); } break;
+    case "editChapter": openChapterDialog(entry); break;
+    case "deleteChapter": if (confirm(`Supprimer le chapitre « ${entry.title} » et ses ${f.questions.length} questions ? (effectif à la publication)`)) { S.manifest.chapters = S.manifest.chapters.filter(c => c !== entry); delete S.files[entry.file]; S.chapterId = S.manifest.chapters[0]?.id; S.qIndex = null; render(); } break;
+    case "newChapterBtn": openChapterDialog(null); break;
+    case "levelsBtn": renderLevels(); $("#levelsDlg").showModal(); break;
+    case "settingsBtn": openSettings(); break;
+    case "reloadGitHub": if (!changes().length || confirm("Abandonner les modifications non publiées ?")) loadFromGitHub(); break;
+    case "importFiles": $("#fileInput").click(); break;
+    case "importFolder": $("#folderInput").click(); break;
+    case "dlChanged": downloadCurrent(); break;
+    case "dlAll": downloadAllChanged(); break;
+    case "copyChapter": if (entry) copy(serialize(canonChapter(entry.id, f.questions)), `${entry.file} copié`); break;
+    case "copyManifest": copy(serialize(canonManifest(S.manifest)), "manifest.json copié"); break;
+    case "publishBtn": publish(); break;
+  }
+});
+document.addEventListener("change", e => { if (e.target.id === "reveal") { S.revealed = e.target.checked; $("#phone").classList.toggle("revealed", S.revealed); } });
+$("#fileInput").addEventListener("change", e => { importFileList([...e.target.files]); e.target.value = ""; });
+$("#folderInput").addEventListener("change", e => { importFileList([...e.target.files].filter(f => f.name.endsWith(".json"))); e.target.value = ""; });
+function scrollToEditor() { setTimeout(() => $("#editorHost")?.scrollIntoView({ behavior: "smooth", block: "start" }), 30); }
+function moveChapter(id, dir) {
+  const list = S.manifest.chapters, i = list.findIndex(c => c.id === id), lvl = list[i].level;
+  let j = i + dir; while (j >= 0 && j < list.length && list[j].level !== lvl) j += dir;
+  if (j < 0 || j >= list.length) return;
+  [list[i], list[j]] = [list[j], list[i]]; render();
+}
+async function copy(text, msg) { try { await navigator.clipboard.writeText(text); toast(msg); } catch { prompt("Copie ce JSON :", text); } }
+function download(name, text) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type: "application/json" })); a.download = name.split("/").pop(); document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); }
+function downloadCurrent() { download("manifest.json", serialize(canonManifest(S.manifest))); const e = entryOf(S.chapterId); if (e) setTimeout(() => download(e.file, serialize(canonChapter(e.id, S.files[e.file].questions))), 300); toast("Place manifest.json à la racine et le chapitre dans chapters/"); }
+function downloadAllChanged() { const ch = changes().filter(c => c.content != null); if (!ch.length) { toast("Aucune modification"); return; } ch.forEach((c, i) => setTimeout(() => download(c.path, c.content), i * 300)); const del = changes().filter(c => c.content == null); toast(`${ch.length} fichier(s) téléchargé(s)` + (del.length ? ` · à supprimer : ${del.map(d => d.path).join(", ")}` : ""), 5000); }
+
+// Chapitre : création / modification
+let editingEntry = null;
+function openChapterDialog(entry) {
+  editingEntry = entry;
+  $("#chapterDlgTitle").textContent = entry ? "Modifier le chapitre" : "Nouveau chapitre";
+  $("#cSave").textContent = entry ? "Enregistrer" : "Créer";
+  $("#cLevel").innerHTML = S.manifest.levels.map(l => `<option value="${esc(l.id)}">${esc(l.name)}</option>`).join("");
+  $("#cLevel").value = entry?.level || entryOf(S.chapterId)?.level || S.manifest.levels[0]?.id;
+  $("#cId").value = entry?.id || ""; $("#cId").disabled = !!entry;
+  $("#cTitle").value = entry?.title || ""; $("#cSubtitle").value = entry?.subtitle || ""; $("#cSymbol").value = entry?.symbol || "function";
+  $("#cErr").textContent = ""; renderSymbols(); $("#chapterDlg").showModal();
+}
+function renderSymbols() { const cur = $("#cSymbol").value; $("#cSymbols").innerHTML = SYMBOLS.map(([n, g]) => `<button type="button" class="${n === cur ? "sel" : ""}" data-sym="${esc(n)}">${esc(g)}<small>${esc(n)}</small></button>`).join(""); }
+$("#cSymbols").addEventListener("click", e => { const b = e.target.closest("[data-sym]"); if (b) { $("#cSymbol").value = b.dataset.sym; renderSymbols(); } });
+$("#cSymbol").addEventListener("input", renderSymbols);
+const slug = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 32);
+$("#cTitle").addEventListener("input", () => { if (!editingEntry && !$("#cId").dataset.touched) $("#cId").value = `${$("#cLevel").value}-${slug($("#cTitle").value)}`; });
+$("#cLevel").addEventListener("change", () => { if (!editingEntry && !$("#cId").dataset.touched && $("#cTitle").value) $("#cId").value = `${$("#cLevel").value}-${slug($("#cTitle").value)}`; });
+$("#cId").addEventListener("input", e => e.target.dataset.touched = "1");
+$("#cSave").addEventListener("click", () => {
+  const id = $("#cId").value.trim(), title = $("#cTitle").value.trim();
+  if (!title) { $("#cErr").textContent = "Le titre est obligatoire."; return; }
+  if (!editingEntry) {
+    if (!SAFE_ID.test(id)) { $("#cErr").textContent = "Identifiant : lettres, chiffres, - et _ uniquement."; return; }
+    if (entryOf(id)) { $("#cErr").textContent = "Cet identifiant existe déjà."; return; }
+    const e = { id, level: $("#cLevel").value, title, subtitle: $("#cSubtitle").value.trim(), symbol: $("#cSymbol").value.trim() || "function", file: `chapters/${id}.json` };
+    const last = S.manifest.chapters.map(c => c.level).lastIndexOf(e.level);
+    S.manifest.chapters.splice(last < 0 ? S.manifest.chapters.length : last + 1, 0, e);
+    S.files[e.file] = { chapterId: id, questions: [] };
+    S.chapterId = id; S.qIndex = null;
+  } else Object.assign(editingEntry, { level: $("#cLevel").value, title, subtitle: $("#cSubtitle").value.trim(), symbol: $("#cSymbol").value.trim() || "function" });
+  $("#chapterDlg").close(); delete $("#cId").dataset.touched; render();
+});
+
+// Niveaux
+function renderLevels() {
+  const used = id => S.manifest.chapters.filter(c => c.level === id).length;
+  $("#levelRows").innerHTML = S.manifest.levels.map((l, i) => `<div class="lvrow" data-li="${i}">
+    <input class="inp mono" data-lf="id" value="${esc(l.id)}" ${used(l.id) ? "disabled title='Utilisé par des chapitres'" : ""}>
+    <input class="inp" data-lf="name" value="${esc(l.name)}"><input class="inp" data-lf="shortName" value="${esc(l.shortName || "")}">
+    <input class="inp" data-lf="cycle" value="${esc(l.cycle || "")}">
+    <select class="inp" data-lf="color" style="border-left:6px solid ${levelColor(l)}">${Object.keys(COLORS).map(c => `<option ${c === l.color ? "selected" : ""}>${c}</option>`).join("")}${COLORS[l.color] ? "" : `<option selected>${esc(l.color || "")}</option>`}</select>
+    <span class="row" style="gap:3px"><button class="btn small icon" data-lup="${i}">▲</button><button class="btn small icon" data-ldown="${i}">▼</button><button class="btn small icon danger" data-ldel="${i}" ${used(l.id) ? "disabled" : ""}>✕</button></span></div>`).join("");
+}
+$("#levelRows").addEventListener("input", e => { const row = e.target.closest("[data-li]"); const l = S.manifest.levels[+row.dataset.li]; l[e.target.dataset.lf] = e.target.value; if (e.target.dataset.lf === "color") e.target.style.borderLeftColor = levelColor(l); render(); });
+$("#levelRows").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; const L = S.manifest.levels;
+  if (b.dataset.lup) { const i = +b.dataset.lup; if (i > 0) [L[i - 1], L[i]] = [L[i], L[i - 1]]; }
+  if (b.dataset.ldown) { const i = +b.dataset.ldown; if (i < L.length - 1) [L[i + 1], L[i]] = [L[i], L[i + 1]]; }
+  if (b.dataset.ldel) L.splice(+b.dataset.ldel, 1);
+  renderLevels(); render(); });
+$("#addLevel").addEventListener("click", () => { let n = 1; while (levelOf("niveau-" + n)) n++; S.manifest.levels.push({ id: "niveau-" + n, name: "Nouveau niveau", shortName: "N" + n, cycle: "", color: "gray" }); renderLevels(); render(); });
+
+// ───────────────────────── Publication (API GitHub, un seul commit) ─────────────────────────
+function openSettings() { const s = settings(); $("#tokenInput").value = s.token; $("#repoInput").value = s.repo; $("#branchInput").value = s.branch; $("#tokenStatus").textContent = s.token ? "Jeton enregistré dans ce navigateur." : "Aucun jeton : utilise Exporter ▾ pour publier à la main."; $("#settingsDlg").showModal(); }
+$("#saveToken").addEventListener("click", () => { localStorage.setItem("fm.token", $("#tokenInput").value.trim()); localStorage.setItem("fm.repo", $("#repoInput").value.trim() || DEFAULT_REPO); localStorage.setItem("fm.branch", $("#branchInput").value.trim() || DEFAULT_BRANCH); $("#settingsDlg").close(); toast("Réglages enregistrés dans ce navigateur"); });
+$("#forgetToken").addEventListener("click", () => { localStorage.removeItem("fm.token"); $("#tokenInput").value = ""; $("#tokenStatus").textContent = "Jeton supprimé de ce navigateur."; });
+$("#testToken").addEventListener("click", async () => {
+  const token = $("#tokenInput").value.trim(), repo = $("#repoInput").value.trim() || DEFAULT_REPO;
+  try { const r = await gh(`/repos/${repo}`, {}, token); $("#tokenStatus").textContent = r.permissions?.push ? `✓ Accès en écriture à ${r.full_name}` : `⚠︎ Lecture seule sur ${r.full_name} : active « Contents : Read and write ».`; }
+  catch (e) { $("#tokenStatus").textContent = "✕ " + e.message; }
+});
+async function gh(path, opts = {}, token = settings().token) {
+  const r = await fetch("https://api.github.com" + path, { ...opts, headers: { Accept: "application/vnd.github+json", Authorization: `Bearer ${token}`, "X-GitHub-Api-Version": "2022-11-28", ...(opts.body ? { "Content-Type": "application/json" } : {}) }, cache: "no-store" });
+  const data = r.status === 204 ? null : await r.json().catch(() => null);
+  if (!r.ok) throw new Error(`${r.status} ${data?.message || r.statusText}`);
+  return data;
+}
+async function publish() {
+  const issues = globalIssues();
+  if (issues.length) { alert("Corrige d'abord :\n\n• " + issues.slice(0, 15).join("\n• ") + (issues.length > 15 ? `\n… (+${issues.length - 15})` : "")); return; }
+  if (!changes().length) { toast("Rien à publier : tout est à jour"); return; }
+  const { token, repo, branch } = settings();
+  if (!token) { openSettings(); toast("Ajoute un jeton GitHub, ou utilise Exporter ▾", 3500); return; }
+  const today = new Intl.DateTimeFormat("fr-CA", { timeZone: "Europe/Paris" }).format(new Date());
+  S.manifest.contentVersion = (S.manifest.contentVersion || 0) + 1; S.manifest.updatedAt = today;
+  const list = changes();
+  const summary = list.map(c => (c.content == null ? "− " : "± ") + c.path).join("\n");
+  if (!confirm(`Publier sur ${repo} (${branch}) ?\n\n${summary}\n\nVersion du contenu : ${S.manifest.contentVersion}`)) { S.manifest.contentVersion--; return; }
+  const btn = $("#publishBtn"); btn.disabled = true; btn.firstChild.textContent = "Publication… ";
+  try {
+    const ref = await gh(`/repos/${repo}/git/ref/heads/${branch}`);
+    const head = await gh(`/repos/${repo}/git/commits/${ref.object.sha}`);
+    const tree = await gh(`/repos/${repo}/git/trees`, { method: "POST", body: JSON.stringify({ base_tree: head.tree.sha, tree: list.map(c => c.content == null ? { path: c.path, mode: "100644", type: "blob", sha: null } : { path: c.path, mode: "100644", type: "blob", content: c.content }) }) });
+    const message = `Contenu v${S.manifest.contentVersion} : ${list.length} fichier(s) via l'éditeur web`;
+    const commit = await gh(`/repos/${repo}/git/commits`, { method: "POST", body: JSON.stringify({ message, tree: tree.sha, parents: [ref.object.sha] }) });
+    await gh(`/repos/${repo}/git/refs/heads/${branch}`, { method: "PATCH", body: JSON.stringify({ sha: commit.sha }) });
+    for (const c of list) { if (c.content == null) delete S.original[c.path]; else S.original[c.path] = c.content; }
+    render(); toast(`✓ Publié (${commit.sha.slice(0, 7)}) : l'app se met à jour au prochain lancement`, 5000);
+    $("#source").className = "pill ok"; $("#source").textContent = `${repo} · publié ${commit.sha.slice(0, 7)}`;
+  } catch (e) { S.manifest.contentVersion--; alert("Échec de la publication : " + e.message + "\n\nVérifie le jeton (Contents : Read and write) ou utilise Exporter ▾."); }
+  finally { btn.disabled = false; btn.firstChild.textContent = "Publier sur GitHub "; $("#dirtyCount").textContent = changes().length; }
+}
+
+// ───────────────────────── Démarrage ─────────────────────────
+document.addEventListener("keydown", e => { if ((e.metaKey || e.ctrlKey) && e.key === "s") { e.preventDefault(); publish(); } });
+window.addEventListener("load", () => { if (!window.katex) toast("KaTeX indisponible : formules affichées en texte brut", 4000); loadFromGitHub(); });
+</script>
+</body>
+</html>

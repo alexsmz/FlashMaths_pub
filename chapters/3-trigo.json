@@ -1,0 +1,305 @@
+{
+  "chapterId": "3-trigo",
+  "questions": [
+    {
+      "id": "3-trigo-26ojrk7bb50ot",
+      "prompt": "$ABC$ est rectangle en $A$. Que vaut $\\cos \\widehat{ABC}$ ?",
+      "choices": [
+        "\\frac{AC}{AB}",
+        "\\frac{AB}{BC}",
+        "\\frac{AC}{BC}",
+        "\\frac{BC}{AB}"
+      ],
+      "correctIndex": 1,
+      "explanation": "« CAH » : cosinus $=$ côté adjacent ($AB$) sur hypoténuse ($BC$)."
+    },
+    {
+      "id": "3-trigo-tm8zigmfitkm",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 16$, $AC = 30$ et $BC = 34$. Que vaut $\\sin \\widehat{ACB}$ ?",
+      "choices": [
+        "\\frac{15}{8}",
+        "\\frac{8}{17}",
+        "\\frac{8}{15}",
+        "\\frac{15}{17}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour l'angle $\\widehat{ACB}$ : côté adjacent $30$, côté opposé $16$, hypoténuse $34$. On obtient $\\frac{8}{17}$."
+    },
+    {
+      "id": "3-trigo-2yxd4sivrlf5e",
+      "prompt": "Que vaut $\\tan(45^{\\circ})$ ?",
+      "choices": [
+        "\\sqrt{3}",
+        "\\frac{1}{2}",
+        "1",
+        "\\frac{\\sqrt{3}}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Valeur remarquable à connaître : $\\tan(45^{\\circ}) = 1$."
+    },
+    {
+      "id": "3-trigo-3rpga0c3k05cn",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 15$, $AC = 36$ et $BC = 39$. Que vaut $\\tan \\widehat{ACB}$ ?",
+      "choices": [
+        "\\frac{12}{5}",
+        "\\frac{5}{13}",
+        "\\frac{12}{13}",
+        "\\frac{5}{12}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pour l'angle $\\widehat{ACB}$ : côté adjacent $36$, côté opposé $15$, hypoténuse $39$. On obtient $\\frac{5}{12}$."
+    },
+    {
+      "id": "3-trigo-1820ovxwaomtk",
+      "prompt": "Que vaut $\\cos(30^{\\circ})$ ?",
+      "choices": [
+        "\\frac{\\sqrt{3}}{2}",
+        "\\frac{\\sqrt{2}}{2}",
+        "\\sqrt{3}",
+        "\\frac{1}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Valeur remarquable à connaître : $\\cos(30^{\\circ}) = \\frac{\\sqrt{3}}{2}$."
+    },
+    {
+      "id": "3-trigo-9cxmdpwf74l6",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 8$, $AC = 15$ et $BC = 17$. Que vaut $\\cos \\widehat{ABC}$ ?",
+      "choices": [
+        "\\frac{8}{15}",
+        "\\frac{15}{17}",
+        "\\frac{15}{8}",
+        "\\frac{8}{17}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pour l'angle $\\widehat{ABC}$ : côté adjacent $8$, côté opposé $15$, hypoténuse $17$. On obtient $\\frac{8}{17}$."
+    },
+    {
+      "id": "3-trigo-2pbha0m65edm6",
+      "prompt": "Que vaut $\\sin(60^{\\circ})$ ?",
+      "choices": [
+        "\\sqrt{3}",
+        "\\frac{\\sqrt{3}}{2}",
+        "1",
+        "\\frac{\\sqrt{2}}{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Valeur remarquable à connaître : $\\sin(60^{\\circ}) = \\frac{\\sqrt{3}}{2}$."
+    },
+    {
+      "id": "3-trigo-2mgddhc6zoij1",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 3$, $AC = 4$ et $BC = 5$. Que vaut $\\tan \\widehat{ABC}$ ?",
+      "choices": [
+        "\\frac{3}{5}",
+        "\\frac{4}{3}",
+        "\\frac{4}{5}",
+        "\\frac{3}{4}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour l'angle $\\widehat{ABC}$ : côté adjacent $3$, côté opposé $4$, hypoténuse $5$. On obtient $\\frac{4}{3}$."
+    },
+    {
+      "id": "3-trigo-3jl5a0ayvmewj",
+      "prompt": "Que vaut $\\sin(30^{\\circ})$ ?",
+      "choices": [
+        "1",
+        "\\frac{\\sqrt{3}}{2}",
+        "\\frac{1}{2}",
+        "\\frac{\\sqrt{3}}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Valeur remarquable à connaître : $\\sin(30^{\\circ}) = \\frac{1}{2}$."
+    },
+    {
+      "id": "3-trigo-1kiih7ysz6zwv",
+      "prompt": "Que vaut $\\tan(60^{\\circ})$ ?",
+      "choices": [
+        "\\frac{1}{2}",
+        "\\sqrt{3}",
+        "1",
+        "\\frac{\\sqrt{2}}{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Valeur remarquable à connaître : $\\tan(60^{\\circ}) = \\sqrt{3}$."
+    },
+    {
+      "id": "3-trigo-3tf0yma24zu3j",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 12$, $AC = 16$ et $BC = 20$. Que vaut $\\tan \\widehat{ABC}$ ?",
+      "choices": [
+        "\\frac{3}{4}",
+        "\\frac{4}{5}",
+        "\\frac{4}{3}",
+        "\\frac{3}{5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pour l'angle $\\widehat{ABC}$ : côté adjacent $12$, côté opposé $16$, hypoténuse $20$. On obtient $\\frac{4}{3}$."
+    },
+    {
+      "id": "3-trigo-gdxd22ul6ur9",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 21$, $AC = 72$ et $BC = 75$. Que vaut $\\cos \\widehat{ACB}$ ?",
+      "choices": [
+        "\\frac{24}{7}",
+        "\\frac{24}{25}",
+        "\\frac{7}{24}",
+        "\\frac{7}{25}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour l'angle $\\widehat{ACB}$ : côté adjacent $72$, côté opposé $21$, hypoténuse $75$. On obtient $\\frac{24}{25}$."
+    },
+    {
+      "id": "3-trigo-2cd7ahx3gkuq7",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 15$, $AC = 36$ et $BC = 39$. Que vaut $\\sin \\widehat{ABC}$ ?",
+      "choices": [
+        "\\frac{12}{5}",
+        "\\frac{5}{12}",
+        "\\frac{5}{13}",
+        "\\frac{12}{13}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pour l'angle $\\widehat{ABC}$ : côté adjacent $15$, côté opposé $36$, hypoténuse $39$. On obtient $\\frac{12}{13}$."
+    },
+    {
+      "id": "3-trigo-yavm0g0esv8x",
+      "prompt": "Que vaut $\\cos(45^{\\circ})$ ?",
+      "choices": [
+        "\\sqrt{3}",
+        "\\frac{\\sqrt{2}}{2}",
+        "\\frac{\\sqrt{3}}{2}",
+        "\\frac{\\sqrt{3}}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Valeur remarquable à connaître : $\\cos(45^{\\circ}) = \\frac{\\sqrt{2}}{2}$."
+    },
+    {
+      "id": "3-trigo-3vjlajk57cl2t",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 6$, $AC = 8$ et $BC = 10$. Que vaut $\\cos \\widehat{ABC}$ ?",
+      "choices": [
+        "\\frac{3}{4}",
+        "\\frac{4}{5}",
+        "\\frac{3}{5}",
+        "\\frac{4}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pour l'angle $\\widehat{ABC}$ : côté adjacent $6$, côté opposé $8$, hypoténuse $10$. On obtient $\\frac{3}{5}$."
+    },
+    {
+      "id": "3-trigo-rqchemfhflqa",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 6$, $AC = 8$ et $BC = 10$. Que vaut $\\cos \\widehat{ACB}$ ?",
+      "choices": [
+        "\\frac{3}{4}",
+        "\\frac{4}{5}",
+        "\\frac{4}{3}",
+        "\\frac{3}{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour l'angle $\\widehat{ACB}$ : côté adjacent $8$, côté opposé $6$, hypoténuse $10$. On obtient $\\frac{4}{5}$."
+    },
+    {
+      "id": "3-trigo-sf3xk3cvltio",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 40$, $AC = 42$ et $BC = 58$. Que vaut $\\tan \\widehat{ACB}$ ?",
+      "choices": [
+        "\\frac{21}{29}",
+        "\\frac{20}{21}",
+        "\\frac{20}{29}",
+        "\\frac{21}{20}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour l'angle $\\widehat{ACB}$ : côté adjacent $42$, côté opposé $40$, hypoténuse $58$. On obtient $\\frac{20}{21}$."
+    },
+    {
+      "id": "3-trigo-3m7noidsbk1lh",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 16$, $AC = 30$ et $BC = 34$. Que vaut $\\tan \\widehat{ACB}$ ?",
+      "choices": [
+        "\\frac{8}{17}",
+        "\\frac{15}{8}",
+        "\\frac{8}{15}",
+        "\\frac{15}{17}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pour l'angle $\\widehat{ACB}$ : côté adjacent $30$, côté opposé $16$, hypoténuse $34$. On obtient $\\frac{8}{15}$."
+    },
+    {
+      "id": "3-trigo-39iki4bya79j2",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 3$, $AC = 4$ et $BC = 5$. Que vaut $\\cos \\widehat{ABC}$ ?",
+      "choices": [
+        "\\frac{3}{4}",
+        "\\frac{3}{5}",
+        "\\frac{4}{3}",
+        "\\frac{4}{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour l'angle $\\widehat{ABC}$ : côté adjacent $3$, côté opposé $4$, hypoténuse $5$. On obtient $\\frac{3}{5}$."
+    },
+    {
+      "id": "3-trigo-2t10v4ibz34kl",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 8$, $AC = 15$ et $BC = 17$. Que vaut $\\sin \\widehat{ABC}$ ?",
+      "choices": [
+        "\\frac{15}{8}",
+        "\\frac{15}{17}",
+        "\\frac{8}{17}",
+        "\\frac{8}{15}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour l'angle $\\widehat{ABC}$ : côté adjacent $8$, côté opposé $15$, hypoténuse $17$. On obtient $\\frac{15}{17}$."
+    },
+    {
+      "id": "3-trigo-1kagzub2fca93",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 18$, $AC = 24$ et $BC = 30$. Que vaut $\\tan \\widehat{ACB}$ ?",
+      "choices": [
+        "\\frac{4}{5}",
+        "\\frac{3}{4}",
+        "\\frac{3}{5}",
+        "\\frac{4}{3}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour l'angle $\\widehat{ACB}$ : côté adjacent $24$, côté opposé $18$, hypoténuse $30$. On obtient $\\frac{3}{4}$."
+    },
+    {
+      "id": "3-trigo-o2x31zanygug",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 8$, $AC = 15$ et $BC = 17$. Que vaut $\\tan \\widehat{ABC}$ ?",
+      "choices": [
+        "\\frac{8}{15}",
+        "\\frac{8}{17}",
+        "\\frac{15}{17}",
+        "\\frac{15}{8}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pour l'angle $\\widehat{ABC}$ : côté adjacent $8$, côté opposé $15$, hypoténuse $17$. On obtient $\\frac{15}{8}$."
+    },
+    {
+      "id": "3-trigo-yp4st1b90d1",
+      "prompt": "Que vaut $\\tan(30^{\\circ})$ ?",
+      "choices": [
+        "\\frac{1}{2}",
+        "1",
+        "\\frac{\\sqrt{3}}{2}",
+        "\\frac{\\sqrt{3}}{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Valeur remarquable à connaître : $\\tan(30^{\\circ}) = \\frac{\\sqrt{3}}{3}$."
+    },
+    {
+      "id": "3-trigo-2ygutf8qayieh",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 21$, $AC = 72$ et $BC = 75$. Que vaut $\\tan \\widehat{ABC}$ ?",
+      "choices": [
+        "\\frac{24}{7}",
+        "\\frac{7}{24}",
+        "\\frac{24}{25}",
+        "\\frac{7}{25}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour l'angle $\\widehat{ABC}$ : côté adjacent $21$, côté opposé $72$, hypoténuse $75$. On obtient $\\frac{24}{7}$."
+    },
+    {
+      "id": "3-trigo-2ljx771y4xeg6",
+      "prompt": "$ABC$ est rectangle en $A$ avec $AB = 10$, $AC = 24$ et $BC = 26$. Que vaut $\\cos \\widehat{ABC}$ ?",
+      "choices": [
+        "\\frac{12}{5}",
+        "\\frac{5}{12}",
+        "\\frac{5}{13}",
+        "\\frac{12}{13}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pour l'angle $\\widehat{ABC}$ : côté adjacent $10$, côté opposé $24$, hypoténuse $26$. On obtient $\\frac{5}{13}$."
+    }
+  ]
+}

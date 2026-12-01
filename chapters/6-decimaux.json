@@ -1,0 +1,305 @@
+{
+  "chapterId": "6-decimaux",
+  "questions": [
+    {
+      "id": "6-decimaux-irkj9bjy52yr",
+      "prompt": "Quelle est l'écriture décimale de $\\frac{7}{10}$ ?",
+      "choices": [
+        "0,\\!7",
+        "7,\\!10",
+        "0,\\!07",
+        "7,\\!1"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\frac{7}{10}$ se lit « sept dixièmes », donc $\\frac{7}{10} = 0,\\!7$."
+    },
+    {
+      "id": "6-decimaux-on3p1k9dmq9b",
+      "prompt": "Combien y a-t-il de centièmes dans une unité ?",
+      "choices": [
+        "1\\,000",
+        "10",
+        "0,\\!01",
+        "100"
+      ],
+      "correctIndex": 3,
+      "explanation": "Une unité vaut $100$ centièmes : $100 \\times 0,\\!01 = 1$."
+    },
+    {
+      "id": "6-decimaux-2ol3tjwimdgnb",
+      "prompt": "Quelle est l'écriture décimale de $\\frac{35}{100}$ ?",
+      "choices": [
+        "0,\\!035",
+        "3,\\!5",
+        "0,\\!35",
+        "35,\\!100"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\frac{35}{100}$ = « trente-cinq centièmes » $= 0,\\!35$."
+    },
+    {
+      "id": "6-decimaux-2uw02boqj2qsc",
+      "prompt": "Calcule $45,\\!2 + 32,\\!8$.",
+      "choices": [
+        "88",
+        "79",
+        "78",
+        "77,\\!9"
+      ],
+      "correctIndex": 2,
+      "explanation": "On aligne les virgules : $45,\\!2 + 32,\\!8 = 78$."
+    },
+    {
+      "id": "6-decimaux-386nwawxxgd4i",
+      "prompt": "Calcule $7,\\!06 - 2,\\!88$.",
+      "choices": [
+        "4,\\!18",
+        "4,\\!19",
+        "3,\\!18",
+        "4,\\!28"
+      ],
+      "correctIndex": 0,
+      "explanation": "On pose la soustraction en alignant les virgules : le résultat est $4,\\!18$."
+    },
+    {
+      "id": "6-decimaux-2fg5qye05qlj0",
+      "prompt": "Calcule $32,\\!38 \\times 1000$.",
+      "choices": [
+        "3\\,238\\,000",
+        "3238",
+        "32\\,380",
+        "323\\,800"
+      ],
+      "correctIndex": 2,
+      "explanation": "Multiplier par $1000$ décale la virgule de $3$ rangs vers la droite : $32\\,380$."
+    },
+    {
+      "id": "6-decimaux-17r2lfe4bp5re",
+      "prompt": "Quel est le chiffre des dixièmes dans $782,\\!649$ ?",
+      "choices": [
+        "4",
+        "2",
+        "9",
+        "6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le premier chiffre après la virgule est celui des dixièmes, le deuxième celui des centièmes : c'est $6$."
+    },
+    {
+      "id": "6-decimaux-1tkxzgzy7beyr",
+      "prompt": "Quel est le plus petit de ces nombres ?",
+      "choices": [
+        "17,\\!341",
+        "17,\\!903",
+        "17,\\!921",
+        "17,\\!973"
+      ],
+      "correctIndex": 0,
+      "explanation": "Même partie entière : on compare les dixièmes, puis les centièmes, puis les millièmes. Réponse : $17,\\!341$."
+    },
+    {
+      "id": "6-decimaux-12qrbmke1bkkg",
+      "prompt": "Calcule $2,\\!8 + 1,\\!2$.",
+      "choices": [
+        "4",
+        "3,\\!9",
+        "5",
+        "14"
+      ],
+      "correctIndex": 0,
+      "explanation": "On aligne les virgules : $2,\\!8 + 1,\\!2 = 4$."
+    },
+    {
+      "id": "6-decimaux-7qyed30k8v3s",
+      "prompt": "Calcule $4,\\!95 - 2,\\!82$.",
+      "choices": [
+        "2,\\!23",
+        "2,\\!14",
+        "1,\\!13",
+        "2,\\!13"
+      ],
+      "correctIndex": 3,
+      "explanation": "On pose la soustraction en alignant les virgules : le résultat est $2,\\!13$."
+    },
+    {
+      "id": "6-decimaux-3cf5ytyjrd9rg",
+      "prompt": "Calcule $67,\\!88 \\times 100$.",
+      "choices": [
+        "6788",
+        "678\\,800",
+        "678,\\!8",
+        "67\\,880"
+      ],
+      "correctIndex": 0,
+      "explanation": "Multiplier par $100$ décale la virgule de $2$ rangs vers la droite : $6788$."
+    },
+    {
+      "id": "6-decimaux-34110ftsajksp",
+      "prompt": "Quel est le chiffre des centièmes dans $516,\\!943$ ?",
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "4"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le premier chiffre après la virgule est celui des dixièmes, le deuxième celui des centièmes : c'est $4$."
+    },
+    {
+      "id": "6-decimaux-1ee2e1vi6rjo2",
+      "prompt": "Calcule $40,\\!1 + 2,\\!8$.",
+      "choices": [
+        "42,\\!8",
+        "43,\\!9",
+        "42,\\!9",
+        "52,\\!9"
+      ],
+      "correctIndex": 2,
+      "explanation": "On aligne les virgules : $40,\\!1 + 2,\\!8 = 42,\\!9$."
+    },
+    {
+      "id": "6-decimaux-219pui8dr81tz",
+      "prompt": "Calcule $9,\\!71 - 0,\\!62$.",
+      "choices": [
+        "9,\\!1",
+        "8,\\!09",
+        "9,\\!19",
+        "9,\\!09"
+      ],
+      "correctIndex": 3,
+      "explanation": "On pose la soustraction en alignant les virgules : le résultat est $9,\\!09$."
+    },
+    {
+      "id": "6-decimaux-1z2vt3twpn3do",
+      "prompt": "Calcule $5,\\!6 \\times 10$.",
+      "choices": [
+        "5600",
+        "560",
+        "5,\\!6",
+        "56"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplier par $10$ décale la virgule de $1$ rang vers la droite : $56$."
+    },
+    {
+      "id": "6-decimaux-3rlk2pvoff7md",
+      "prompt": "Quel est le chiffre des dixièmes dans $349,\\!765$ ?",
+      "choices": [
+        "7",
+        "9",
+        "5",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le premier chiffre après la virgule est celui des dixièmes, le deuxième celui des centièmes : c'est $7$."
+    },
+    {
+      "id": "6-decimaux-1throvv8w9agh",
+      "prompt": "Calcule $25,\\!4 + 29,\\!1$.",
+      "choices": [
+        "55,\\!5",
+        "54,\\!5",
+        "54,\\!4",
+        "64,\\!5"
+      ],
+      "correctIndex": 1,
+      "explanation": "On aligne les virgules : $25,\\!4 + 29,\\!1 = 54,\\!5$."
+    },
+    {
+      "id": "6-decimaux-2u5r8kf488lzw",
+      "prompt": "Calcule $7,\\!9 - 2,\\!8$.",
+      "choices": [
+        "5,\\!11",
+        "5,\\!1",
+        "4,\\!1",
+        "5,\\!2"
+      ],
+      "correctIndex": 1,
+      "explanation": "On pose la soustraction en alignant les virgules : le résultat est $5,\\!1$."
+    },
+    {
+      "id": "6-decimaux-2gug11p8yn17q",
+      "prompt": "Calcule $28,\\!51 \\times 1000$.",
+      "choices": [
+        "285\\,100",
+        "28\\,510",
+        "2\\,851\\,000",
+        "2851"
+      ],
+      "correctIndex": 1,
+      "explanation": "Multiplier par $1000$ décale la virgule de $3$ rangs vers la droite : $28\\,510$."
+    },
+    {
+      "id": "6-decimaux-eafdq0d34wpq",
+      "prompt": "Quel est le chiffre des centièmes dans $568,\\!197$ ?",
+      "choices": [
+        "8",
+        "7",
+        "9",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le premier chiffre après la virgule est celui des dixièmes, le deuxième celui des centièmes : c'est $9$."
+    },
+    {
+      "id": "6-decimaux-28x4qmwfu63b5",
+      "prompt": "Calcule $37,\\!7 + 29,\\!2$.",
+      "choices": [
+        "66,\\!9",
+        "67,\\!9",
+        "76,\\!9",
+        "66,\\!8"
+      ],
+      "correctIndex": 0,
+      "explanation": "On aligne les virgules : $37,\\!7 + 29,\\!2 = 66,\\!9$."
+    },
+    {
+      "id": "6-decimaux-3shhm72x74mh8",
+      "prompt": "Calcule $6,\\!76 - 1,\\!02$.",
+      "choices": [
+        "5,\\!84",
+        "5,\\!75",
+        "4,\\!74",
+        "5,\\!74"
+      ],
+      "correctIndex": 3,
+      "explanation": "On pose la soustraction en alignant les virgules : le résultat est $5,\\!74$."
+    },
+    {
+      "id": "6-decimaux-3m7wb7jogactv",
+      "prompt": "Calcule $94,\\!46 \\times 10$.",
+      "choices": [
+        "9446",
+        "94\\,460",
+        "94,\\!46",
+        "944,\\!6"
+      ],
+      "correctIndex": 3,
+      "explanation": "Multiplier par $10$ décale la virgule de $1$ rang vers la droite : $944,\\!6$."
+    },
+    {
+      "id": "6-decimaux-34hwfcifbu1il",
+      "prompt": "Quel est le chiffre des dixièmes dans $916,\\!458$ ?",
+      "choices": [
+        "4",
+        "5",
+        "8",
+        "6"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le premier chiffre après la virgule est celui des dixièmes, le deuxième celui des centièmes : c'est $4$."
+    },
+    {
+      "id": "6-decimaux-vvfx4o6a2ksf",
+      "prompt": "Calcule $3,\\!5 + 33,\\!7$.",
+      "choices": [
+        "47,\\!2",
+        "37,\\!2",
+        "38,\\!2",
+        "37,\\!1"
+      ],
+      "correctIndex": 1,
+      "explanation": "On aligne les virgules : $3,\\!5 + 33,\\!7 = 37,\\!2$."
+    }
+  ]
+}

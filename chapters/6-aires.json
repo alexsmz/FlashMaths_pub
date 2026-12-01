@@ -1,0 +1,305 @@
+{
+  "chapterId": "6-aires",
+  "questions": [
+    {
+      "id": "6-aires-1w98kvs08dhwi",
+      "prompt": "Combien vaut $1\\,\\mathrm{m}^2$ en $\\mathrm{dm}^2$ ?",
+      "choices": [
+        "1\\,000",
+        "10",
+        "100",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "$1\\,\\mathrm{m} = 10\\,\\mathrm{dm}$, donc $1\\,\\mathrm{m}^2 = 10 \\times 10 = 100\\,\\mathrm{dm}^2$."
+    },
+    {
+      "id": "6-aires-2e8t1dbjqwzol",
+      "prompt": "Quelle est l'aire d'un rectangle de longueur $17\\,\\mathrm{cm}$ et de largeur $2\\,\\mathrm{cm}$ ?",
+      "choices": [
+        "34\\,\\mathrm{cm}^2",
+        "19\\,\\mathrm{cm}^2",
+        "51\\,\\mathrm{cm}^2",
+        "38\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aire $= L \\times \\ell = 17 \\times 2 = 34\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-1nah66gxe9pnz",
+      "prompt": "Quel est le périmètre d'un rectangle de longueur $23\\,\\mathrm{cm}$ et de largeur $3\\,\\mathrm{cm}$ ?",
+      "choices": [
+        "26\\,\\mathrm{cm}",
+        "49\\,\\mathrm{cm}",
+        "52\\,\\mathrm{cm}",
+        "69\\,\\mathrm{cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Périmètre $= 2 \\times (L + \\ell) = 2 \\times 26 = 52\\,\\mathrm{cm}$."
+    },
+    {
+      "id": "6-aires-3ea41n3tv2jbd",
+      "prompt": "Un triangle rectangle a des côtés de l'angle droit de $16\\,\\mathrm{cm}$ et $2\\,\\mathrm{cm}$. Quelle est son aire ?",
+      "choices": [
+        "17\\,\\mathrm{cm}^2",
+        "18\\,\\mathrm{cm}^2",
+        "32\\,\\mathrm{cm}^2",
+        "16\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Aire $= \\frac{16 \\times 2}{2} = 16\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-1lwilfsu53961",
+      "prompt": "Quelle est l'aire d'un disque de rayon $6\\,\\mathrm{cm}$ (en $\\mathrm{cm}^2$) ?",
+      "choices": [
+        "36\\pi",
+        "12\\pi",
+        "6\\pi",
+        "72\\pi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aire $= \\pi r^2 = \\pi \\times 6^2 = 36\\pi$."
+    },
+    {
+      "id": "6-aires-25j05vfewsv75",
+      "prompt": "Un carré a un périmètre de $72\\,\\mathrm{cm}$. Quelle est son aire ?",
+      "choices": [
+        "324\\,\\mathrm{cm}^2",
+        "72\\,\\mathrm{cm}^2",
+        "5184\\,\\mathrm{cm}^2",
+        "36\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le côté mesure $72 \\div 4 = 18\\,\\mathrm{cm}$, donc l'aire vaut $18^2 = 324\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-5aeado44ub9r",
+      "prompt": "Quelle est l'aire d'un rectangle de longueur $18\\,\\mathrm{cm}$ et de largeur $10\\,\\mathrm{cm}$ ?",
+      "choices": [
+        "198\\,\\mathrm{cm}^2",
+        "28\\,\\mathrm{cm}^2",
+        "180\\,\\mathrm{cm}^2",
+        "56\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aire $= L \\times \\ell = 18 \\times 10 = 180\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-3jucji9g4u80g",
+      "prompt": "Quel est le périmètre d'un rectangle de longueur $14\\,\\mathrm{cm}$ et de largeur $10\\,\\mathrm{cm}$ ?",
+      "choices": [
+        "24\\,\\mathrm{cm}",
+        "140\\,\\mathrm{cm}",
+        "48\\,\\mathrm{cm}",
+        "38\\,\\mathrm{cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Périmètre $= 2 \\times (L + \\ell) = 2 \\times 24 = 48\\,\\mathrm{cm}$."
+    },
+    {
+      "id": "6-aires-13hl77o18xedp",
+      "prompt": "Un triangle rectangle a des côtés de l'angle droit de $3\\,\\mathrm{cm}$ et $16\\,\\mathrm{cm}$. Quelle est son aire ?",
+      "choices": [
+        "48\\,\\mathrm{cm}^2",
+        "19\\,\\mathrm{cm}^2",
+        "24\\,\\mathrm{cm}^2",
+        "27\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aire $= \\frac{3 \\times 16}{2} = 24\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-25nssexsj1pe3",
+      "prompt": "Quel est le périmètre d'un cercle de rayon $7\\,\\mathrm{cm}$ (en $\\mathrm{cm}$) ?",
+      "choices": [
+        "14\\pi",
+        "49\\pi",
+        "28\\pi",
+        "7\\pi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Périmètre $= 2 \\pi r = 2 \\times 7 \\times \\pi = 14\\pi$."
+    },
+    {
+      "id": "6-aires-25sd7q7v2tf58",
+      "prompt": "Un carré a un périmètre de $20\\,\\mathrm{cm}$. Quelle est son aire ?",
+      "choices": [
+        "10\\,\\mathrm{cm}^2",
+        "400\\,\\mathrm{cm}^2",
+        "20\\,\\mathrm{cm}^2",
+        "25\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le côté mesure $20 \\div 4 = 5\\,\\mathrm{cm}$, donc l'aire vaut $5^2 = 25\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-29x7zluyucdtq",
+      "prompt": "Quelle est l'aire d'un rectangle de longueur $4\\,\\mathrm{cm}$ et de largeur $2\\,\\mathrm{cm}$ ?",
+      "choices": [
+        "9\\,\\mathrm{cm}^2",
+        "8\\,\\mathrm{cm}^2",
+        "12\\,\\mathrm{cm}^2",
+        "6\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aire $= L \\times \\ell = 4 \\times 2 = 8\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-2p6a0fl6voo9w",
+      "prompt": "Quel est le périmètre d'un rectangle de longueur $15\\,\\mathrm{cm}$ et de largeur $6\\,\\mathrm{cm}$ ?",
+      "choices": [
+        "36\\,\\mathrm{cm}",
+        "90\\,\\mathrm{cm}",
+        "21\\,\\mathrm{cm}",
+        "42\\,\\mathrm{cm}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Périmètre $= 2 \\times (L + \\ell) = 2 \\times 21 = 42\\,\\mathrm{cm}$."
+    },
+    {
+      "id": "6-aires-3e5dydym9wfo3",
+      "prompt": "Un triangle rectangle a des côtés de l'angle droit de $8\\,\\mathrm{cm}$ et $9\\,\\mathrm{cm}$. Quelle est son aire ?",
+      "choices": [
+        "17\\,\\mathrm{cm}^2",
+        "44\\,\\mathrm{cm}^2",
+        "36\\,\\mathrm{cm}^2",
+        "72\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aire $= \\frac{8 \\times 9}{2} = 36\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-1l402l61ose5i",
+      "prompt": "Quelle est l'aire d'un disque de rayon $8\\,\\mathrm{cm}$ (en $\\mathrm{cm}^2$) ?",
+      "choices": [
+        "8\\pi",
+        "128\\pi",
+        "16\\pi",
+        "64\\pi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Aire $= \\pi r^2 = \\pi \\times 8^2 = 64\\pi$."
+    },
+    {
+      "id": "6-aires-201y5qsf2523b",
+      "prompt": "Un carré a un périmètre de $44\\,\\mathrm{cm}$. Quelle est son aire ?",
+      "choices": [
+        "44\\,\\mathrm{cm}^2",
+        "121\\,\\mathrm{cm}^2",
+        "22\\,\\mathrm{cm}^2",
+        "1936\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le côté mesure $44 \\div 4 = 11\\,\\mathrm{cm}$, donc l'aire vaut $11^2 = 121\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-hgjg1bpp3x6a",
+      "prompt": "Quel est le périmètre d'un rectangle de longueur $14\\,\\mathrm{cm}$ et de largeur $13\\,\\mathrm{cm}$ ?",
+      "choices": [
+        "27\\,\\mathrm{cm}",
+        "182\\,\\mathrm{cm}",
+        "54\\,\\mathrm{cm}",
+        "41\\,\\mathrm{cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Périmètre $= 2 \\times (L + \\ell) = 2 \\times 27 = 54\\,\\mathrm{cm}$."
+    },
+    {
+      "id": "6-aires-3hi0vijw5e2te",
+      "prompt": "Un triangle rectangle a des côtés de l'angle droit de $7\\,\\mathrm{cm}$ et $16\\,\\mathrm{cm}$. Quelle est son aire ?",
+      "choices": [
+        "23\\,\\mathrm{cm}^2",
+        "56\\,\\mathrm{cm}^2",
+        "112\\,\\mathrm{cm}^2",
+        "63\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aire $= \\frac{7 \\times 16}{2} = 56\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-pz1vsxjf9w5c",
+      "prompt": "Quel est le périmètre d'un cercle de rayon $6\\,\\mathrm{cm}$ (en $\\mathrm{cm}$) ?",
+      "choices": [
+        "36\\pi",
+        "24\\pi",
+        "12\\pi",
+        "6\\pi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Périmètre $= 2 \\pi r = 2 \\times 6 \\times \\pi = 12\\pi$."
+    },
+    {
+      "id": "6-aires-ujccq0qal4oo",
+      "prompt": "Un carré a un périmètre de $52\\,\\mathrm{cm}$. Quelle est son aire ?",
+      "choices": [
+        "2704\\,\\mathrm{cm}^2",
+        "26\\,\\mathrm{cm}^2",
+        "169\\,\\mathrm{cm}^2",
+        "52\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le côté mesure $52 \\div 4 = 13\\,\\mathrm{cm}$, donc l'aire vaut $13^2 = 169\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-iz8zhsqxib1r",
+      "prompt": "Quelle est l'aire d'un rectangle de longueur $16\\,\\mathrm{cm}$ et de largeur $15\\,\\mathrm{cm}$ ?",
+      "choices": [
+        "31\\,\\mathrm{cm}^2",
+        "62\\,\\mathrm{cm}^2",
+        "256\\,\\mathrm{cm}^2",
+        "240\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 3,
+      "explanation": "Aire $= L \\times \\ell = 16 \\times 15 = 240\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-15t9m7elybb08",
+      "prompt": "Quel est le périmètre d'un rectangle de longueur $4\\,\\mathrm{cm}$ et de largeur $3\\,\\mathrm{cm}$ ?",
+      "choices": [
+        "11\\,\\mathrm{cm}",
+        "12\\,\\mathrm{cm}",
+        "14\\,\\mathrm{cm}",
+        "7\\,\\mathrm{cm}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Périmètre $= 2 \\times (L + \\ell) = 2 \\times 7 = 14\\,\\mathrm{cm}$."
+    },
+    {
+      "id": "6-aires-36481254n8oon",
+      "prompt": "Un triangle rectangle a des côtés de l'angle droit de $3\\,\\mathrm{cm}$ et $10\\,\\mathrm{cm}$. Quelle est son aire ?",
+      "choices": [
+        "15\\,\\mathrm{cm}^2",
+        "30\\,\\mathrm{cm}^2",
+        "13\\,\\mathrm{cm}^2",
+        "18\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aire $= \\frac{3 \\times 10}{2} = 15\\,\\mathrm{cm}^2$."
+    },
+    {
+      "id": "6-aires-uqmxz12l701q",
+      "prompt": "Quelle est l'aire d'un disque de rayon $5\\,\\mathrm{cm}$ (en $\\mathrm{cm}^2$) ?",
+      "choices": [
+        "25\\pi",
+        "10\\pi",
+        "5\\pi",
+        "50\\pi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aire $= \\pi r^2 = \\pi \\times 5^2 = 25\\pi$."
+    },
+    {
+      "id": "6-aires-1ap2ucknm48qk",
+      "prompt": "Un carré a un périmètre de $76\\,\\mathrm{cm}$. Quelle est son aire ?",
+      "choices": [
+        "361\\,\\mathrm{cm}^2",
+        "5776\\,\\mathrm{cm}^2",
+        "38\\,\\mathrm{cm}^2",
+        "76\\,\\mathrm{cm}^2"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le côté mesure $76 \\div 4 = 19\\,\\mathrm{cm}$, donc l'aire vaut $19^2 = 361\\,\\mathrm{cm}^2$."
+    }
+  ]
+}

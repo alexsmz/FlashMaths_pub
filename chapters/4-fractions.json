@@ -1,0 +1,305 @@
+{
+  "chapterId": "4-fractions",
+  "questions": [
+    {
+      "id": "4-fractions-13pfz9m5u0krh",
+      "prompt": "Quel est l'inverse de $\\frac{3}{5}$ ?",
+      "choices": [
+        "\\frac{3}{5}",
+        "-\\frac{3}{5}",
+        "\\frac{5}{3}",
+        "-\\frac{5}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'inverse de $\\frac{a}{b}$ est $\\frac{b}{a}$ car $\\frac{3}{5} \\times \\frac{5}{3} = 1$."
+    },
+    {
+      "id": "4-fractions-393dxrppv96cs",
+      "prompt": "Calcule et simplifie $\\frac{1}{12} + \\frac{8}{12}$.",
+      "choices": [
+        "\\frac{2}{3}",
+        "\\frac{5}{6}",
+        "\\frac{3}{8}",
+        "\\frac{3}{4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Même dénominateur : on additionne les numérateurs, $\\frac{9}{12} = \\frac{3}{4}$."
+    },
+    {
+      "id": "4-fractions-3q9992yhulwao",
+      "prompt": "Calcule et simplifie $\\frac{7}{9} + \\frac{1}{6}$.",
+      "choices": [
+        "\\frac{8}{15}",
+        "\\frac{43}{54}",
+        "\\frac{17}{18}",
+        "\\frac{7}{54}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dénominateur commun $54$ : $\\frac{42}{54} + \\frac{9}{54} = \\frac{17}{18}$."
+    },
+    {
+      "id": "4-fractions-331b6bpaql5di",
+      "prompt": "Calcule et simplifie $\\frac{1}{2} \\times \\frac{4}{5}$.",
+      "choices": [
+        "\\frac{4}{7}",
+        "\\frac{2}{5}",
+        "\\frac{5}{7}",
+        "\\frac{5}{8}"
+      ],
+      "correctIndex": 1,
+      "explanation": "On multiplie les numérateurs et les dénominateurs : $\\frac{4}{10} = \\frac{2}{5}$."
+    },
+    {
+      "id": "4-fractions-1b96temb7v4jm",
+      "prompt": "Calcule et simplifie $\\frac{3}{5} \\div \\frac{3}{4}$.",
+      "choices": [
+        "\\frac{5}{4}",
+        "\\frac{4}{5}",
+        "\\frac{7}{8}",
+        "\\frac{9}{20}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diviser, c'est multiplier par l'inverse : $\\frac{3}{5} \\times \\frac{4}{3} = \\frac{4}{5}$."
+    },
+    {
+      "id": "4-fractions-2l4mzwxybgwdy",
+      "prompt": "Calcule et simplifie $\\frac{4}{12} + \\frac{7}{12}$.",
+      "choices": [
+        "1",
+        "\\frac{11}{24}",
+        "\\frac{11}{12}",
+        "\\frac{7}{3}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Même dénominateur : on additionne les numérateurs, $\\frac{11}{12} = \\frac{11}{12}$."
+    },
+    {
+      "id": "4-fractions-5ln53egp9u1h",
+      "prompt": "Calcule et simplifie $\\frac{5}{6} + \\frac{7}{2}$.",
+      "choices": [
+        "\\frac{35}{12}",
+        "\\frac{17}{12}",
+        "\\frac{3}{2}",
+        "\\frac{13}{3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Dénominateur commun $12$ : $\\frac{10}{12} + \\frac{42}{12} = \\frac{13}{3}$."
+    },
+    {
+      "id": "4-fractions-2rl2alq3j6ven",
+      "prompt": "Calcule et simplifie $\\frac{7}{8} \\times \\frac{2}{3}$.",
+      "choices": [
+        "\\frac{14}{11}",
+        "\\frac{9}{11}",
+        "\\frac{21}{16}",
+        "\\frac{7}{12}"
+      ],
+      "correctIndex": 3,
+      "explanation": "On multiplie les numérateurs et les dénominateurs : $\\frac{14}{24} = \\frac{7}{12}$."
+    },
+    {
+      "id": "4-fractions-uhfwrxtjzac1",
+      "prompt": "Calcule et simplifie $\\frac{5}{3} \\div \\frac{6}{5}$.",
+      "choices": [
+        "\\frac{10}{9}",
+        "\\frac{25}{18}",
+        "\\frac{18}{25}",
+        "2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diviser, c'est multiplier par l'inverse : $\\frac{5}{3} \\times \\frac{5}{6} = \\frac{25}{18}$."
+    },
+    {
+      "id": "4-fractions-2hvgbj2a2jcij",
+      "prompt": "Calcule et simplifie $\\frac{7}{11} + \\frac{5}{11}$.",
+      "choices": [
+        "\\frac{13}{11}",
+        "\\frac{35}{11}",
+        "\\frac{12}{11}",
+        "\\frac{6}{11}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Même dénominateur : on additionne les numérateurs, $\\frac{12}{11} = \\frac{12}{11}$."
+    },
+    {
+      "id": "4-fractions-uowlnmsh1foh",
+      "prompt": "Calcule et simplifie $\\frac{8}{9} + \\frac{5}{8}$.",
+      "choices": [
+        "\\frac{5}{9}",
+        "\\frac{109}{72}",
+        "\\frac{23}{24}",
+        "\\frac{13}{17}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dénominateur commun $72$ : $\\frac{64}{72} + \\frac{45}{72} = \\frac{109}{72}$."
+    },
+    {
+      "id": "4-fractions-1w999xrkk64v8",
+      "prompt": "Calcule et simplifie $\\frac{1}{4} \\times \\frac{7}{3}$.",
+      "choices": [
+        "\\frac{3}{28}",
+        "1",
+        "\\frac{8}{7}",
+        "\\frac{7}{12}"
+      ],
+      "correctIndex": 3,
+      "explanation": "On multiplie les numérateurs et les dénominateurs : $\\frac{7}{12} = \\frac{7}{12}$."
+    },
+    {
+      "id": "4-fractions-rocosyfxce2q",
+      "prompt": "Calcule et simplifie $\\frac{9}{7} \\div \\frac{7}{5}$.",
+      "choices": [
+        "\\frac{45}{49}",
+        "1",
+        "\\frac{9}{5}",
+        "\\frac{49}{45}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Diviser, c'est multiplier par l'inverse : $\\frac{9}{7} \\times \\frac{5}{7} = \\frac{45}{49}$."
+    },
+    {
+      "id": "4-fractions-3fdsi2n14dqce",
+      "prompt": "Calcule et simplifie $\\frac{7}{8} + \\frac{2}{8}$.",
+      "choices": [
+        "\\frac{5}{4}",
+        "\\frac{9}{16}",
+        "\\frac{9}{8}",
+        "\\frac{7}{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Même dénominateur : on additionne les numérateurs, $\\frac{9}{8} = \\frac{9}{8}$."
+    },
+    {
+      "id": "4-fractions-558yl38yoj0k",
+      "prompt": "Calcule et simplifie $\\frac{1}{7} + \\frac{8}{3}$.",
+      "choices": [
+        "\\frac{8}{21}",
+        "\\frac{59}{21}",
+        "\\frac{11}{21}",
+        "\\frac{9}{10}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dénominateur commun $21$ : $\\frac{3}{21} + \\frac{56}{21} = \\frac{59}{21}$."
+    },
+    {
+      "id": "4-fractions-25w9r35m4byvv",
+      "prompt": "Calcule et simplifie $\\frac{1}{7} \\times \\frac{2}{7}$.",
+      "choices": [
+        "\\frac{3}{14}",
+        "\\frac{1}{7}",
+        "\\frac{2}{49}",
+        "\\frac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "On multiplie les numérateurs et les dénominateurs : $\\frac{2}{49} = \\frac{2}{49}$."
+    },
+    {
+      "id": "4-fractions-2he3dtaqf0ety",
+      "prompt": "Calcule et simplifie $\\frac{9}{7} \\div \\frac{3}{8}$.",
+      "choices": [
+        "\\frac{27}{56}",
+        "\\frac{17}{10}",
+        "\\frac{7}{24}",
+        "\\frac{24}{7}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Diviser, c'est multiplier par l'inverse : $\\frac{9}{7} \\times \\frac{8}{3} = \\frac{24}{7}$."
+    },
+    {
+      "id": "4-fractions-3p5f331j012cr",
+      "prompt": "Calcule et simplifie $\\frac{13}{14} + \\frac{12}{14}$.",
+      "choices": [
+        "\\frac{13}{7}",
+        "\\frac{25}{28}",
+        "\\frac{25}{14}",
+        "\\frac{78}{7}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Même dénominateur : on additionne les numérateurs, $\\frac{25}{14} = \\frac{25}{14}$."
+    },
+    {
+      "id": "4-fractions-3ldoahse8dw5r",
+      "prompt": "Calcule et simplifie $\\frac{4}{5} + \\frac{5}{7}$.",
+      "choices": [
+        "\\frac{3}{4}",
+        "\\frac{4}{7}",
+        "\\frac{53}{35}",
+        "\\frac{33}{35}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dénominateur commun $35$ : $\\frac{28}{35} + \\frac{25}{35} = \\frac{53}{35}$."
+    },
+    {
+      "id": "4-fractions-3bknfg4ausyl9",
+      "prompt": "Calcule et simplifie $\\frac{1}{7} \\times \\frac{1}{9}$.",
+      "choices": [
+        "\\frac{1}{8}",
+        "\\frac{1}{16}",
+        "\\frac{9}{7}",
+        "\\frac{1}{63}"
+      ],
+      "correctIndex": 3,
+      "explanation": "On multiplie les numérateurs et les dénominateurs : $\\frac{1}{63} = \\frac{1}{63}$."
+    },
+    {
+      "id": "4-fractions-3dif79eifclkq",
+      "prompt": "Calcule et simplifie $\\frac{9}{7} \\div \\frac{9}{8}$.",
+      "choices": [
+        "\\frac{8}{7}",
+        "\\frac{81}{56}",
+        "\\frac{7}{8}",
+        "\\frac{17}{16}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Diviser, c'est multiplier par l'inverse : $\\frac{9}{7} \\times \\frac{8}{9} = \\frac{8}{7}$."
+    },
+    {
+      "id": "4-fractions-12scazck93wgv",
+      "prompt": "Calcule et simplifie $\\frac{4}{6} + \\frac{2}{6}$.",
+      "choices": [
+        "\\frac{7}{6}",
+        "\\frac{4}{3}",
+        "1",
+        "\\frac{1}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Même dénominateur : on additionne les numérateurs, $\\frac{6}{6} = 1$."
+    },
+    {
+      "id": "4-fractions-2rcl12ks780oc",
+      "prompt": "Calcule et simplifie $\\frac{3}{8} + \\frac{1}{6}$.",
+      "choices": [
+        "\\frac{19}{48}",
+        "\\frac{1}{16}",
+        "\\frac{13}{24}",
+        "\\frac{2}{7}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dénominateur commun $48$ : $\\frac{18}{48} + \\frac{8}{48} = \\frac{13}{24}$."
+    },
+    {
+      "id": "4-fractions-oc8j5ee01g46",
+      "prompt": "Calcule et simplifie $\\frac{2}{3} \\times \\frac{2}{9}$.",
+      "choices": [
+        "\\frac{1}{3}",
+        "3",
+        "\\frac{4}{27}",
+        "\\frac{5}{27}"
+      ],
+      "correctIndex": 2,
+      "explanation": "On multiplie les numérateurs et les dénominateurs : $\\frac{4}{27} = \\frac{4}{27}$."
+    },
+    {
+      "id": "4-fractions-2oganancp5kqz",
+      "prompt": "Calcule et simplifie $\\frac{9}{5} \\div \\frac{3}{4}$.",
+      "choices": [
+        "\\frac{5}{12}",
+        "\\frac{12}{5}",
+        "\\frac{13}{8}",
+        "\\frac{27}{20}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diviser, c'est multiplier par l'inverse : $\\frac{9}{5} \\times \\frac{4}{3} = \\frac{12}{5}$."
+    }
+  ]
+}

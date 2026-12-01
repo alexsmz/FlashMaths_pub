@@ -1,0 +1,305 @@
+{
+  "chapterId": "1-produit-scalaire",
+  "questions": [
+    {
+      "id": "1-produit-scalaire-194h8npst5c61",
+      "prompt": "Si $\\vec{u} \\cdot \\vec{v} = 0$ avec $\\vec{u}$ et $\\vec{v}$ non nuls, alors $\\vec{u}$ et $\\vec{v}$ sont…",
+      "choices": [
+        "\\text{opposés}",
+        "\\text{colinéaires}",
+        "\\text{égaux}",
+        "\\text{orthogonaux}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Un produit scalaire nul entre deux vecteurs non nuls caractérise l'orthogonalité."
+    },
+    {
+      "id": "1-produit-scalaire-1rk5b7kda3g9v",
+      "prompt": "Calcule $\\vec{u} \\cdot \\vec{v}$ avec $\\vec{u}(4\\,;\\,2)$ et $\\vec{v}(-6\\,;\\,-5)$.",
+      "choices": [
+        "-14",
+        "-32",
+        "6",
+        "-34"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = xx' + yy' = 4 \\times (-6) + 2 \\times (-5) = -34$."
+    },
+    {
+      "id": "1-produit-scalaire-3uuuslzrzzmk9",
+      "prompt": "Pour quelle valeur de $m$ les vecteurs $\\vec{u}(-5\\,;\\,m)$ et $\\vec{v}(5\\,;\\,-5)$ sont-ils orthogonaux ?",
+      "choices": [
+        "0",
+        "5",
+        "-5",
+        "-25"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = -5 \\times 5 + m \\times (-5) = 0$ donc $m = -5$."
+    },
+    {
+      "id": "1-produit-scalaire-3pk2bofpvn8gi",
+      "prompt": "$\\|\\vec{u}\\| = 2$, $\\|\\vec{v}\\| = 1$ et l'angle $(\\vec{u}, \\vec{v})$ mesure $\\frac{\\pi}{2}$. Calcule $\\vec{u} \\cdot \\vec{v}$.",
+      "choices": [
+        "-2",
+        "2",
+        "0",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\theta) = 2 \\times 1 \\times 0 = 0$."
+    },
+    {
+      "id": "1-produit-scalaire-sm036n82e4gc",
+      "prompt": "Calcule $\\vec{u} \\cdot \\vec{v}$ avec $\\vec{u}(6\\,;\\,6)$ et $\\vec{v}(-6\\,;\\,-1)$.",
+      "choices": [
+        "-30",
+        "-41",
+        "0",
+        "-42"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = xx' + yy' = 6 \\times (-6) + 6 \\times (-1) = -42$."
+    },
+    {
+      "id": "1-produit-scalaire-30dhfaax86nms",
+      "prompt": "Pour quelle valeur de $m$ les vecteurs $\\vec{u}(-1\\,;\\,m)$ et $\\vec{v}(8\\,;\\,4)$ sont-ils orthogonaux ?",
+      "choices": [
+        "-2",
+        "5",
+        "-8",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = -1 \\times 8 + m \\times 4 = 0$ donc $m = 2$."
+    },
+    {
+      "id": "1-produit-scalaire-lhz0jz93zcrj",
+      "prompt": "$\\|\\vec{u}\\| = 6$, $\\|\\vec{v}\\| = 9$ et l'angle $(\\vec{u}, \\vec{v})$ mesure $\\frac{2\\pi}{3}$. Calcule $\\vec{u} \\cdot \\vec{v}$.",
+      "choices": [
+        "54",
+        "-27",
+        "-54",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\theta) = 6 \\times 9 \\times -\\frac{1}{2} = -27$."
+    },
+    {
+      "id": "1-produit-scalaire-1kd0tdqarp333",
+      "prompt": "Calcule $\\vec{u} \\cdot \\vec{v}$ avec $\\vec{u}(-5\\,;\\,-3)$ et $\\vec{v}(2\\,;\\,-5)$.",
+      "choices": [
+        "24",
+        "19",
+        "-25",
+        "5"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = xx' + yy' = -5 \\times 2 + (-3) \\times (-5) = 5$."
+    },
+    {
+      "id": "1-produit-scalaire-2c6luigeo01z9",
+      "prompt": "Pour quelle valeur de $m$ les vecteurs $\\vec{u}(5\\,;\\,m)$ et $\\vec{v}(-8\\,;\\,4)$ sont-ils orthogonaux ?",
+      "choices": [
+        "-40",
+        "-1",
+        "10",
+        "-10"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = 5 \\times (-8) + m \\times 4 = 0$ donc $m = 10$."
+    },
+    {
+      "id": "1-produit-scalaire-1mt5sulzfgfsu",
+      "prompt": "$\\|\\vec{u}\\| = 3$, $\\|\\vec{v}\\| = 6$ et l'angle $(\\vec{u}, \\vec{v})$ mesure $0$. Calcule $\\vec{u} \\cdot \\vec{v}$.",
+      "choices": [
+        "-9",
+        "18",
+        "9",
+        "-18"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\theta) = 3 \\times 6 \\times 1 = 18$."
+    },
+    {
+      "id": "1-produit-scalaire-uhbrml0smy5k",
+      "prompt": "Calcule $\\vec{u} \\cdot \\vec{v}$ avec $\\vec{u}(-3\\,;\\,-4)$ et $\\vec{v}(-2\\,;\\,6)$.",
+      "choices": [
+        "-17",
+        "-18",
+        "30",
+        "-10"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = xx' + yy' = -3 \\times (-2) + (-4) \\times 6 = -18$."
+    },
+    {
+      "id": "1-produit-scalaire-kqtm0lx12jks",
+      "prompt": "Pour quelle valeur de $m$ les vecteurs $\\vec{u}(-4\\,;\\,m)$ et $\\vec{v}(-12\\,;\\,3)$ sont-ils orthogonaux ?",
+      "choices": [
+        "16",
+        "48",
+        "-16",
+        "7"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = -4 \\times (-12) + m \\times 3 = 0$ donc $m = -16$."
+    },
+    {
+      "id": "1-produit-scalaire-1ooni0xvsk5sc",
+      "prompt": "$\\|\\vec{u}\\| = 4$, $\\|\\vec{v}\\| = 1$ et l'angle $(\\vec{u}, \\vec{v})$ mesure $\\frac{2\\pi}{3}$. Calcule $\\vec{u} \\cdot \\vec{v}$.",
+      "choices": [
+        "2",
+        "4",
+        "-4",
+        "-2"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\theta) = 4 \\times 1 \\times -\\frac{1}{2} = -2$."
+    },
+    {
+      "id": "1-produit-scalaire-1xw9jiuulukhi",
+      "prompt": "Calcule $\\vec{u} \\cdot \\vec{v}$ avec $\\vec{u}(-4\\,;\\,5)$ et $\\vec{v}(-1\\,;\\,-5)$.",
+      "choices": [
+        "-21",
+        "15",
+        "0",
+        "29"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = xx' + yy' = -4 \\times (-1) + 5 \\times (-5) = -21$."
+    },
+    {
+      "id": "1-produit-scalaire-2w2ffldrpsme7",
+      "prompt": "Pour quelle valeur de $m$ les vecteurs $\\vec{u}(-3\\,;\\,m)$ et $\\vec{v}(-12\\,;\\,3)$ sont-ils orthogonaux ?",
+      "choices": [
+        "-12",
+        "36",
+        "6",
+        "12"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = -3 \\times (-12) + m \\times 3 = 0$ donc $m = -12$."
+    },
+    {
+      "id": "1-produit-scalaire-3qhw2o2ftwuuq",
+      "prompt": "$\\|\\vec{u}\\| = 5$, $\\|\\vec{v}\\| = 6$ et l'angle $(\\vec{u}, \\vec{v})$ mesure $\\pi$. Calcule $\\vec{u} \\cdot \\vec{v}$.",
+      "choices": [
+        "-30",
+        "-15",
+        "30",
+        "15"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\theta) = 5 \\times 6 \\times -1 = -30$."
+    },
+    {
+      "id": "1-produit-scalaire-2i0o3ij4gqu4d",
+      "prompt": "Calcule $\\vec{u} \\cdot \\vec{v}$ avec $\\vec{u}(1\\,;\\,-5)$ et $\\vec{v}(2\\,;\\,3)$.",
+      "choices": [
+        "-13",
+        "17",
+        "-6",
+        "-7"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = xx' + yy' = 1 \\times 2 + (-5) \\times 3 = -13$."
+    },
+    {
+      "id": "1-produit-scalaire-7ck7j9iz3g3w",
+      "prompt": "Pour quelle valeur de $m$ les vecteurs $\\vec{u}(6\\,;\\,m)$ et $\\vec{v}(-3\\,;\\,1)$ sont-ils orthogonaux ?",
+      "choices": [
+        "-18",
+        "18",
+        "19",
+        "-5"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = 6 \\times (-3) + m \\times 1 = 0$ donc $m = 18$."
+    },
+    {
+      "id": "1-produit-scalaire-9gi7b4utsu2a",
+      "prompt": "$\\|\\vec{u}\\| = 2$, $\\|\\vec{v}\\| = 9$ et l'angle $(\\vec{u}, \\vec{v})$ mesure $\\pi$. Calcule $\\vec{u} \\cdot \\vec{v}$.",
+      "choices": [
+        "-9",
+        "-18",
+        "18",
+        "9"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\theta) = 2 \\times 9 \\times -1 = -18$."
+    },
+    {
+      "id": "1-produit-scalaire-h6fhoh1ksk8z",
+      "prompt": "Calcule $\\vec{u} \\cdot \\vec{v}$ avec $\\vec{u}(2\\,;\\,3)$ et $\\vec{v}(2\\,;\\,-2)$.",
+      "choices": [
+        "2",
+        "10",
+        "-2",
+        "4"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = xx' + yy' = 2 \\times 2 + 3 \\times (-2) = -2$."
+    },
+    {
+      "id": "1-produit-scalaire-15899oyz65xzz",
+      "prompt": "Pour quelle valeur de $m$ les vecteurs $\\vec{u}(6\\,;\\,m)$ et $\\vec{v}(5\\,;\\,-5)$ sont-ils orthogonaux ?",
+      "choices": [
+        "6",
+        "30",
+        "-6",
+        "-11"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = 6 \\times 5 + m \\times (-5) = 0$ donc $m = 6$."
+    },
+    {
+      "id": "1-produit-scalaire-18d2ah3kjbf5u",
+      "prompt": "$\\|\\vec{u}\\| = 2$, $\\|\\vec{v}\\| = 9$ et l'angle $(\\vec{u}, \\vec{v})$ mesure $0$. Calcule $\\vec{u} \\cdot \\vec{v}$.",
+      "choices": [
+        "-9",
+        "-18",
+        "9",
+        "18"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\theta) = 2 \\times 9 \\times 1 = 18$."
+    },
+    {
+      "id": "1-produit-scalaire-1dfhj00jhj5l1",
+      "prompt": "Calcule $\\vec{u} \\cdot \\vec{v}$ avec $\\vec{u}(2\\,;\\,-3)$ et $\\vec{v}(-2\\,;\\,2)$.",
+      "choices": [
+        "0",
+        "10",
+        "-10",
+        "2"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = xx' + yy' = 2 \\times (-2) + (-3) \\times 2 = -10$."
+    },
+    {
+      "id": "1-produit-scalaire-fyhhy5pkarof",
+      "prompt": "Pour quelle valeur de $m$ les vecteurs $\\vec{u}(-3\\,;\\,m)$ et $\\vec{v}(-2\\,;\\,1)$ sont-ils orthogonaux ?",
+      "choices": [
+        "-5",
+        "6",
+        "4",
+        "-6"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = -3 \\times (-2) + m \\times 1 = 0$ donc $m = -6$."
+    },
+    {
+      "id": "1-produit-scalaire-37u6d396bz7qx",
+      "prompt": "$\\|\\vec{u}\\| = 4$, $\\|\\vec{v}\\| = 8$ et l'angle $(\\vec{u}, \\vec{v})$ mesure $0$. Calcule $\\vec{u} \\cdot \\vec{v}$.",
+      "choices": [
+        "-16",
+        "32",
+        "16",
+        "-32"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\theta) = 4 \\times 8 \\times 1 = 32$."
+    }
+  ]
+}

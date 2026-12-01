@@ -1,0 +1,305 @@
+{
+  "chapterId": "T-logarithme",
+  "questions": [
+    {
+      "id": "T-logarithme-2ickt24kw7zhf",
+      "prompt": "Que vaut $\\ln(1)$ ?",
+      "choices": [
+        "1",
+        "-\\infty",
+        "e",
+        "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "$e^{0} = 1$, donc $\\ln(1) = 0$."
+    },
+    {
+      "id": "T-logarithme-by0lvbcig0h9",
+      "prompt": "Quelle est la dérivée de $\\ln x$ sur $]0\\,;\\,+\\infty[$ ?",
+      "choices": [
+        "\\frac{1}{x}",
+        "e^{x}",
+        "x\\ln x - x",
+        "-\\frac{1}{x^{2}}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Formule du cours : $(\\ln x)' = \\frac{1}{x}$."
+    },
+    {
+      "id": "T-logarithme-1ufhyx9n221lo",
+      "prompt": "Simplifie $\\ln\\left(e^{-7}\\right)$.",
+      "choices": [
+        "7",
+        "-6",
+        "49",
+        "-7"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\ln$ et $\\exp$ sont réciproques : $\\ln(e^{-7}) = -7$."
+    },
+    {
+      "id": "T-logarithme-1omkj6g0z3tkv",
+      "prompt": "Écris $\\ln 9 + \\ln 12$ avec un seul logarithme.",
+      "choices": [
+        "\\ln 21",
+        "\\ln 9 \\times \\ln 12",
+        "\\ln 216",
+        "\\ln 108"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\ln a + \\ln b = \\ln(ab)$, donc $\\ln(9 \\times 12) = \\ln 108$."
+    },
+    {
+      "id": "T-logarithme-3i9x03oys3uvp",
+      "prompt": "Simplifie $\\ln\\left(3^{7}\\right)$.",
+      "choices": [
+        "7\\ln 3",
+        "\\ln 21",
+        "3\\ln 7",
+        "(\\ln 3)^{7}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\ln(a^{n}) = n\\ln a$ : $7\\ln 3$."
+    },
+    {
+      "id": "T-logarithme-248qkp3p8blgz",
+      "prompt": "Dérive $f(x) = \\ln(3x + 4)$.",
+      "choices": [
+        "\\frac{3}{x}",
+        "3\\ln(3x + 4)",
+        "\\frac{1}{3x + 4}",
+        "\\frac{3}{3x + 4}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$(\\ln u)' = \\frac{u'}{u}$ avec $u' = 3$."
+    },
+    {
+      "id": "T-logarithme-5l0ct7m8n50i",
+      "prompt": "Résous $e^{x} = 3$.",
+      "choices": [
+        "x = \\ln 3",
+        "x = e^{3}",
+        "x = \\sqrt{3}",
+        "x = \\frac{3}{e}"
+      ],
+      "correctIndex": 0,
+      "explanation": "On applique $\\ln$ des deux côtés : $x = \\ln 3$."
+    },
+    {
+      "id": "T-logarithme-27end3xihq9wy",
+      "prompt": "Résous $\\ln x = 8$.",
+      "choices": [
+        "x = \\ln 8",
+        "x = e^{-8}",
+        "x = e^{8}",
+        "x = 8e"
+      ],
+      "correctIndex": 2,
+      "explanation": "On applique $\\exp$ : $x = e^{8}$."
+    },
+    {
+      "id": "T-logarithme-2vzdxgqyf2pym",
+      "prompt": "Simplifie $e^{\\ln 13}$.",
+      "choices": [
+        "169",
+        "14",
+        "-13",
+        "13"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pour $x > 0$, $e^{\\ln x} = x$ : ici $13$."
+    },
+    {
+      "id": "T-logarithme-1af0w0qksdsf7",
+      "prompt": "Écris $\\ln 9 + \\ln 5$ avec un seul logarithme.",
+      "choices": [
+        "\\ln 9 \\times \\ln 5",
+        "\\ln 14",
+        "\\ln 90",
+        "\\ln 45"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\ln a + \\ln b = \\ln(ab)$, donc $\\ln(9 \\times 5) = \\ln 45$."
+    },
+    {
+      "id": "T-logarithme-2rhsjnw72mz65",
+      "prompt": "Simplifie $\\ln\\left(2^{5}\\right)$.",
+      "choices": [
+        "5\\ln 2",
+        "(\\ln 2)^{5}",
+        "\\ln 10",
+        "2\\ln 5"
+      ],
+      "correctIndex": 0,
+      "explanation": "$\\ln(a^{n}) = n\\ln a$ : $5\\ln 2$."
+    },
+    {
+      "id": "T-logarithme-2fcjlo0hi8ymn",
+      "prompt": "Dérive $f(x) = \\ln(7x + 6)$.",
+      "choices": [
+        "\\frac{7}{7x + 6}",
+        "7\\ln(7x + 6)",
+        "\\frac{1}{7x + 6}",
+        "\\frac{7}{x}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(\\ln u)' = \\frac{u'}{u}$ avec $u' = 7$."
+    },
+    {
+      "id": "T-logarithme-3p7mk5zz9ek6a",
+      "prompt": "Résous $e^{x} = 2$.",
+      "choices": [
+        "x = \\ln 2",
+        "x = \\frac{2}{e}",
+        "x = \\sqrt{2}",
+        "x = e^{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "On applique $\\ln$ des deux côtés : $x = \\ln 2$."
+    },
+    {
+      "id": "T-logarithme-1upgm0krgne8",
+      "prompt": "Résous $\\ln x = -4$.",
+      "choices": [
+        "x = \\ln 4",
+        "x = -4e",
+        "x = e^{-4}",
+        "x = e^{4}"
+      ],
+      "correctIndex": 2,
+      "explanation": "On applique $\\exp$ : $x = e^{-4}$."
+    },
+    {
+      "id": "T-logarithme-1482ozzpltqfg",
+      "prompt": "Simplifie $\\ln\\left(e^{-5}\\right)$.",
+      "choices": [
+        "-4",
+        "25",
+        "5",
+        "-5"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\ln$ et $\\exp$ sont réciproques : $\\ln(e^{-5}) = -5$."
+    },
+    {
+      "id": "T-logarithme-bmwu779okgcm",
+      "prompt": "Écris $\\ln 12 + \\ln 6$ avec un seul logarithme.",
+      "choices": [
+        "\\ln 12 \\times \\ln 6",
+        "\\ln 144",
+        "\\ln 18",
+        "\\ln 72"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\ln a + \\ln b = \\ln(ab)$, donc $\\ln(12 \\times 6) = \\ln 72$."
+    },
+    {
+      "id": "T-logarithme-3fbxdm38laelx",
+      "prompt": "Simplifie $\\ln\\left(3^{3}\\right)$.",
+      "choices": [
+        "\\ln 9",
+        "4\\ln 3",
+        "(\\ln 3)^{3}",
+        "3\\ln 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\ln(a^{n}) = n\\ln a$ : $3\\ln 3$."
+    },
+    {
+      "id": "T-logarithme-j0l4vs6zoj1y",
+      "prompt": "Dérive $f(x) = \\ln(6x - 1)$.",
+      "choices": [
+        "\\frac{6}{x}",
+        "\\frac{6}{6x - 1}",
+        "6\\ln(6x - 1)",
+        "\\frac{1}{6x - 1}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(\\ln u)' = \\frac{u'}{u}$ avec $u' = 6$."
+    },
+    {
+      "id": "T-logarithme-2d2mg1865gkco",
+      "prompt": "Résous $e^{x} = 15$.",
+      "choices": [
+        "x = \\ln 15",
+        "x = \\sqrt{15}",
+        "x = \\frac{15}{e}",
+        "x = e^{15}"
+      ],
+      "correctIndex": 0,
+      "explanation": "On applique $\\ln$ des deux côtés : $x = \\ln 15$."
+    },
+    {
+      "id": "T-logarithme-3bdxdp1izkhuw",
+      "prompt": "Résous $\\ln x = 7$.",
+      "choices": [
+        "x = e^{7}",
+        "x = \\ln 7",
+        "x = 7e",
+        "x = e^{-7}"
+      ],
+      "correctIndex": 0,
+      "explanation": "On applique $\\exp$ : $x = e^{7}$."
+    },
+    {
+      "id": "T-logarithme-2wzad4f9ekhou",
+      "prompt": "Simplifie $e^{\\ln 11}$.",
+      "choices": [
+        "121",
+        "12",
+        "-11",
+        "11"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pour $x > 0$, $e^{\\ln x} = x$ : ici $11$."
+    },
+    {
+      "id": "T-logarithme-80hlrthwnwyx",
+      "prompt": "Écris $\\ln 11 + \\ln 12$ avec un seul logarithme.",
+      "choices": [
+        "\\ln 264",
+        "\\ln 23",
+        "\\ln 11 \\times \\ln 12",
+        "\\ln 132"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\ln a + \\ln b = \\ln(ab)$, donc $\\ln(11 \\times 12) = \\ln 132$."
+    },
+    {
+      "id": "T-logarithme-2qivpyu88tcx9",
+      "prompt": "Simplifie $\\ln\\left(7^{5}\\right)$.",
+      "choices": [
+        "\\ln 35",
+        "(\\ln 7)^{5}",
+        "5\\ln 7",
+        "7\\ln 5"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\ln(a^{n}) = n\\ln a$ : $5\\ln 7$."
+    },
+    {
+      "id": "T-logarithme-12t5epmeqn41c",
+      "prompt": "Dérive $f(x) = \\ln(8x - 3)$.",
+      "choices": [
+        "\\frac{8}{x}",
+        "8\\ln(8x - 3)",
+        "\\frac{1}{8x - 3}",
+        "\\frac{8}{8x - 3}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$(\\ln u)' = \\frac{u'}{u}$ avec $u' = 8$."
+    },
+    {
+      "id": "T-logarithme-2j5qvjqp01qc8",
+      "prompt": "Résous $\\ln x = -5$.",
+      "choices": [
+        "x = e^{5}",
+        "x = -5e",
+        "x = \\ln 5",
+        "x = e^{-5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "On applique $\\exp$ : $x = e^{-5}$."
+    }
+  ]
+}

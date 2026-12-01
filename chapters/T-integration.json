@@ -1,0 +1,305 @@
+{
+  "chapterId": "T-integration",
+  "questions": [
+    {
+      "id": "tint-001",
+      "prompt": "Calculer $\\int_0^1 x^2\\,dx$.",
+      "choices": [
+        "\\frac{1}{3}",
+        "\\frac{1}{2}",
+        "1",
+        "\\frac{2}{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une primitive de $x^2$ est $\\frac{x^3}{3}$, donc $\\int_0^1 x^2\\,dx = \\frac{1}{3} - 0 = \\frac{1}{3}$."
+    },
+    {
+      "id": "tint-002",
+      "prompt": "Calculer $\\int_0^{\\pi} \\sin x\\,dx$.",
+      "choices": [
+        "0",
+        "1",
+        "2",
+        "-2"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\int_0^{\\pi} \\sin x\\,dx = \\left[-\\cos x\\right]_0^{\\pi} = 1 - (-1) = 2$."
+    },
+    {
+      "id": "tint-003",
+      "prompt": "Calculer $\\int_1^{e} \\frac{1}{x}\\,dx$.",
+      "choices": [
+        "e",
+        "1",
+        "0",
+        "e-1"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\int_1^{e} \\frac{1}{x}\\,dx = \\left[\\ln x\\right]_1^{e} = \\ln e - \\ln 1 = 1$."
+    },
+    {
+      "id": "tint-004",
+      "prompt": "Une primitive de $f(x) = e^{2x}$ sur $\\mathbb{R}$ est :",
+      "choices": [
+        "2e^{2x}",
+        "\\frac{1}{2}e^{2x}",
+        "e^{2x}",
+        "\\frac{1}{2}e^{x}"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dérivée de $\\frac{1}{2}e^{2x}$ est $\\frac{1}{2} \\times 2e^{2x} = e^{2x}$."
+    },
+    {
+      "id": "tint-005",
+      "prompt": "Valeur moyenne de $f(x) = 2x$ sur $[0\\,;3]$ :",
+      "choices": [
+        "9",
+        "6",
+        "3",
+        "\\frac{3}{2}"
+      ],
+      "correctIndex": 2,
+      "explanation": "$\\mu = \\frac{1}{3-0}\\int_0^3 2x\\,dx = \\frac{1}{3}\\left[x^2\\right]_0^3 = \\frac{9}{3} = 3$."
+    },
+    {
+      "id": "tint-006",
+      "prompt": "Par intégration par parties, $\\int_0^1 x e^x\\,dx$ vaut :",
+      "choices": [
+        "1",
+        "e",
+        "e-1",
+        "2e-1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec $u = x$ et $v' = e^x$ : $\\left[x e^x\\right]_0^1 - \\int_0^1 e^x\\,dx = e - (e - 1) = 1$."
+    },
+    {
+      "id": "tint-007",
+      "prompt": "Si $\\int_0^2 f(x)\\,dx = 3$ et $\\int_0^2 g(x)\\,dx = -1$, alors $\\int_0^2 \\left(2f(x) - 3g(x)\\right)dx$ vaut :",
+      "choices": [
+        "3",
+        "9",
+        "7",
+        "-3"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par linéarité : $2 \\times 3 - 3 \\times (-1) = 6 + 3 = 9$."
+    },
+    {
+      "id": "tint-008",
+      "prompt": "Une primitive de $f(x) = \\frac{2x}{x^2+1}$ sur $\\mathbb{R}$ est :",
+      "choices": [
+        "\\frac{1}{x^2+1}",
+        "\\ln(x^2+1)",
+        "2\\ln(x^2+1)",
+        "\\ln(2x)"
+      ],
+      "correctIndex": 1,
+      "explanation": "$f$ est de la forme $\\frac{u'}{u}$ avec $u = x^2 + 1 > 0$, donc $F(x) = \\ln(x^2+1)$."
+    },
+    {
+      "id": "T-integration-2kagt3skw6tv4",
+      "prompt": "Calcule $$\\int_{0}^{1} e^{x}\\,\\mathrm{d}x$$",
+      "choices": [
+        "e - 1",
+        "e",
+        "1",
+        "e + 1"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une primitive de $e^{x}$ est $e^{x}$ : $e^{1} - e^{0} = e - 1$."
+    },
+    {
+      "id": "T-integration-y6ol7jf0f2uj",
+      "prompt": "Calcule $$\\int_{1}^{e} \\frac{1}{x}\\,\\mathrm{d}x$$",
+      "choices": [
+        "1",
+        "e - 1",
+        "0",
+        "e"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une primitive de $\\frac{1}{x}$ est $\\ln x$ : $\\ln e - \\ln 1 = 1 - 0 = 1$."
+    },
+    {
+      "id": "T-integration-2y3o7ar1pjy73",
+      "prompt": "Calcule $$\\int_{-1}^{1} x^{3}\\,\\mathrm{d}x$$",
+      "choices": [
+        "2",
+        "-2",
+        "\\frac{1}{2}",
+        "0"
+      ],
+      "correctIndex": 3,
+      "explanation": "$\\left[\\frac{x^{4}}{4}\\right]_{-1}^{1} = \\frac{1}{4} - \\frac{1}{4} = 0$ (fonction impaire)."
+    },
+    {
+      "id": "T-integration-u3a54mwn8se2",
+      "prompt": "Calcule $$\\int_{2}^{7} (4x)\\,\\mathrm{d}x$$",
+      "choices": [
+        "20",
+        "98",
+        "180",
+        "90"
+      ],
+      "correctIndex": 3,
+      "explanation": "Primitive : $2x^{2}$. On calcule $F(7) - F(2) = 90$."
+    },
+    {
+      "id": "T-integration-2g5h1wq18pcwa",
+      "prompt": "Calcule $$\\int_{0}^{3} 4x^{3}\\,\\mathrm{d}x$$",
+      "choices": [
+        "243",
+        "81",
+        "108",
+        "27"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une primitive de $4x^{3}$ est $x^{4}$ : $3^{4} - 0 = 81$."
+    },
+    {
+      "id": "T-integration-1h7j522oyvc9q",
+      "prompt": "Quelle est une primitive de $f(x) = -15x^{4}$ ?",
+      "choices": [
+        "-3x^{5}",
+        "-60x^{3}",
+        "-15x^{5}",
+        "-3x^{4}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Une primitive de $x^{n}$ est $\\frac{x^{n+1}}{n+1}$ : $\\frac{-15}{5}x^{5} = -3x^{5}$."
+    },
+    {
+      "id": "T-integration-13f8lhq6i3p5i",
+      "prompt": "Quelle est une primitive de $f(x) = e^{3x}$ ?",
+      "choices": [
+        "3e^{3x}",
+        "e^{3x}",
+        "\\frac{1}{4}e^{4x}",
+        "\\frac{1}{3}e^{3x}"
+      ],
+      "correctIndex": 3,
+      "explanation": "La dérivée de $\\frac{1}{3}e^{3x}$ est $\\frac{3}{3}e^{3x} = e^{3x}$."
+    },
+    {
+      "id": "T-integration-16hyecgxpu48d",
+      "prompt": "Calcule $$\\int_{2}^{5} (2x + 2)\\,\\mathrm{d}x$$",
+      "choices": [
+        "8",
+        "27",
+        "35",
+        "48"
+      ],
+      "correctIndex": 1,
+      "explanation": "Primitive : $x^{2} + 2x$. On calcule $F(5) - F(2) = 27$."
+    },
+    {
+      "id": "T-integration-34wo5w5nfxo0u",
+      "prompt": "Calcule $$\\int_{0}^{4} 2x\\,\\mathrm{d}x$$",
+      "choices": [
+        "8",
+        "16",
+        "4",
+        "64"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une primitive de $2x$ est $x^{2}$ : $4^{2} - 0 = 16$."
+    },
+    {
+      "id": "T-integration-j6mvy3ngjiy3",
+      "prompt": "Quelle est une primitive de $f(x) = 4x^{3}$ ?",
+      "choices": [
+        "x^{3}",
+        "x^{4}",
+        "12x^{2}",
+        "4x^{4}"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une primitive de $x^{n}$ est $\\frac{x^{n+1}}{n+1}$ : $\\frac{4}{4}x^{4} = x^{4}$."
+    },
+    {
+      "id": "T-integration-1ml8iqure3tn9",
+      "prompt": "Quelle est une primitive de $f(x) = e^{6x}$ ?",
+      "choices": [
+        "\\frac{1}{7}e^{7x}",
+        "\\frac{1}{6}e^{6x}",
+        "6e^{6x}",
+        "e^{6x}"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dérivée de $\\frac{1}{6}e^{6x}$ est $\\frac{6}{6}e^{6x} = e^{6x}$."
+    },
+    {
+      "id": "T-integration-29lbhus72gvqo",
+      "prompt": "Calcule $$\\int_{2}^{7} (-6x - 2)\\,\\mathrm{d}x$$",
+      "choices": [
+        "-280",
+        "-161",
+        "-145",
+        "-32"
+      ],
+      "correctIndex": 2,
+      "explanation": "Primitive : $-3x^{2} - 2x$. On calcule $F(7) - F(2) = -145$."
+    },
+    {
+      "id": "T-integration-27587oin1ovsg",
+      "prompt": "Calcule $$\\int_{0}^{4} 3x^{2}\\,\\mathrm{d}x$$",
+      "choices": [
+        "256",
+        "16",
+        "64",
+        "48"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une primitive de $3x^{2}$ est $x^{3}$ : $4^{3} - 0 = 64$."
+    },
+    {
+      "id": "T-integration-10tv5owhoalso",
+      "prompt": "Quelle est une primitive de $f(x) = -7x^{6}$ ?",
+      "choices": [
+        "-7x^{7}",
+        "-x^{6}",
+        "-42x^{5}",
+        "-x^{7}"
+      ],
+      "correctIndex": 3,
+      "explanation": "Une primitive de $x^{n}$ est $\\frac{x^{n+1}}{n+1}$ : $\\frac{-7}{7}x^{7} = -x^{7}$."
+    },
+    {
+      "id": "T-integration-2axmkci6wmc4q",
+      "prompt": "Quelle est une primitive de $f(x) = e^{7x}$ ?",
+      "choices": [
+        "e^{7x}",
+        "\\frac{1}{7}e^{7x}",
+        "\\frac{1}{8}e^{8x}",
+        "7e^{7x}"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dérivée de $\\frac{1}{7}e^{7x}$ est $\\frac{7}{7}e^{7x} = e^{7x}$."
+    },
+    {
+      "id": "T-integration-2dgsru1mha3gr",
+      "prompt": "Calcule $$\\int_{3}^{5} (6x + 1)\\,\\mathrm{d}x$$",
+      "choices": [
+        "13",
+        "98",
+        "80",
+        "50"
+      ],
+      "correctIndex": 3,
+      "explanation": "Primitive : $3x^{2} + x$. On calcule $F(5) - F(3) = 50$."
+    },
+    {
+      "id": "T-integration-21quj513hto53",
+      "prompt": "Quelle est une primitive de $f(x) = 25x^{4}$ ?",
+      "choices": [
+        "5x^{4}",
+        "100x^{3}",
+        "5x^{5}",
+        "25x^{5}"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une primitive de $x^{n}$ est $\\frac{x^{n+1}}{n+1}$ : $\\frac{25}{5}x^{5} = 5x^{5}$."
+    }
+  ]
+}

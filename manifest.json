@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "contentVersion": 1,
+  "updatedAt": "2026-12-01",
+  "levels": [
+    {
+      "id": "6e",
+      "name": "6ème",
+      "shortName": "6e",
+      "cycle": "Collège",
+      "color": "orange"
+    },
+    {
+      "id": "5e",
+      "name": "5ème",
+      "shortName": "5e",
+      "cycle": "Collège",
+      "color": "pink"
+    },
+    {
+      "id": "4e",
+      "name": "4ème",
+      "shortName": "4e",
+      "cycle": "Collège",
+      "color": "purple"
+    },
+    {
+      "id": "3e",
+      "name": "3ème",
+      "shortName": "3e",
+      "cycle": "Collège",
+      "color": "indigo"
+    },
+    {
+      "id": "2de",
+      "name": "Seconde",
+      "shortName": "2de",
+      "cycle": "Lycée",
+      "color": "blue"
+    },
+    {
+      "id": "1re",
+      "name": "Première",
+      "shortName": "1re",
+      "cycle": "Lycée",
+      "color": "teal"
+    },
+    {
+      "id": "Tle",
+      "name": "Terminale",
+      "shortName": "Tle",
+      "cycle": "Lycée",
+      "color": "green"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "6-decimaux",
+      "level": "6e",
+      "title": "Nombres décimaux",
+      "subtitle": "Écriture, comparaison, calculs",
+      "symbol": "number",
+      "file": "chapters/6-decimaux.json"
+    },
+    {
+      "id": "6-fractions",
+      "level": "6e",
+      "title": "Fractions",
+      "subtitle": "Partage, égalité, quotient",
+      "symbol": "chart.pie",
+      "file": "chapters/6-fractions.json"
+    },
+    {
+      "id": "6-aires",
+      "level": "6e",
+      "title": "Périmètres et aires",
+      "subtitle": "Rectangle, triangle, cercle",
+      "symbol": "square.dashed",
+      "file": "chapters/6-aires.json"
+    },
+    {
+      "id": "6-proportionnalite",
+      "level": "6e",
+      "title": "Proportionnalité",
+      "subtitle": "Prix, pourcentages, vitesses",
+      "symbol": "percent",
+      "file": "chapters/6-proportionnalite.json"
+    },
+    {
+      "id": "5-relatifs",
+      "level": "5e",
+      "title": "Nombres relatifs",
+      "subtitle": "Addition, soustraction, comparaison",
+      "symbol": "plusminus",
+      "file": "chapters/5-relatifs.json"
+    },
+    {
+      "id": "5-priorites",
+      "level": "5e",
+      "title": "Priorités opératoires",
+      "subtitle": "Parenthèses, × avant +",
+      "symbol": "parentheses",
+      "file": "chapters/5-priorites.json"
+    },
+    {
+      "id": "5-litteral",
+      "level": "5e",
+      "title": "Calcul littéral",
+      "subtitle": "Substituer, réduire, développer",
+      "symbol": "x.squareroot",
+      "file": "chapters/5-litteral.json"
+    },
+    {
+      "id": "5-angles",
+      "level": "5e",
+      "title": "Angles et triangles",
+      "subtitle": "Somme des angles, triangles particuliers",
+      "symbol": "triangle",
+      "file": "chapters/5-angles.json"
+    },
+    {
+      "id": "4-puissances",
+      "level": "4e",
+      "title": "Puissances",
+      "subtitle": "Règles de calcul, écriture scientifique",
+      "symbol": "textformat.superscript",
+      "file": "chapters/4-puissances.json"
+    },
+    {
+      "id": "4-fractions",
+      "level": "4e",
+      "title": "Calculs avec des fractions",
+      "subtitle": "Somme, produit, quotient",
+      "symbol": "divide",
+      "file": "chapters/4-fractions.json"
+    },
+    {
+      "id": "4-equations",
+      "level": "4e",
+      "title": "Équations",
+      "subtitle": "Premier degré à une inconnue",
+      "symbol": "equal.square",
+      "file": "chapters/4-equations.json"
+    },
+    {
+      "id": "4-pythagore",
+      "level": "4e",
+      "title": "Théorème de Pythagore",
+      "subtitle": "Calculer une longueur",
+      "symbol": "triangle.righthalf.filled",
+      "file": "chapters/4-pythagore.json"
+    },
+    {
+      "id": "3-factorisation",
+      "level": "3e",
+      "title": "Développer et factoriser",
+      "subtitle": "Identités remarquables",
+      "symbol": "function",
+      "file": "chapters/3-factorisation.json"
+    },
+    {
+      "id": "3-affines",
+      "level": "3e",
+      "title": "Fonctions affines",
+      "subtitle": "Image, antécédent, coefficient directeur",
+      "symbol": "chart.line.uptrend.xyaxis",
+      "file": "chapters/3-affines.json"
+    },
+    {
+      "id": "3-trigo",
+      "level": "3e",
+      "title": "Trigonométrie",
+      "subtitle": "Cosinus, sinus, tangente",
+      "symbol": "angle",
+      "file": "chapters/3-trigo.json"
+    },
+    {
+      "id": "3-arithmetique",
+      "level": "3e",
+      "title": "Arithmétique",
+      "subtitle": "Nombres premiers, PGCD, décomposition",
+      "symbol": "number.square",
+      "file": "chapters/3-arithmetique.json"
+    },
+    {
+      "id": "2-intervalles",
+      "level": "2de",
+      "title": "Ensembles et intervalles",
+      "subtitle": "ℕ, ℤ, ℚ, ℝ et notations",
+      "symbol": "circle.grid.cross",
+      "file": "chapters/2-intervalles.json"
+    },
+    {
+      "id": "2-vecteurs",
+      "level": "2de",
+      "title": "Vecteurs",
+      "subtitle": "Coordonnées, somme, norme",
+      "symbol": "arrow.up.right",
+      "file": "chapters/2-vecteurs.json"
+    },
+    {
+      "id": "2-equations",
+      "level": "2de",
+      "title": "Équations et inéquations",
+      "subtitle": "Équation produit, inéquations",
+      "symbol": "lessthan.square",
+      "file": "chapters/2-equations.json"
+    },
+    {
+      "id": "2-fonctions",
+      "level": "2de",
+      "title": "Fonctions de référence",
+      "subtitle": "Carré, inverse, racine, cube",
+      "symbol": "point.topleft.down.to.point.bottomright.curvepath",
+      "file": "chapters/2-fonctions.json"
+    },
+    {
+      "id": "1-second-degre",
+      "level": "1re",
+      "title": "Second degré",
+      "subtitle": "Discriminant, racines, forme canonique",
+      "symbol": "chart.bar.xaxis",
+      "file": "chapters/1-second-degre.json"
+    },
+    {
+      "id": "1-derivation",
+      "level": "1re",
+      "title": "Dérivation",
+      "subtitle": "Fonctions dérivées, tangente",
+      "symbol": "waveform.path.ecg",
+      "file": "chapters/1-derivation.json"
+    },
+    {
+      "id": "1-suites",
+      "level": "1re",
+      "title": "Suites numériques",
+      "subtitle": "Arithmétiques et géométriques",
+      "symbol": "list.number",
+      "file": "chapters/1-suites.json"
+    },
+    {
+      "id": "1-produit-scalaire",
+      "level": "1re",
+      "title": "Produit scalaire",
+      "subtitle": "Coordonnées, orthogonalité",
+      "symbol": "arrow.up.and.down.and.arrow.left.and.right",
+      "file": "chapters/1-produit-scalaire.json"
+    },
+    {
+      "id": "1-exponentielle",
+      "level": "1re",
+      "title": "Fonction exponentielle",
+      "subtitle": "Propriétés algébriques, dérivée",
+      "symbol": "chart.line.uptrend.xyaxis.circle",
+      "file": "chapters/1-exponentielle.json"
+    },
+    {
+      "id": "T-limites",
+      "level": "Tle",
+      "title": "Limites de fonctions",
+      "subtitle": "Formes indéterminées, croissances comparées",
+      "symbol": "arrow.right.to.line",
+      "file": "chapters/T-limites.json"
+    },
+    {
+      "id": "T-logarithme",
+      "level": "Tle",
+      "title": "Logarithme népérien",
+      "subtitle": "Propriétés, équations, dérivée",
+      "symbol": "function",
+      "file": "chapters/T-logarithme.json"
+    },
+    {
+      "id": "T-integration",
+      "level": "Tle",
+      "title": "Intégration",
+      "subtitle": "Primitives et intégrales",
+      "symbol": "sum",
+      "file": "chapters/T-integration.json"
+    },
+    {
+      "id": "T-binomiale",
+      "level": "Tle",
+      "title": "Loi binomiale",
+      "subtitle": "Espérance, variance, probabilités",
+      "symbol": "dice",
+      "file": "chapters/T-binomiale.json"
+    }
+  ]
+}

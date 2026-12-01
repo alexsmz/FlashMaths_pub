@@ -1,0 +1,305 @@
+{
+  "chapterId": "1-suites",
+  "questions": [
+    {
+      "id": "1-suites-1bk1cojvsyg6d",
+      "prompt": "$u_{n+1} = 3u_n$ pour tout $n$. La suite $(u_n)$ est…",
+      "choices": [
+        "\\text{arithmétique de raison } 3",
+        "\\text{arithmétique de raison } 0",
+        "\\text{géométrique de raison } \\frac{1}{3}",
+        "\\text{géométrique de raison } 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "On passe d'un terme au suivant en multipliant par $3$ : suite géométrique de raison $q = 3$."
+    },
+    {
+      "id": "1-suites-1m3qvkw4mfygn",
+      "prompt": "$(u_n)$ est arithmétique avec $u_0 = -9$ et de raison $r = -3$. Calcule $u_{26}$.",
+      "choices": [
+        "-90",
+        "-84",
+        "-87",
+        "-78"
+      ],
+      "correctIndex": 2,
+      "explanation": "$u_n = u_0 + nr = -9 + 26 \\times (-3) = -87$."
+    },
+    {
+      "id": "1-suites-27lfge82zlabt",
+      "prompt": "$(u_n)$ est géométrique avec $u_0 = 2$ et de raison $q = -3$. Calcule $u_{4}$.",
+      "choices": [
+        "-24",
+        "-486",
+        "162",
+        "-54"
+      ],
+      "correctIndex": 2,
+      "explanation": "$u_n = u_0 \\times q^{n} = 2 \\times (-3)^{4} = 162$."
+    },
+    {
+      "id": "1-suites-3dz1pg1202vm7",
+      "prompt": "Calcule $1 + 2 + 3 + \\cdots + 12$.",
+      "choices": [
+        "144",
+        "156",
+        "78",
+        "66"
+      ],
+      "correctIndex": 2,
+      "explanation": "$1 + 2 + \\cdots + n = \\frac{n(n+1)}{2} = \\frac{12 \\times 13}{2} = 78$."
+    },
+    {
+      "id": "1-suites-2egtzzdzrthyy",
+      "prompt": "$u_n = -3n + 6$. Quelle est la raison de cette suite arithmétique ?",
+      "choices": [
+        "3",
+        "6",
+        "-2",
+        "-3"
+      ],
+      "correctIndex": 3,
+      "explanation": "$u_{n+1} - u_n = -3(n + 1) - -3n = -3$ : c'est la raison."
+    },
+    {
+      "id": "1-suites-2z6uew0xkxg0i",
+      "prompt": "$(u_n)$ est arithmétique avec $u_0 = -7$ et de raison $r = 1$. Calcule $u_{16}$.",
+      "choices": [
+        "9",
+        "10",
+        "16",
+        "8"
+      ],
+      "correctIndex": 0,
+      "explanation": "$u_n = u_0 + nr = -7 + 16 \\times 1 = 9$."
+    },
+    {
+      "id": "1-suites-3pqmcjfzlwwkb",
+      "prompt": "$(u_n)$ est géométrique avec $u_0 = 4$ et de raison $q = 2$. Calcule $u_{6}$.",
+      "choices": [
+        "256",
+        "128",
+        "512",
+        "48"
+      ],
+      "correctIndex": 0,
+      "explanation": "$u_n = u_0 \\times q^{n} = 4 \\times (2)^{6} = 256$."
+    },
+    {
+      "id": "1-suites-3w2nzbouo4kii",
+      "prompt": "Calcule $1 + 2 + 3 + \\cdots + 38$.",
+      "choices": [
+        "1444",
+        "703",
+        "741",
+        "1482"
+      ],
+      "correctIndex": 2,
+      "explanation": "$1 + 2 + \\cdots + n = \\frac{n(n+1)}{2} = \\frac{38 \\times 39}{2} = 741$."
+    },
+    {
+      "id": "1-suites-l63b3i7j1dch",
+      "prompt": "$u_n = -9n + 1$. Quelle est la raison de cette suite arithmétique ?",
+      "choices": [
+        "9",
+        "-8",
+        "-9",
+        "1"
+      ],
+      "correctIndex": 2,
+      "explanation": "$u_{n+1} - u_n = -9(n + 1) - -9n = -9$ : c'est la raison."
+    },
+    {
+      "id": "1-suites-1393pzbygabxb",
+      "prompt": "$(u_n)$ est arithmétique avec $u_0 = 11$ et de raison $r = -8$. Calcule $u_{17}$.",
+      "choices": [
+        "-117",
+        "-136",
+        "-133",
+        "-125"
+      ],
+      "correctIndex": 3,
+      "explanation": "$u_n = u_0 + nr = 11 + 17 \\times (-8) = -125$."
+    },
+    {
+      "id": "1-suites-288wo6gcgxj5i",
+      "prompt": "$(u_n)$ est géométrique avec $u_0 = 6$ et de raison $q = 4$. Calcule $u_{5}$.",
+      "choices": [
+        "120",
+        "6144",
+        "1536",
+        "24\\,576"
+      ],
+      "correctIndex": 1,
+      "explanation": "$u_n = u_0 \\times q^{n} = 6 \\times (4)^{5} = 6144$."
+    },
+    {
+      "id": "1-suites-2hnp37w9kayv6",
+      "prompt": "Calcule $1 + 2 + 3 + \\cdots + 103$.",
+      "choices": [
+        "5356",
+        "10\\,712",
+        "10\\,609",
+        "5253"
+      ],
+      "correctIndex": 0,
+      "explanation": "$1 + 2 + \\cdots + n = \\frac{n(n+1)}{2} = \\frac{103 \\times 104}{2} = 5356$."
+    },
+    {
+      "id": "1-suites-26dlpxtoo8xsj",
+      "prompt": "$u_n = 4n + 5$. Quelle est la raison de cette suite arithmétique ?",
+      "choices": [
+        "4",
+        "9",
+        "-4",
+        "5"
+      ],
+      "correctIndex": 0,
+      "explanation": "$u_{n+1} - u_n = 4(n + 1) - 4n = 4$ : c'est la raison."
+    },
+    {
+      "id": "1-suites-3zd8gcof5wuf",
+      "prompt": "$(u_n)$ est arithmétique avec $u_0 = -5$ et de raison $r = 7$. Calcule $u_{16}$.",
+      "choices": [
+        "114",
+        "112",
+        "107",
+        "100"
+      ],
+      "correctIndex": 2,
+      "explanation": "$u_n = u_0 + nr = -5 + 16 \\times 7 = 107$."
+    },
+    {
+      "id": "1-suites-34k4q7nefc7vp",
+      "prompt": "$(u_n)$ est géométrique avec $u_0 = 8$ et de raison $q = 4$. Calcule $u_{3}$.",
+      "choices": [
+        "96",
+        "512",
+        "2048",
+        "128"
+      ],
+      "correctIndex": 1,
+      "explanation": "$u_n = u_0 \\times q^{n} = 8 \\times (4)^{3} = 512$."
+    },
+    {
+      "id": "1-suites-2z49d0v5nw5z8",
+      "prompt": "Calcule $1 + 2 + 3 + \\cdots + 148$.",
+      "choices": [
+        "22\\,052",
+        "10\\,878",
+        "11\\,026",
+        "21\\,904"
+      ],
+      "correctIndex": 2,
+      "explanation": "$1 + 2 + \\cdots + n = \\frac{n(n+1)}{2} = \\frac{148 \\times 149}{2} = 11\\,026$."
+    },
+    {
+      "id": "1-suites-gzpezgdnjcs1",
+      "prompt": "$u_n = 5n - 7$. Quelle est la raison de cette suite arithmétique ?",
+      "choices": [
+        "5",
+        "-2",
+        "-7",
+        "-5"
+      ],
+      "correctIndex": 0,
+      "explanation": "$u_{n+1} - u_n = 5(n + 1) - 5n = 5$ : c'est la raison."
+    },
+    {
+      "id": "1-suites-3cmakzg0e8k80",
+      "prompt": "$(u_n)$ est arithmétique avec $u_0 = 9$ et de raison $r = 8$. Calcule $u_{22}$.",
+      "choices": [
+        "177",
+        "176",
+        "193",
+        "185"
+      ],
+      "correctIndex": 3,
+      "explanation": "$u_n = u_0 + nr = 9 + 22 \\times 8 = 185$."
+    },
+    {
+      "id": "1-suites-2hsu1kq3g05ov",
+      "prompt": "$(u_n)$ est géométrique avec $u_0 = 9$ et de raison $q = 3$. Calcule $u_{2}$.",
+      "choices": [
+        "27",
+        "54",
+        "81",
+        "243"
+      ],
+      "correctIndex": 2,
+      "explanation": "$u_n = u_0 \\times q^{n} = 9 \\times (3)^{2} = 81$."
+    },
+    {
+      "id": "1-suites-v9vh64zr0gci",
+      "prompt": "Calcule $1 + 2 + 3 + \\cdots + 123$.",
+      "choices": [
+        "15\\,129",
+        "7626",
+        "15\\,252",
+        "7503"
+      ],
+      "correctIndex": 1,
+      "explanation": "$1 + 2 + \\cdots + n = \\frac{n(n+1)}{2} = \\frac{123 \\times 124}{2} = 7626$."
+    },
+    {
+      "id": "1-suites-25hrlt5ce0sgl",
+      "prompt": "$u_n = 2n + 12$. Quelle est la raison de cette suite arithmétique ?",
+      "choices": [
+        "-2",
+        "12",
+        "14",
+        "2"
+      ],
+      "correctIndex": 3,
+      "explanation": "$u_{n+1} - u_n = 2(n + 1) - 2n = 2$ : c'est la raison."
+    },
+    {
+      "id": "1-suites-dzc3e1dkqd32",
+      "prompt": "$(u_n)$ est arithmétique avec $u_0 = 1$ et de raison $r = -1$. Calcule $u_{24}$.",
+      "choices": [
+        "-21",
+        "-24",
+        "-22",
+        "-23"
+      ],
+      "correctIndex": 3,
+      "explanation": "$u_n = u_0 + nr = 1 + 24 \\times (-1) = -23$."
+    },
+    {
+      "id": "1-suites-1jaywh9bxdvoj",
+      "prompt": "$(u_n)$ est géométrique avec $u_0 = 1$ et de raison $q = -2$. Calcule $u_{4}$.",
+      "choices": [
+        "-7",
+        "-8",
+        "16",
+        "-32"
+      ],
+      "correctIndex": 2,
+      "explanation": "$u_n = u_0 \\times q^{n} = 1 \\times (-2)^{4} = 16$."
+    },
+    {
+      "id": "1-suites-2bcyw7u126a6b",
+      "prompt": "Calcule $1 + 2 + 3 + \\cdots + 124$.",
+      "choices": [
+        "7626",
+        "7750",
+        "15\\,500",
+        "15\\,376"
+      ],
+      "correctIndex": 1,
+      "explanation": "$1 + 2 + \\cdots + n = \\frac{n(n+1)}{2} = \\frac{124 \\times 125}{2} = 7750$."
+    },
+    {
+      "id": "1-suites-2sqx2ip4qnqhb",
+      "prompt": "$u_n = 3n - 9$. Quelle est la raison de cette suite arithmétique ?",
+      "choices": [
+        "3",
+        "-6",
+        "-3",
+        "-9"
+      ],
+      "correctIndex": 0,
+      "explanation": "$u_{n+1} - u_n = 3(n + 1) - 3n = 3$ : c'est la raison."
+    }
+  ]
+}

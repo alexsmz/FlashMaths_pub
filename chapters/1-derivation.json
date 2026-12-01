@@ -1,0 +1,305 @@
+{
+  "chapterId": "1-derivation",
+  "questions": [
+    {
+      "id": "1-derivation-1i93esh27rpkb",
+      "prompt": "Quelle est la dérivée de $f(x) = \\sqrt{x}$ sur $]0\\,;\\,+\\infty[$ ?",
+      "choices": [
+        "\\frac{1}{2\\sqrt{x}}",
+        "2\\sqrt{x}",
+        "\\frac{1}{\\sqrt{x}}",
+        "\\frac{\\sqrt{x}}{2}"
+      ],
+      "correctIndex": 0,
+      "explanation": "Formule du cours : $(\\sqrt{x})' = \\frac{1}{2\\sqrt{x}}$."
+    },
+    {
+      "id": "1-derivation-35lct6pjnjpf5",
+      "prompt": "Quelle est la dérivée de $f(x) = \\frac{1}{x}$ ?",
+      "choices": [
+        "\\frac{1}{x^{2}}",
+        "-\\frac{1}{x^{2}}",
+        "-\\frac{1}{x}",
+        "\\ln x"
+      ],
+      "correctIndex": 1,
+      "explanation": "$\\left(\\frac{1}{x}\\right)' = -\\frac{1}{x^{2}}$ pour $x \\neq 0$."
+    },
+    {
+      "id": "1-derivation-27yb78snp261d",
+      "prompt": "Dérive $f(x) = 8x^{7}$.",
+      "choices": [
+        "48x^{6}",
+        "8x^{6}",
+        "56x^{7}",
+        "56x^{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$(x^{n})' = n x^{n-1}$ : $f'(x) = 7 \\times 8\\,x^{6} = 56x^{6}$."
+    },
+    {
+      "id": "1-derivation-1cevfw6mdduex",
+      "prompt": "Dérive $f(x) = x^{3} + 6x^{2} + 5x - 2$.",
+      "choices": [
+        "3x^{2} + 12x",
+        "3x^{2} + 12x + 5",
+        "3x^{3} + 12x^{2} + 5x",
+        "x^{2} + 6x + 5"
+      ],
+      "correctIndex": 1,
+      "explanation": "On dérive terme à terme ; la constante disparaît : $f'(x) = 3x^{2} + 12x + 5$."
+    },
+    {
+      "id": "1-derivation-ws4ebd7wz2qu",
+      "prompt": "Soit $f(x) = -4x^{2} + x + 3$. Calcule $f'(-2)$.",
+      "choices": [
+        "17",
+        "-7",
+        "-15",
+        "9"
+      ],
+      "correctIndex": 0,
+      "explanation": "$f'(x) = -8x + 1$ donc $f'(-2) = 17$."
+    },
+    {
+      "id": "1-derivation-3qk8uxohfv5hg",
+      "prompt": "Équation de la tangente à $y = -x^{2} + x$ au point d'abscisse $1$ ?",
+      "choices": [
+        "y = -x",
+        "y = -1",
+        "y = -x - 1",
+        "y = -x + 1"
+      ],
+      "correctIndex": 3,
+      "explanation": "$y = f'(a)(x - a) + f(a)$ avec $f(1) = 0$ et $f'(1) = -1$."
+    },
+    {
+      "id": "1-derivation-xkc9rvoel2ix",
+      "prompt": "Dérive $f(x) = -7x^{2}$.",
+      "choices": [
+        "-7x",
+        "-14x",
+        "-14x^{3}",
+        "-14x^{2}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(x^{n})' = n x^{n-1}$ : $f'(x) = 2 \\times (-7)\\,x^{1} = -14x$."
+    },
+    {
+      "id": "1-derivation-3au5n9azp0l9k",
+      "prompt": "Dérive $f(x) = -2x^{3} + 6x^{2} - 9x + 2$.",
+      "choices": [
+        "-2x^{2} + 6x - 9",
+        "-6x^{2} + 12x - 9",
+        "-6x^{2} + 12x",
+        "-6x^{3} + 12x^{2} - 9x"
+      ],
+      "correctIndex": 1,
+      "explanation": "On dérive terme à terme ; la constante disparaît : $f'(x) = -6x^{2} + 12x - 9$."
+    },
+    {
+      "id": "1-derivation-uyri46ily0tl",
+      "prompt": "Soit $f(x) = -2x^{2} + 5x - 7$. Calcule $f'(-2)$.",
+      "choices": [
+        "9",
+        "13",
+        "-25",
+        "1"
+      ],
+      "correctIndex": 1,
+      "explanation": "$f'(x) = -4x + 5$ donc $f'(-2) = 13$."
+    },
+    {
+      "id": "1-derivation-32l4kk8stprai",
+      "prompt": "Équation de la tangente à $y = x^{2} + 5x$ au point d'abscisse $-2$ ?",
+      "choices": [
+        "y = x - 4",
+        "y = -6x + 1",
+        "y = x - 6",
+        "y = x + 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "$y = f'(a)(x - a) + f(a)$ avec $f(-2) = -6$ et $f'(-2) = 1$."
+    },
+    {
+      "id": "1-derivation-3qb5gu8d6eddq",
+      "prompt": "Dérive $f(x) = -7x^{7}$.",
+      "choices": [
+        "-49x^{7}",
+        "-7x^{6}",
+        "-42x^{6}",
+        "-49x^{6}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$(x^{n})' = n x^{n-1}$ : $f'(x) = 7 \\times (-7)\\,x^{6} = -49x^{6}$."
+    },
+    {
+      "id": "1-derivation-3cqgfig3ctic6",
+      "prompt": "Dérive $f(x) = -2x^{3} - 3x^{2} + 6x + 4$.",
+      "choices": [
+        "-6x^{2} - 6x + 6",
+        "-6x^{3} - 6x^{2} + 6x",
+        "-2x^{2} - 3x + 6",
+        "-6x^{2} - 6x"
+      ],
+      "correctIndex": 0,
+      "explanation": "On dérive terme à terme ; la constante disparaît : $f'(x) = -6x^{2} - 6x + 6$."
+    },
+    {
+      "id": "1-derivation-bzbrha9s2rjg",
+      "prompt": "Soit $f(x) = -5x^{2} + 4x - 7$. Calcule $f'(1)$.",
+      "choices": [
+        "-6",
+        "-5",
+        "-1",
+        "-8"
+      ],
+      "correctIndex": 0,
+      "explanation": "$f'(x) = -10x + 4$ donc $f'(1) = -6$."
+    },
+    {
+      "id": "1-derivation-3kjf0y0986jwr",
+      "prompt": "Équation de la tangente à $y = -3x^{2} + 6x$ au point d'abscisse $-3$ ?",
+      "choices": [
+        "y = 24x + 27",
+        "y = 24x - 45",
+        "y = -45x + 24",
+        "y = 24x - 27"
+      ],
+      "correctIndex": 0,
+      "explanation": "$y = f'(a)(x - a) + f(a)$ avec $f(-3) = -45$ et $f'(-3) = 24$."
+    },
+    {
+      "id": "1-derivation-olij9td93jsp",
+      "prompt": "Dérive $f(x) = 3x^{5}$.",
+      "choices": [
+        "12x^{4}",
+        "15x^{4}",
+        "3x^{4}",
+        "15x^{5}"
+      ],
+      "correctIndex": 1,
+      "explanation": "$(x^{n})' = n x^{n-1}$ : $f'(x) = 5 \\times 3\\,x^{4} = 15x^{4}$."
+    },
+    {
+      "id": "1-derivation-24aav36e4os5g",
+      "prompt": "Dérive $f(x) = 3x^{3} + 2x^{2} - 8x - 9$.",
+      "choices": [
+        "3x^{2} + 2x - 8",
+        "9x^{2} + 4x - 8",
+        "9x^{3} + 4x^{2} - 8x",
+        "9x^{2} + 4x"
+      ],
+      "correctIndex": 1,
+      "explanation": "On dérive terme à terme ; la constante disparaît : $f'(x) = 9x^{2} + 4x - 8$."
+    },
+    {
+      "id": "1-derivation-2d72rbct8y1s8",
+      "prompt": "Soit $f(x) = -4x^{2} + 2x - 4$. Calcule $f'(1)$.",
+      "choices": [
+        "-6",
+        "-2",
+        "-5",
+        "-7"
+      ],
+      "correctIndex": 0,
+      "explanation": "$f'(x) = -8x + 2$ donc $f'(1) = -6$."
+    },
+    {
+      "id": "1-derivation-usow8ndq1r5g",
+      "prompt": "Équation de la tangente à $y = -3x^{2} - 5x$ au point d'abscisse $1$ ?",
+      "choices": [
+        "y = -8x - 11",
+        "y = -11x - 3",
+        "y = -11x - 8",
+        "y = -11x + 3"
+      ],
+      "correctIndex": 3,
+      "explanation": "$y = f'(a)(x - a) + f(a)$ avec $f(1) = -8$ et $f'(1) = -11$."
+    },
+    {
+      "id": "1-derivation-enauddlpwbtk",
+      "prompt": "Dérive $f(x) = 9x^{6}$.",
+      "choices": [
+        "54x^{6}",
+        "45x^{5}",
+        "9x^{5}",
+        "54x^{5}"
+      ],
+      "correctIndex": 3,
+      "explanation": "$(x^{n})' = n x^{n-1}$ : $f'(x) = 6 \\times 9\\,x^{5} = 54x^{5}$."
+    },
+    {
+      "id": "1-derivation-22xypi5kmevry",
+      "prompt": "Dérive $f(x) = x^{3} + 3x^{2} - 8x + 7$.",
+      "choices": [
+        "x^{2} + 3x - 8",
+        "3x^{3} + 6x^{2} - 8x",
+        "3x^{2} + 6x",
+        "3x^{2} + 6x - 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "On dérive terme à terme ; la constante disparaît : $f'(x) = 3x^{2} + 6x - 8$."
+    },
+    {
+      "id": "1-derivation-2d2dl7s958a4n",
+      "prompt": "Soit $f(x) = -2x^{2} - x + 8$. Calcule $f'(5)$.",
+      "choices": [
+        "-47",
+        "-5",
+        "-11",
+        "-21"
+      ],
+      "correctIndex": 3,
+      "explanation": "$f'(x) = -4x - 1$ donc $f'(5) = -21$."
+    },
+    {
+      "id": "1-derivation-1e1glak2ihwcp",
+      "prompt": "Équation de la tangente à $y = 2x^{2} + 2x$ au point d'abscisse $2$ ?",
+      "choices": [
+        "y = 12x + 10",
+        "y = 10x + 12",
+        "y = 10x + 8",
+        "y = 10x - 8"
+      ],
+      "correctIndex": 3,
+      "explanation": "$y = f'(a)(x - a) + f(a)$ avec $f(2) = 12$ et $f'(2) = 10$."
+    },
+    {
+      "id": "1-derivation-an0pkwyb7pnn",
+      "prompt": "Dérive $f(x) = 4x^{4}$.",
+      "choices": [
+        "16x^{3}",
+        "4x^{3}",
+        "16x^{4}",
+        "12x^{3}"
+      ],
+      "correctIndex": 0,
+      "explanation": "$(x^{n})' = n x^{n-1}$ : $f'(x) = 4 \\times 4\\,x^{3} = 16x^{3}$."
+    },
+    {
+      "id": "1-derivation-2fnz9r3xa1k8w",
+      "prompt": "Dérive $f(x) = -x^{3} - x^{2} - x + 9$.",
+      "choices": [
+        "-3x^{2} - 2x - 1",
+        "-3x^{2} - 2x",
+        "-x^{2} - x - 1",
+        "-3x^{3} - 2x^{2} - x"
+      ],
+      "correctIndex": 0,
+      "explanation": "On dérive terme à terme ; la constante disparaît : $f'(x) = -3x^{2} - 2x - 1$."
+    },
+    {
+      "id": "1-derivation-1eyujs3l4agxp",
+      "prompt": "Soit $f(x) = -5x^{2} - 6x - 4$. Calcule $f'(-1)$.",
+      "choices": [
+        "4",
+        "-1",
+        "-16",
+        "-3"
+      ],
+      "correctIndex": 0,
+      "explanation": "$f'(x) = -10x - 6$ donc $f'(-1) = 4$."
+    }
+  ]
+}
