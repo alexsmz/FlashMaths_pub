@@ -2,204 +2,21 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
   <meta name="description" content="Politique de confidentialité de FlashMaths, application iOS et iPadOS de révision en mathématiques. Aucune donnée personnelle n’est collectée.">
   <title>Confidentialité — FlashMaths</title>
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f5f2ea;
-      --bg-card: #fffcf6;
-      --ink: #1c1915;
-      --muted: #5c564c;
-      --line: #e4ddd0;
-      --accent: #8a3b12;
-      --accent-soft: #f3e4d4;
-      --link: #1e4a8a;
-      --link-hover: #0f2d5c;
-      --shadow: 0 1px 2px rgba(28, 25, 21, 0.04), 0 10px 28px rgba(28, 25, 21, 0.06);
-      --radius: 18px;
-      --max: 44rem;
-      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
-      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", Times, serif;
-      --mono: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #141210;
-        --bg-card: #1e1b18;
-        --ink: #f4efe6;
-        --muted: #b4ab9f;
-        --line: #3a342c;
-        --accent: #f0b27a;
-        --accent-soft: #2a2118;
-        --link: #9ec0f0;
-        --link-hover: #d6e6fb;
-        --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.28);
-      }
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--sans);
-      font-size: 1.0625rem;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-    }
-    a { color: var(--link); text-underline-offset: 0.18em; }
-    a:hover { color: var(--link-hover); }
-    a:focus-visible, button:focus-visible {
-      outline: 3px solid var(--accent);
-      outline-offset: 3px;
-    }
-    .skip {
-      position: absolute;
-      left: 1rem;
-      top: -4rem;
-      background: var(--bg-card);
-      color: var(--ink);
-      padding: 0.6rem 1rem;
-      border-radius: 8px;
-      z-index: 10;
-    }
-    .skip:focus { top: 1rem; }
-    header {
-      border-bottom: 1px solid var(--line);
-    }
-    .bar, footer .inner, main {
-      width: min(var(--max), calc(100% - 2.5rem));
-      margin-inline: auto;
-    }
-    .bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      padding: 1.15rem 0;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 0.7rem;
-      color: inherit;
-      text-decoration: none;
-      font-family: var(--serif);
-      font-size: 1.2rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-    }
-    .mark {
-      display: block;
-      width: 1.85rem;
-      height: 1.85rem;
-      border-radius: 0;
-      flex: 0 0 auto;
-    }
-    nav {
-      display: flex;
-      gap: 1.15rem;
-      flex-wrap: wrap;
-      font-size: 0.95rem;
-    }
-    nav a { color: var(--muted); text-decoration: none; }
-    nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
-    nav a[aria-current="page"] { font-weight: 600; }
-    main { padding: 2.75rem 0 4.5rem; }
-    .kicker {
-      color: var(--accent);
-      font-size: 0.8rem;
-      font-weight: 650;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin: 0 0 0.7rem;
-    }
-    h1 {
-      font-family: var(--serif);
-      font-size: clamp(2rem, 5vw, 2.75rem);
-      font-weight: 600;
-      letter-spacing: -0.03em;
-      line-height: 1.15;
-      margin: 0 0 0.75rem;
-    }
-    .lede { color: var(--muted); font-size: 1.12rem; margin: 0 0 1.4rem; }
-    .meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem 1.25rem;
-      color: var(--muted);
-      font-size: 0.92rem;
-      padding-bottom: 1.75rem;
-      margin-bottom: 2rem;
-      border-bottom: 1px solid var(--line);
-    }
-    h2 {
-      font-family: var(--serif);
-      font-size: 1.45rem;
-      font-weight: 600;
-      letter-spacing: -0.02em;
-      margin: 2.4rem 0 0.7rem;
-    }
-    h3 {
-      font-size: 1.05rem;
-      margin: 1.4rem 0 0.4rem;
-    }
-    p, li { overflow-wrap: break-word; }
-    p { margin: 0 0 1rem; }
-    ul { margin: 0 0 1.1rem; padding-left: 1.2rem; }
-    li { margin: 0.3rem 0; }
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 1.2rem 1.3rem;
-      box-shadow: var(--shadow);
-      margin: 0 0 1.5rem;
-    }
-    .card p:last-child { margin-bottom: 0; }
-    .en {
-      margin-top: 3.2rem;
-      padding-top: 2rem;
-      border-top: 1px solid var(--line);
-    }
-    .en h2 { margin-top: 0; }
-    footer {
-      border-top: 1px solid var(--line);
-      padding: 1.6rem 0 2.2rem;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-    footer .inner {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 0.75rem 1.5rem;
-    }
-    footer a { color: var(--muted); }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-    }
-    @media (max-width: 640px) {
-      .bar { flex-direction: column; align-items: flex-start; }
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
-  <header>
-    <div class="bar">
-      <a class="brand" href="index.html">
-        <img class="mark" src="icon.png" alt="FlashMaths" width="30" height="30">
-        FlashMaths
-      </a>
+  <header class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html"><img src="icon.png" alt="" width="26" height="26"><span>FlashMaths</span></a>
       <nav aria-label="Rubriques">
         <a href="index.html">Accueil</a>
         <a href="support.html">Assistance</a>
@@ -207,89 +24,118 @@
       </nav>
     </div>
   </header>
+
   <main id="contenu">
-    <p class="kicker">Politique de confidentialité</p>
-    <h1>Vos données restent sur votre appareil</h1>
-    <p class="lede">FlashMaths ne collecte aucune donnée personnelle. Pas de compte, pas de publicité, pas de suivi, pas d’outil d’analyse. Cette page décrit précisément ce que l’application fait — et surtout ce qu’elle ne fait pas.</p>
-    <div class="meta">
-      <span>Entrée en vigueur&nbsp;: 2 décembre 2026</span>
-      <span>Éditeur&nbsp;: Alexandre Stelmaszyk</span>
-      <span>Application iOS et iPadOS</span>
-    </div>
+    <section class="hero">
+      <p class="eyebrow">Politique de confidentialité</p>
+      <h1 class="title">Vos données restent sur votre appareil</h1>
+      <p class="lede">FlashMaths ne collecte aucune donnée personnelle. Pas de compte, pas de publicité, pas de suivi, pas d’outil d’analyse. Cette page décrit précisément ce que l’application fait — et surtout ce qu’elle ne fait pas.</p>
+      <ul class="chips">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Aucune donnée collectée</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Aucun compte</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>100&nbsp;% sur l’appareil</li>
+      </ul>
+      <p class="legal-meta"><span>Entrée en vigueur&nbsp;: 2 décembre 2026</span><span>Éditeur&nbsp;: Alexandre Stelmaszyk</span><span>Application iOS et iPadOS</span></p>
+    </section>
 
-    <div class="card">
-      <p><strong>En une phrase.</strong> FlashMaths n’envoie à son éditeur ni profil, ni progression, ni photo, ni code PIN. Tout est enregistré localement sur l’appareil, à l’exception d’un téléchargement facultatif, en lecture seule, de fichiers éducatifs statiques (questions de maths).</p>
-    </div>
+    <div class="read">
+      <div class="summary-card">
+        <p><strong>En une phrase.</strong> FlashMaths n’envoie à son éditeur ni profil, ni progression, ni photo, ni code PIN. Tout est enregistré localement sur l’appareil, à l’exception d’un téléchargement facultatif, en lecture seule, de fichiers éducatifs statiques (questions de maths).</p>
+      </div>
 
-    <h2>1. Éditeur et contact</h2>
-    <p>L’application <strong>FlashMaths</strong> est éditée par <strong>Alexandre Stelmaszyk</strong>. Pour toute question relative à cette politique ou à vos données, écrivez à&nbsp;: <a href="mailto:alexstelmz@gmail.com">alexstelmz@gmail.com</a>.</p>
-    <p>Cette adresse n’est utilisée que pour répondre à vos messages&nbsp;: FlashMaths ne constitue pas de fichier marketing et n’envoie pas de courrier non sollicité.</p>
+    <section id="s1">
+      <h2>1. Éditeur et contact</h2>
+      <p>L’application <strong>FlashMaths</strong> est éditée par <strong>Alexandre Stelmaszyk</strong>. Pour toute question relative à cette politique ou à vos données, écrivez à&nbsp;: <a href="mailto:alexstelmz@gmail.com">alexstelmz@gmail.com</a>.</p>
+      <p>Cette adresse n’est utilisée que pour répondre à vos messages&nbsp;: FlashMaths ne constitue pas de fichier marketing et n’envoie pas de courrier non sollicité.</p>
+    </section>
 
-    <h2>2. Données collectées</h2>
-    <p><strong>Nous ne collectons aucune donnée depuis cette application.</strong> C’est également la réponse donnée au questionnaire de confidentialité d’Apple (étiquettes de confidentialité / App Privacy)&nbsp;: «&nbsp;Non, nous ne collectons pas de données depuis cette app&nbsp;» (<span lang="en">Data Not Collected</span>).</p>
-    <p>En particulier, FlashMaths ne collecte pas&nbsp;:</p>
-    <ul>
-      <li>d’identifiants de compte, d’adresse e-mail ou de nom complet (aucun compte n’est créé)&nbsp;;</li>
-      <li>de localisation, de contacts, de journal d’appels ou de fichiers de l’appareil autres que la photo de profil éventuellement choisie, conservée uniquement en local&nbsp;;</li>
-      <li>d’identifiants publicitaires, de données de suivi inter-apps ou de mesure d’audience&nbsp;;</li>
-      <li>de la progression, des statistiques, des séries ou des réponses aux exercices&nbsp;;</li>
-      <li>du code PIN du contrôle parental, ni des réglages de Temps d’écran.</li>
-    </ul>
-    <p>L’application ne contient ni publicité, ni kit d’analyse, ni outil de suivi.</p>
+    <section id="s2">
+      <h2>2. Données collectées</h2>
+      <p><strong>Nous ne collectons aucune donnée depuis cette application.</strong> C’est également la réponse donnée au questionnaire de confidentialité d’Apple (étiquettes de confidentialité / App Privacy)&nbsp;: «&nbsp;Non, nous ne collectons pas de données depuis cette app&nbsp;» (<span lang="en">Data Not Collected</span>).</p>
+      <p>En particulier, FlashMaths ne collecte pas&nbsp;:</p>
+      <ul>
+        <li>d’identifiants de compte, d’adresse e-mail ou de nom complet (aucun compte n’est créé)&nbsp;;</li>
+        <li>de localisation, de contacts, de journal d’appels ou de fichiers de l’appareil autres que la photo de profil éventuellement choisie, conservée uniquement en local&nbsp;;</li>
+        <li>d’identifiants publicitaires, de données de suivi inter-apps ou de mesure d’audience&nbsp;;</li>
+        <li>de la progression, des statistiques, des séries ou des réponses aux exercices&nbsp;;</li>
+        <li>du code PIN du contrôle parental, ni des réglages de Temps d’écran.</li>
+      </ul>
+      <p>L’application ne contient ni publicité, ni kit d’analyse, ni outil de suivi.</p>
+    </section>
 
-    <h2>3. Stockage local uniquement</h2>
-    <p>Les informations nécessaires au fonctionnement de FlashMaths restent sur l’appareil&nbsp;:</p>
-    <ul>
-      <li>le profil créé au premier lancement (par exemple un prénom ou un pseudo, le niveau scolaire, et éventuellement une photo)&nbsp;;</li>
-      <li>la progression, les statistiques, les séries et la révision des erreurs&nbsp;;</li>
-      <li>les préférences et le paramétrage du contrôle parental (chapitres autorisés, verrouillage des réglages, objectif quotidien)&nbsp;;</li>
-      <li>le code PIN du contrôle parental, enregistré dans le <strong>trousseau iOS</strong> (Keychain) de l’appareil, et nulle part ailleurs.</li>
-    </ul>
-    <p>L’application et ses extensions (moniteur d’activité et configuration de l’écran de restriction) peuvent partager ces informations <em>localement</em> sur l’appareil, afin que le contrôle parental fonctionne. Rien n’est transmis à l’éditeur.</p>
-    <p>Vous pouvez effacer ces informations en les réinitialisant dans l’application, lorsque cette option est proposée, ou en supprimant l’app. Attention&nbsp;: sur iOS, une donnée enregistrée dans le trousseau peut parfois subsister après la suppression de l’application et réapparaître en cas de réinstallation sur le même appareil. Le code PIN n’est pas récupérable à distance, car l’éditeur n’y a jamais accès.</p>
+    <section id="s3">
+      <h2>3. Stockage local uniquement</h2>
+      <p>Les informations nécessaires au fonctionnement de FlashMaths restent sur l’appareil&nbsp;:</p>
+      <ul>
+        <li>le profil créé au premier lancement (par exemple un prénom ou un pseudo, le niveau scolaire, et éventuellement une photo)&nbsp;;</li>
+        <li>la progression, les statistiques, les séries et la révision des erreurs&nbsp;;</li>
+        <li>les préférences et le paramétrage du contrôle parental (chapitres autorisés, verrouillage des réglages, objectif quotidien)&nbsp;;</li>
+        <li>le code PIN du contrôle parental, enregistré dans le <strong>trousseau iOS</strong> (Keychain) de l’appareil, et nulle part ailleurs.</li>
+      </ul>
+      <p>L’application et ses extensions (moniteur d’activité et configuration de l’écran de restriction) peuvent partager ces informations <em>localement</em> sur l’appareil, afin que le contrôle parental fonctionne. Rien n’est transmis à l’éditeur.</p>
+      <p>Vous pouvez effacer ces informations en les réinitialisant dans l’application, lorsque cette option est proposée, ou en supprimant l’app. Attention&nbsp;: sur iOS, une donnée enregistrée dans le trousseau peut parfois subsister après la suppression de l’application et réapparaître en cas de réinstallation sur le même appareil. Le code PIN n’est pas récupérable à distance, car l’éditeur n’y a jamais accès.</p>
+    </section>
 
-    <h2>4. Appareil photo (autorisation facultative)</h2>
-    <p>FlashMaths peut demander l’accès à l’appareil photo uniquement pour vous permettre d’ajouter une <strong>photo de profil</strong>. Cette photo reste sur l’appareil&nbsp;; elle n’est ni transférée, ni utilisée à d’autres fins.</p>
-    <p>Cette autorisation est entièrement facultative. Si vous la refusez, l’application reste utilisable normalement, simplement sans photo de profil prise par l’appareil photo. Vous pouvez modifier ce choix à tout moment dans Réglages iOS.</p>
+    <section id="s4">
+      <h2>4. Appareil photo (autorisation facultative)</h2>
+      <p>FlashMaths peut demander l’accès à l’appareil photo uniquement pour vous permettre d’ajouter une <strong>photo de profil</strong>. Cette photo reste sur l’appareil&nbsp;; elle n’est ni transférée, ni utilisée à d’autres fins.</p>
+      <p>Cette autorisation est entièrement facultative. Si vous la refusez, l’application reste utilisable normalement, simplement sans photo de profil prise par l’appareil photo. Vous pouvez modifier ce choix à tout moment dans Réglages iOS.</p>
+    </section>
 
-    <h2>5. Contrôle parental, Temps d’écran et Family Controls</h2>
-    <p>FlashMaths propose un contrôle parental optionnel, protégé par un code PIN de 4 à 6 chiffres. Un parent ou un responsable peut&nbsp;:</p>
-    <ul>
-      <li>restreindre l’accès aux chapitres autorisés&nbsp;;</li>
-      <li>verrouiller les réglages de l’application&nbsp;;</li>
-      <li>s’appuyer sur les API <strong>Family Controls</strong> et sur <strong>Temps d’écran</strong> d’Apple pour bloquer d’autres applications et Safari jusqu’à ce qu’un objectif quotidien de bonnes réponses soit atteint&nbsp;;</li>
-      <li>empêcher la suppression de l’application tant que cette protection est active.</li>
-    </ul>
-    <p>Ces fonctions s’exécutent <strong>localement</strong> sur l’appareil, dans le cadre prévu par Apple (y compris, le cas échéant, le partage familial). FlashMaths n’envoie pas à l’éditeur le PIN, les applications bloquées, les horaires, ni l’objectif fixé. L’autorisation système d’Apple s’affiche au moment de l’activation&nbsp;; sans cette autorisation, les fonctions de Temps d’écran ne sont pas activées.</p>
+    <section id="s5">
+      <h2>5. Contrôle parental, Temps d’écran et Family Controls</h2>
+      <p>FlashMaths propose un contrôle parental optionnel, protégé par un code PIN de 4 à 6 chiffres. Un parent ou un responsable peut&nbsp;:</p>
+      <ul>
+        <li>restreindre l’accès aux chapitres autorisés&nbsp;;</li>
+        <li>verrouiller les réglages de l’application&nbsp;;</li>
+        <li>s’appuyer sur les API <strong>Family Controls</strong> et sur <strong>Temps d’écran</strong> d’Apple pour bloquer d’autres applications et Safari jusqu’à ce qu’un objectif quotidien de bonnes réponses soit atteint&nbsp;;</li>
+        <li>empêcher la suppression de l’application tant que cette protection est active.</li>
+      </ul>
+      <p>Ces fonctions s’exécutent <strong>localement</strong> sur l’appareil, dans le cadre prévu par Apple (y compris, le cas échéant, le partage familial). FlashMaths n’envoie pas à l’éditeur le PIN, les applications bloquées, les horaires, ni l’objectif fixé. L’autorisation système d’Apple s’affiche au moment de l’activation&nbsp;; sans cette autorisation, les fonctions de Temps d’écran ne sont pas activées.</p>
+    </section>
 
-    <h2>6. Réseau&nbsp;: synchronisation des questions en lecture seule</h2>
-    <p>FlashMaths embarque déjà une banque de questions et fonctionne hors ligne. De façon occasionnelle, l’application peut télécharger, en <strong>HTTPS et en lecture seule</strong>, des fichiers éducatifs statiques (contenu des questions de mathématiques et fichier d’index associé) afin de mettre à jour la banque, puis les conserver en cache sur l’appareil.</p>
-    <p>Ces requêtes ne transmettent ni le profil, ni la photo, ni la progression, ni le code PIN. L’application n’uploade aucune donnée personnelle. Comme tout accès web, le serveur qui héberge ces fichiers peut voir des informations techniques habituelles de connexion (par exemple une adresse IP) le temps de répondre à la demande&nbsp;; l’éditeur de FlashMaths n’utilise pas ces éventuels journaux techniques pour vous identifier, vous profiler ou vous suivre.</p>
+    <section id="s6">
+      <h2>6. Réseau&nbsp;: synchronisation des questions en lecture seule</h2>
+      <p>FlashMaths embarque déjà une banque de questions et fonctionne hors ligne. De façon occasionnelle, l’application peut télécharger, en <strong>HTTPS et en lecture seule</strong>, des fichiers éducatifs statiques (contenu des questions de mathématiques et fichier d’index associé) afin de mettre à jour la banque, puis les conserver en cache sur l’appareil.</p>
+      <p>Ces requêtes ne transmettent ni le profil, ni la photo, ni la progression, ni le code PIN. L’application n’uploade aucune donnée personnelle. Comme tout accès web, le serveur qui héberge ces fichiers peut voir des informations techniques habituelles de connexion (par exemple une adresse IP) le temps de répondre à la demande&nbsp;; l’éditeur de FlashMaths n’utilise pas ces éventuels journaux techniques pour vous identifier, vous profiler ou vous suivre.</p>
+    </section>
 
-    <h2>7. Vie privée des enfants</h2>
-    <p>FlashMaths s’adresse aux élèves de la 6e à la Terminale, ainsi qu’à leurs parents ou responsables. Nous ne collectons pas de données personnelles auprès des enfants, ni auprès des adultes.</p>
-    <p>Le contrôle parental est conçu pour être utilisé par un parent ou un responsable, sur l’appareil. Aucun compte enfant n’est créé auprès de l’éditeur. Cette approche est volontairement restrictive afin de respecter le règlement général sur la protection des données (RGPD) et, le cas échéant, les principes de protection des mineurs (aucune collecte, aucun suivi, aucun profilage).</p>
+    <section id="s7">
+      <h2>7. Vie privée des enfants</h2>
+      <p>FlashMaths s’adresse aux élèves de la 6e à la Terminale, ainsi qu’à leurs parents ou responsables. Nous ne collectons pas de données personnelles auprès des enfants, ni auprès des adultes.</p>
+      <p>Le contrôle parental est conçu pour être utilisé par un parent ou un responsable, sur l’appareil. Aucun compte enfant n’est créé auprès de l’éditeur. Cette approche est volontairement restrictive afin de respecter le règlement général sur la protection des données (RGPD) et, le cas échéant, les principes de protection des mineurs (aucune collecte, aucun suivi, aucun profilage).</p>
+    </section>
 
-    <h2>8. Destinataires, transferts et durées de conservation</h2>
-    <p>Il n’y a pas de destinataire de données personnelles côté éditeur, car aucune de ces données n’est collectée. Il n’y a pas de transfert hors de l’appareil à des fins de traitement par Alexandre Stelmaszyk.</p>
-    <p>Les informations locales restent sur l’appareil jusqu’à ce que vous les effaciez ou, sous réserve du comportement du trousseau iOS évoqué plus haut, jusqu’à la suppression de l’application.</p>
+    <section id="s8">
+      <h2>8. Destinataires, transferts et durées de conservation</h2>
+      <p>Il n’y a pas de destinataire de données personnelles côté éditeur, car aucune de ces données n’est collectée. Il n’y a pas de transfert hors de l’appareil à des fins de traitement par Alexandre Stelmaszyk.</p>
+      <p>Les informations locales restent sur l’appareil jusqu’à ce que vous les effaciez ou, sous réserve du comportement du trousseau iOS évoqué plus haut, jusqu’à la suppression de l’application.</p>
+    </section>
 
-    <h2>9. Vos droits</h2>
-    <p>Dans la mesure où l’éditeur ne détient pas de données personnelles vous concernant sur un serveur, les droits d’accès, de rectification, d’effacement, de limitation ou d’opposition s’exercent principalement <strong>directement sur l’appareil</strong> (modification du profil, réinitialisation, suppression de l’app, ou refus des autorisations iOS).</p>
-    <p>Pour toute question, ou si vous souhaitez exercer un droit prévu par le RGPD, contactez <a href="mailto:alexstelmz@gmail.com">alexstelmz@gmail.com</a>. Vous pouvez également introduire une réclamation auprès de la Commission nationale de l’informatique et des libertés (CNIL).</p>
+    <section id="s9">
+      <h2>9. Vos droits</h2>
+      <p>Dans la mesure où l’éditeur ne détient pas de données personnelles vous concernant sur un serveur, les droits d’accès, de rectification, d’effacement, de limitation ou d’opposition s’exercent principalement <strong>directement sur l’appareil</strong> (modification du profil, réinitialisation, suppression de l’app, ou refus des autorisations iOS).</p>
+      <p>Pour toute question, ou si vous souhaitez exercer un droit prévu par le RGPD, contactez <a href="mailto:alexstelmz@gmail.com">alexstelmz@gmail.com</a>. Vous pouvez également introduire une réclamation auprès de la Commission nationale de l’informatique et des libertés (CNIL).</p>
+    </section>
 
-    <h2>10. Cookies et pages web</h2>
-    <p>L’application n’utilise ni cookies, ni identifiants publicitaires, ni technologies de suivi. Les pages d’accueil, d’assistance et de confidentialité de FlashMaths sont des pages HTML statiques&nbsp;: elles n’installent pas de cookies de mesure d’audience et n’embarquent pas de script de suivi.</p>
+    <section id="s10">
+      <h2>10. Cookies et pages web</h2>
+      <p>L’application n’utilise ni cookies, ni identifiants publicitaires, ni technologies de suivi. Les pages d’accueil, d’assistance et de confidentialité de FlashMaths sont des pages HTML statiques&nbsp;: elles n’installent pas de cookies de mesure d’audience et n’embarquent pas de script de suivi.</p>
+    </section>
 
-    <h2>11. Modifications</h2>
-    <p>Cette politique peut être mise à jour, par exemple si le fonctionnement de l’application évolue. La date d’entrée en vigueur indiquée en tête de page fait foi. En cas de changement substantiel, nous nous efforcerons de le rendre clairement visible sur cette page.</p>
+    <section id="s11">
+      <h2>11. Modifications</h2>
+      <p>Cette politique peut être mise à jour, par exemple si le fonctionnement de l’application évolue. La date d’entrée en vigueur indiquée en tête de page fait foi. En cas de changement substantiel, nous nous efforcerons de le rendre clairement visible sur cette page.</p>
+    </section>
 
-    <h2>12. Contact</h2>
-    <p>Alexandre Stelmaszyk — FlashMaths<br>
-    E-mail&nbsp;: <a href="mailto:alexstelmz@gmail.com">alexstelmz@gmail.com</a></p>
+    <section id="s12">
+      <h2>12. Contact</h2>
+      <p>Alexandre Stelmaszyk — FlashMaths<br>
+      E-mail&nbsp;: <a href="mailto:alexstelmz@gmail.com">alexstelmz@gmail.com</a></p>
+    </section>
 
-    <section class="en" lang="en" aria-labelledby="en-title">
-      <p class="kicker">App Review summary</p>
+      <div class="en-box" lang="en" aria-labelledby="en-title">
+<p class="eyebrow">App Review summary</p>
       <h2 id="en-title">English summary (for Apple App Review)</h2>
       <p>FlashMaths is a free educational iOS and iPadOS app (math flashcards and multiple-choice practice for French middle- and high-school students). It does not create user accounts, does not show ads, and does not include analytics or tracking SDKs.</p>
       <p><strong>Data collection:</strong> We do not collect personal data from the app. The App Privacy answer is “Data Not Collected” (“Non, nous ne collectons pas de données depuis cette app”). The on-device profile, progress, statistics, settings, optional profile photo, and the parental-control PIN are stored locally only. The PIN is stored in the iOS Keychain and is never transmitted to the developer.</p>
@@ -298,12 +144,13 @@
       <p><strong>Network:</strong> The only network use is a read-only HTTPS download of static educational JSON files (math questions), with an offline cache and a bundled question bank so the app works offline. Requests do not include the profile, photo, progress, or PIN. The app does not upload personal data.</p>
       <p><strong>Children:</strong> The app is intended for students from roughly age 11 to 18, together with their parents or guardians. No personal data is collected from children or adults.</p>
       <p><strong>Contact:</strong> <a href="mailto:alexstelmz@gmail.com">alexstelmz@gmail.com</a>.</p>
-    </section>
+      </div>
+    </div>
   </main>
   <footer>
     <div class="inner">
       <span>© 2026 Alexandre Stelmaszyk</span>
-      <span><a href="index.html">Accueil</a> · <a href="support.html">Assistance</a> · <a href="privacy.html">Confidentialité</a></span>
+      <span class="links"><a href="support.html">Assistance</a><a href="privacy.html">Confidentialité</a><a href="mailto:alexstelmz@gmail.com">alexstelmz@gmail.com</a></span>
     </div>
   </footer>
 </body>

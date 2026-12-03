@@ -2,176 +2,88 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)">
-  <meta name="description" content="FlashMaths, application iOS et iPadOS de flashcards et de QCM de mathématiques, de la 6e à la Terminale. Gratuite, sans publicité et sans compte.">
-  <title>FlashMaths — Révisions de maths, 6e à Terminale</title>
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="FlashMaths, application iOS et iPadOS de flashcards et de QCM de mathématiques, de la 6e à la Terminale. Gratuite, sans publicité, sans compte et même hors ligne.">
+  <title>FlashMaths — Les maths de la 6e à la Terminale</title>
   <link rel="icon" type="image/png" href="icon.png">
   <link rel="apple-touch-icon" href="icon.png">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: #f5f2ea;
-      --bg-card: #fffcf6;
-      --ink: #1c1915;
-      --muted: #5c564c;
-      --line: #e4ddd0;
-      --accent: #8a3b12;
-      --accent-soft: #f3e4d4;
-      --link: #1e4a8a;
-      --link-hover: #0f2d5c;
-      --shadow: 0 1px 2px rgba(28, 25, 21, 0.04), 0 10px 28px rgba(28, 25, 21, 0.06);
-      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
-      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", Times, serif;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #141210;
-        --bg-card: #1e1b18;
-        --ink: #f4efe6;
-        --muted: #b4ab9f;
-        --line: #3a342c;
-        --accent: #f0b27a;
-        --accent-soft: #2a2118;
-        --link: #9ec0f0;
-        --link-hover: #d6e6fb;
-        --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.28);
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--sans);
-      font-size: 1.0625rem;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-    }
-    a { color: var(--link); text-underline-offset: 0.18em; }
-    a:hover { color: var(--link-hover); }
-    a:focus-visible {
-      outline: 3px solid var(--accent);
-      outline-offset: 3px;
-    }
-    .wrap {
-      width: min(40rem, calc(100% - 2.5rem));
-      margin: 0 auto;
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 3.5rem 0 3rem;
-    }
-    .mark {
-      display: block;
-      width: 3.5rem;
-      height: 3.5rem;
-      border-radius: 0;
-      margin: 0 0 1.4rem;
-    }
-    .kicker {
-      color: var(--accent);
-      font-size: 0.8rem;
-      font-weight: 650;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      margin: 0 0 0.65rem;
-    }
-    h1 {
-      font-family: var(--serif);
-      font-size: clamp(2.4rem, 8vw, 3.4rem);
-      font-weight: 600;
-      letter-spacing: -0.035em;
-      line-height: 1.05;
-      margin: 0 0 0.85rem;
-    }
-    .lede {
-      color: var(--muted);
-      font-size: 1.15rem;
-      max-width: 32rem;
-      margin: 0 0 1.8rem;
-    }
-    .pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      margin: 0 0 2.1rem;
-      padding: 0;
-      list-style: none;
-    }
-    .pills li {
-      background: var(--bg-card);
-      border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 0.28rem 0.8rem;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      text-decoration: none;
-      border-radius: 999px;
-      padding: 0.72rem 1.2rem;
-      font-weight: 600;
-      font-size: 1rem;
-      border: 1px solid transparent;
-    }
-    .btn-primary {
-      background: var(--accent);
-      color: #fffaf6;
-    }
-    .btn-primary:hover { filter: brightness(1.08); color: #fffaf6; }
-    .btn-secondary {
-      background: var(--bg-card);
-      color: var(--ink);
-      border-color: var(--line);
-      box-shadow: var(--shadow);
-    }
-    .btn-secondary:hover { color: var(--ink); border-color: var(--accent); }
-    @media (prefers-color-scheme: dark) {
-      .btn-primary { color: #1c140e; }
-      .btn-primary:hover { color: #1c140e; }
-    }
-    footer {
-      width: min(40rem, calc(100% - 2.5rem));
-      margin: 0 auto;
-      padding: 0 0 2.2rem;
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <main class="wrap">
-    <img class="mark" src="icon.png" alt="FlashMaths" width="56" height="56">
-    <p class="kicker">Application iOS et iPadOS</p>
-    <h1>FlashMaths</h1>
-    <p class="lede">Flashcards et QCM de mathématiques, de la 6e à la Terminale. 725 questions, même hors ligne. Contrôle parental optionnel. Aucun compte, aucune publicité.</p>
-    <ul class="pills">
-      <li>Gratuite</li>
-      <li>iPhone et iPad</li>
-      <li>Sans suivi</li>
-      <li>Éducation</li>
-    </ul>
-    <div class="actions">
-      <a class="btn btn-primary" href="support.html">Assistance</a>
-      <a class="btn btn-secondary" href="privacy.html">Confidentialité</a>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="topbar">
+    <div class="inner">
+      <a class="brand" href="index.html"><img src="icon.png" alt="" width="26" height="26"><span>FlashMaths</span></a>
+      <nav aria-label="Rubriques">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="support.html">Assistance</a>
+        <a href="privacy.html">Confidentialité</a>
+      </nav>
     </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero">
+      <img class="app-icon" src="icon.png" alt="FlashMaths" width="96" height="96">
+      <p class="eyebrow">Application iOS et iPadOS</p>
+      <h1 class="display">FlashMaths</h1>
+      <p class="tagline">Les maths de la 6e à la Terminale. Simples, rapides, hors-ligne.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="support.html">Assistance</a>
+        <a class="btn btn-secondary" href="privacy.html">Confidentialité</a>
+      </div>
+      <p class="meta-strip"><span>Gratuit</span><span>iPhone &amp; iPad</span><span>Sans compte</span></p>
+    </section>
+
+    <section class="section" aria-labelledby="points-forts">
+      <h2 class="section-title" id="points-forts">Tout ce qu’il faut pour réviser.</h2>
+      <div class="bento">
+        <article class="tile wide">
+          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19.5A2 2 0 0 0 6 21h13"/></svg></div>
+          <p class="kicker">Programme complet</p>
+          <h3>De la 6e à la Terminale.</h3>
+          <p>Une banque de questions déjà intégrée à l’application, avec un rendu clair des formules mathématiques, même sans connexion.</p>
+          <div class="stats">
+            <div class="stat"><b>725</b><span>questions</span></div>
+            <div class="stat"><b>29</b><span>chapitres</span></div>
+            <div class="stat"><b>0</b><span>connexion requise</span></div>
+          </div>
+        </article>
+
+        <article class="tile">
+          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div>
+          <p class="kicker">Entraînement quotidien</p>
+          <h3>Flashcards et QCM.</h3>
+          <p>Enchaînez les exercices, suivez vos séries et vos statistiques, activez un chronomètre et revenez directement sur vos erreurs.</p>
+          <ul class="tag-list"><li>Séries</li><li>Statistiques</li><li>Chrono</li><li>Révision des erreurs</li></ul>
+        </article>
+
+        <article class="tile">
+          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+          <p class="kicker">Contrôle parental</p>
+          <h3>Natif et protégé par PIN.</h3>
+          <p>Code PIN de 4 à 6 chiffres conservé sur l’appareil, choix des chapitres autorisés, verrouillage Temps d’écran et protection contre la suppression de l’app.</p>
+          <ul class="tag-list"><li>Code PIN</li><li>Chapitres autorisés</li><li>Temps d’écran</li><li>Anti-suppression</li></ul>
+        </article>
+
+        <article class="tile wide">
+          <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <p class="kicker">Confidentialité</p>
+          <h3>Vos données restent sur votre appareil.</h3>
+          <p>Aucune donnée collectée, aucun compte, aucune publicité et aucun suivi. Le profil, la progression et le code PIN ne quittent jamais l’appareil.</p>
+          <ul class="tag-list"><li>Aucune donnée collectée</li><li>Aucun compte</li><li>Aucune publicité</li><li>100 % sur l’appareil</li></ul>
+        </article>
+      </div>
+    </section>
   </main>
-  <footer>© 2026 Alexandre Stelmaszyk</footer>
+  <footer>
+    <div class="inner">
+      <span>© 2026 Alexandre Stelmaszyk</span>
+      <span class="links"><a href="support.html">Assistance</a><a href="privacy.html">Confidentialité</a><a href="mailto:alexstelmz@gmail.com">alexstelmz@gmail.com</a></span>
+    </div>
+  </footer>
 </body>
 </html>
