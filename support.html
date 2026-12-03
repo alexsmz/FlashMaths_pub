@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Assistance FlashMaths : questions fréquentes sur le contrôle parental, le code PIN, Temps d’écran, l’usage hors ligne et la confidentialité.">
+  <title>Assistance — FlashMaths</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238a3b12'/%3E%3Crect x='7' y='6' width='14' height='18' rx='2' fill='%23f5f2ea' transform='rotate(-8 14 15)'/%3E%3Crect x='11' y='8' width='14' height='18' rx='2' fill='%23fffcf6' transform='rotate(7 18 17)'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f2ea;
+      --bg-card: #fffcf6;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --line: #e4ddd0;
+      --accent: #8a3b12;
+      --accent-soft: #f3e4d4;
+      --link: #1e4a8a;
+      --link-hover: #0f2d5c;
+      --shadow: 0 1px 2px rgba(28, 25, 21, 0.04), 0 10px 28px rgba(28, 25, 21, 0.06);
+      --radius: 18px;
+      --max: 44rem;
+      --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", Times, serif;
+      --mono: "SF Mono", ui-monospace, Menlo, Consolas, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141210;
+        --bg-card: #1e1b18;
+        --ink: #f4efe6;
+        --muted: #b4ab9f;
+        --line: #3a342c;
+        --accent: #f0b27a;
+        --accent-soft: #2a2118;
+        --link: #9ec0f0;
+        --link-hover: #d6e6fb;
+        --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 32px rgba(0, 0, 0, 0.28);
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: var(--link); text-underline-offset: 0.18em; }
+    a:hover { color: var(--link-hover); }
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      background: var(--bg-card);
+      color: var(--ink);
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      z-index: 10;
+    }
+    .skip:focus { top: 1rem; }
+    header { border-bottom: 1px solid var(--line); }
+    .bar, footer .inner, main {
+      width: min(var(--max), calc(100% - 2.5rem));
+      margin-inline: auto;
+    }
+    .bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.15rem 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      color: inherit;
+      text-decoration: none;
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .mark {
+      width: 1.85rem;
+      height: 1.85rem;
+      border-radius: 0.45rem;
+      background: var(--accent);
+      position: relative;
+      flex: 0 0 auto;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.15);
+    }
+    .mark::before, .mark::after {
+      content: "";
+      position: absolute;
+      background: var(--bg-card);
+      border-radius: 0.18rem;
+      width: 0.72rem;
+      height: 0.92rem;
+    }
+    .mark::before { left: 0.32rem; top: 0.38rem; transform: rotate(-10deg); opacity: 0.85; }
+    .mark::after { right: 0.28rem; top: 0.48rem; transform: rotate(8deg); }
+    nav {
+      display: flex;
+      gap: 1.15rem;
+      flex-wrap: wrap;
+      font-size: 0.95rem;
+    }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
+    nav a[aria-current="page"] { font-weight: 600; }
+    main { padding: 2.75rem 0 4.5rem; }
+    .kicker {
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 650;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin: 0 0 0.7rem;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin: 0 0 0.75rem;
+    }
+    .lede { color: var(--muted); font-size: 1.12rem; margin: 0 0 1.75rem; }
+    h2 {
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 2.5rem 0 0.9rem;
+    }
+    p, li { overflow-wrap: break-word; }
+    p { margin: 0 0 1rem; }
+    ul { margin: 0 0 1.1rem; padding-left: 1.2rem; }
+    li { margin: 0.3rem 0; }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.25rem 1.05rem;
+      box-shadow: var(--shadow);
+      margin: 0 0 1rem;
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      line-height: 1.35;
+      margin: 0 0 0.45rem;
+    }
+    .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 0 0 2rem;
+    }
+    .toc a {
+      text-decoration: none;
+      background: var(--bg-card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0.35rem 0.8rem;
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+    .toc a:hover { border-color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 1.6rem 0 2.2rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer .inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+    }
+    footer a { color: var(--muted); }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    @media (max-width: 640px) {
+      .bar { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header>
+    <div class="bar">
+      <a class="brand" href="index.html">
+        <span class="mark" aria-hidden="true"></span>
+        FlashMaths
+      </a>
+      <nav aria-label="Rubriques">
+        <a href="index.html">Accueil</a>
+        <a href="support.html" aria-current="page">Assistance</a>
+        <a href="privacy.html">Confidentialité</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+    <p class="kicker">Assistance</p>
+    <h1>Besoin d’aide avec FlashMaths&nbsp;?</h1>
+    <p class="lede">FlashMaths est une application gratuite de flashcards et de QCM de mathématiques, du collège à la Terminale. Voici l’essentiel pour bien démarrer, régler le contrôle parental, et dépanner un code PIN ou un verrouillage Temps d’écran.</p>
+
+    <nav class="toc" aria-label="Questions fréquentes">
+      <a href="#presentation">Présentation</a>
+      <a href="#hors-ligne">Hors ligne</a>
+      <a href="#pin">Code PIN</a>
+      <a href="#temps-ecran">Temps d’écran</a>
+      <a href="#pin-oublie">PIN oublié</a>
+      <a href="#appareil-photo">Appareil photo</a>
+      <a href="#confidentialite">Confidentialité</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <h2 id="presentation">Présentation de l’application</h2>
+    <div class="card">
+      <h3>Qu’est-ce que FlashMaths&nbsp;?</h3>
+      <p>FlashMaths est une application native pour iPhone et iPad (iOS 26 ou version ultérieure). Elle propose 725 questions de maths, réparties en 29 chapitres, de la 6e à la Terminale. Les formules s’affichent clairement, même hors ligne.</p>
+      <p>Tu peux enchaîner des flashcards ou des QCM, suivre tes séries, consulter tes statistiques, activer un chronomètre, et revenir spécifiquement sur tes erreurs. Au premier lancement, un profil se crée directement sur l’appareil&nbsp;: aucun compte n’est demandé.</p>
+    </div>
+    <div class="card">
+      <h3>L’application est-elle payante&nbsp;?</h3>
+      <p>Non. FlashMaths est entièrement gratuite, sans publicité, sans achat intégré et sans abonnement.</p>
+    </div>
+    <div class="card">
+      <h3>Faut-il créer un compte&nbsp;?</h3>
+      <p>Non. Il n’y a ni identifiant, ni mot de passe, ni connexion. Le profil et la progression restent sur l’appareil.</p>
+    </div>
+
+    <h2 id="hors-ligne">Utilisation hors ligne</h2>
+    <div class="card">
+      <h3>Puis-je réviser sans connexion Internet&nbsp;?</h3>
+      <p>Oui. Une banque de questions est déjà intégrée à l’application, donc tu peux t’entraîner entièrement hors ligne. Lorsque le réseau est disponible, FlashMaths peut télécharger d’éventuelles mises à jour des questions (fichiers éducatifs statiques, en lecture seule et via une connexion sécurisée). Ces téléchargements n’envoient pas ton profil ni ta progression.</p>
+    </div>
+
+    <h2 id="pin">Contrôle parental et code PIN</h2>
+    <div class="card">
+      <h3>Comment activer le contrôle parental&nbsp;?</h3>
+      <p>Le contrôle parental est optionnel. Un parent ou un responsable peut l’activer dans les réglages de FlashMaths, puis choisir un <strong>code PIN de 4 à 6 chiffres</strong>. Ce code protège notamment&nbsp;:</p>
+      <ul>
+        <li>la restriction aux chapitres autorisés&nbsp;;</li>
+        <li>le verrouillage des réglages de l’application&nbsp;;</li>
+        <li>l’objectif quotidien de bonnes réponses, associé le cas échéant à Temps d’écran&nbsp;;</li>
+        <li>la protection contre la suppression de l’application.</li>
+      </ul>
+      <p>Le PIN est enregistré uniquement dans le trousseau iOS de l’appareil. Choisissez un code mémorisable et ne le communiquez pas à l’élève si vous souhaitez que les restrictions restent effectives.</p>
+    </div>
+
+    <h2 id="temps-ecran">Temps d’écran et verrouillage des autres apps</h2>
+    <div class="card">
+      <h3>Comment fonctionne le blocage des autres applications et de Safari&nbsp;?</h3>
+      <p>Lorsqu’un objectif quotidien de bonnes réponses est activé, FlashMaths peut s’appuyer sur <strong>Temps d’écran</strong> et sur les fonctions familiales d’Apple (Family Controls) pour masquer ou bloquer d’autres applications, ainsi que Safari, jusqu’à ce que l’objectif soit atteint.</p>
+      <p>Au moment de l’activation, iOS affiche une demande d’autorisation système. Un parent ou un responsable doit l’approuver sur l’appareil (ou via le partage familial, selon la configuration). Sans cette autorisation, les exercices restent disponibles, mais le verrouillage Temps d’écran ne s’active pas.</p>
+      <p>Pour modifier ou retirer cette autorisation plus tard, ouvrez l’app <strong>Réglages</strong> d’iOS, puis les rubriques relatives à Temps d’écran et aux autorisations de FlashMaths.</p>
+    </div>
+
+    <h2 id="pin-oublie">Code PIN oublié ou application verrouillée</h2>
+    <div class="card">
+      <h3>J’ai oublié le code PIN. Que faire&nbsp;?</h3>
+      <p>Le PIN est connu seulement de la personne qui l’a défini, et il n’existe pas de compte en ligne permettant à l’éditeur de le réinitialiser à distance. Essayez d’abord de vous souvenir du code (4 à 6 chiffres) saisi lors de l’activation.</p>
+      <p>Si le PIN protège encore les réglages, vous ne pourrez pas désactiver le contrôle parental depuis l’app sans ce code. Si la protection contre la suppression est active, iOS peut aussi empêcher la suppression de FlashMaths tant que cette option n’a pas été désactivée avec le bon PIN.</p>
+      <p>Pistes utiles&nbsp;:</p>
+      <ul>
+        <li>vérifiez si un autre parent ou responsable du foyer connaît le code&nbsp;;</li>
+        <li>consultez <strong>Réglages&nbsp;&gt; Temps d’écran</strong> sur l’appareil (ou l’appareil du responsable via le partage familial) pour revoir les restrictions système&nbsp;;</li>
+        <li>n’espérez pas forcément un simple désinstallation / réinstallation&nbsp;: le PIN étant stocké dans le trousseau iOS, il peut parfois réapparaître après une réinstallation sur le même appareil.</li>
+      </ul>
+      <p>Si vous êtes bloqué, écrivez à <a href="mailto:alexstelmz@gmail.com">alexstelmz@gmail.com</a> en décrivant précisément la situation (iPhone ou iPad, contrôle parental actif, suppression impossible, etc.). Nous vous indiquerons les démarches possibles, sans jamais pouvoir «&nbsp;deviner&nbsp;» votre PIN.</p>
+    </div>
+
+    <h2 id="appareil-photo">Autorisation de l’appareil photo</h2>
+    <div class="card">
+      <h3>Pourquoi FlashMaths demande-t-elle l’accès à l’appareil photo&nbsp;?</h3>
+      <p>Uniquement pour vous laisser ajouter une photo de profil, si vous le souhaitez. Cette photo reste sur l’appareil et n’est jamais envoyée à l’éditeur.</p>
+      <p>Vous pouvez refuser l’autorisation sans aucun impact sur les exercices, les statistiques ou le contrôle parental. Pour changer d’avis plus tard&nbsp;: <strong>Réglages iOS&nbsp;&gt; FlashMaths&nbsp;&gt; Appareil photo</strong>.</p>
+    </div>
+
+    <h2 id="confidentialite">Confidentialité</h2>
+    <div class="card">
+      <h3>Que fait FlashMaths de mes données&nbsp;?</h3>
+      <p>Rien n’est collecté par l’éditeur. Pas de publicité, pas de suivi, pas d’outil d’analyse. Le détail complet se trouve dans la <a href="privacy.html">politique de confidentialité</a>.</p>
+    </div>
+
+    <h2 id="contact">Nous écrire</h2>
+    <div class="card">
+      <h3>Comment contacter le support&nbsp;?</h3>
+      <p>Pour une question, un incident ou une suggestion, envoyez un e-mail à <a href="mailto:alexstelmz@gmail.com">alexstelmz@gmail.com</a>.</p>
+      <p>Précisez si possible le modèle d’appareil, la version d’iOS, et ce que vous essayiez de faire. Nous lisons les messages concernant FlashMaths et nous vous répondrons aussi clairement que possible.</p>
+      <p>Éditeur&nbsp;: Alexandre Stelmaszyk · Application gratuite, sans publicité.</p>
+    </div>
+  </main>
+  <footer>
+    <div class="inner">
+      <span>© 2026 Alexandre Stelmaszyk</span>
+      <span><a href="index.html">Accueil</a> · <a href="support.html">Assistance</a> · <a href="privacy.html">Confidentialité</a></span>
+    </div>
+  </footer>
+</body>
+</html>
