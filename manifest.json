@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "contentVersion": 5,
+  "contentVersion": 6,
   "updatedAt": "2026-12-03",
   "levels": [
     {
@@ -285,14 +285,6 @@
       "subtitle": "Espérance, variance, probabilités",
       "symbol": "dice",
       "file": "chapters/T-binomiale.json"
-    },
-    {
-      "id": "T-test",
-      "level": "Tle",
-      "title": "test",
-      "subtitle": "test",
-      "symbol": "function",
-      "file": "chapters/T-test.json"
     }
   ]
 }
