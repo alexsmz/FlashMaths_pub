@@ -300,6 +300,18 @@
       ],
       "correctIndex": 2,
       "explanation": "Le quotient se comporte comme $\\frac{7x^{3}}{4x} = \\frac{7}{4}\\,x^{2}$, qui tend vers $+\\infty$."
+    },
+    {
+      "id": "T-limites-dn420p",
+      "prompt": "test",
+      "choices": [
+        "test",
+        "testt",
+        "testst",
+        "tse"
+      ],
+      "correctIndex": 0,
+      "explanation": "test"
     }
   ]
 }
